@@ -1,0 +1,480 @@
+**SWHub v0.2.17**
+
+- [In evidenza](#in-evidenza)
+- [Studio e allenamento](#studio-e-allenamento)
+- [Profilo e progressi](#profilo-e-progressi)
+- [Pagina Gioca](#pagina-gioca)
+- [Aspetto e controlli](#aspetto-e-controlli)
+- [Puzzle e note](#puzzle-e-note)
+
+## In evidenza
+
+Una rapida panoramica per iniziare.
+
+### Perché SWHub?
+
+Un unico posto per problemi, revisioni, studio offline e partite di Go.
+
+### Da dove inizio?
+
+Inizia da Puzzle, poi esplora le altre schede.
+
+- Puzzle: pratica, esami, raccolte, Argomenti, Preferiti e SRS, oltre a Statistiche e Classifiche.
+- Strumenti: Goban locale, KataGo, Game Focus, Joseki, Ricerca di schemi, Partite professionistiche e Contributo a KataGo.
+- Gioca: server online, Carriera, server varianti, sfide Tsumego e aule.
+- Io: progressi, profili pubblici, condivisione e sincronizzazione statistiche.
+- Serve aiuto? [Contattami](https://soumyak4.in/#socials-n-stuff)
+
+## Studio e allenamento
+
+Rivedi partite, risolvi problemi e studia posizioni.
+
+### Lezioni BadukTube
+
+Apri Lezioni e scarica il catalogo per cercare titoli offline.
+
+- Filtra per argomento, etichetta, grado o canale. Le raccolte mantengono il loro ordine. Il pulsante di download verifica gli aggiornamenti. L’icona dello schema tra Cancella e Scarica apre la ricerca sul goban solo per le lezioni. Le nuove ricerche iniziano in Forma con l’angolo in alto a destra di 10×10 evidenziato e i punti vuoti obbligatori. Seleziona un’altra area o Goban intero. Scegli Sequenza di mosse per cercare le mosse giocate nell’area. Tocca un riferimento temporale per guardarla. La ricerca funziona offline dopo aver scaricato dati con posizioni video. La prima apertura dopo l’avvio di SWHub o un aggiornamento dei dati può mostrare una breve preparazione. Le aperture successive riutilizzano i dati preparati. Vengono cercati solo video indicizzati. Punti sconosciuti, goban ritagliati e lacune possono limitare i risultati. Sugli schermi larghi, i controlli di modifica e le opzioni di ricerca sono nella barra laterale sinistra. Sugli schermi stretti, sono sotto il goban. Le opzioni permettono di richiedere punti vuoti, usare rotazioni e riflessioni, scambiare colori e consentire punti incerti. Reimposta è accanto a Sequenza di mosse. Passa il puntatore sui controlli per visualizzare la guida. Usa la rotella sul goban delle lezioni per tornare indietro o avanzare. Tieni Maiusc per dieci posizioni o Ctrl per inizio o fine. La navigazione ripristina catture, turno e sequenza disegnata. Scorri sui risultati per sfogliare i video. I riferimenti temporali sono in ordine cronologico. La ricerca per sequenza include anche le varianti corrette presenti nei dati scaricati.
+- Seleziona una lezione per aprire la pagina yout-ube.com in SWHub. Serve internet. Il pulsante YouTube apre il video originale. Se la riproduzione incorporata non è disponibile, anche per restrizioni del video, SWHub mostra un messaggio con Apri su YouTube. Se la pagina non si carica, la schermata di errore offre Apri nel browser. Usa il controllo a schermo intero del lettore per riempire lo schermo senza barra. Escape o Indietro torna alla finestra. Chiudere la finestra con Chiudi o facendo clic fuori interrompe la riproduzione e libera il lettore.
+- Richiede Android 7+, macOS 11+ o Windows 10 1809+ con Edge WebView2 Runtime. Su Linux installa WebKitGTK 4.1 e i codec video GStreamer. Pacchetti Ubuntu/Debian: libwebkit2gtk-4.1-0, gstreamer1.0-plugins-bad e gstreamer1.0-libav.
+
+### Breakthrough e Argomenti
+
+Apri Problemi &gt; Star. Manca una modalità? Installa l’aggiornamento dei dati proposto e riavvia.
+
+- Breakthrough alterna Mossa migliore e Chi è avanti: 60 secondi per problema e tre errori per sessione. La classifica registra il livello massimo. Questi problemi restano esclusi da totali normali, ricerca, Preferiti e SRS.
+- Argomenti: completa ogni problema di un grado per sbloccare il successivo. Tentativi e sblocchi sono locali e sincronizzabili. Non c'è classifica.
+- In Puzzle &gt; Statistiche &gt; Grafici scegli Argomento da Tipo per risultati salvati e percentuali recenti. In Per tipo passa a Argomenti per il successo per categoria. Con almeno tre categorie e spazio appare un grafico radar, altrimenti barre con conteggi e percentuali. Argomenti non compare in Recenti. I dati restano separati dai totali normali e SRS.
+- Argomenti richiede KataGo normale e HumanSL. Configurali dall'ingranaggio della pratica. Gli avversari usano un profilo HumanSL tre gradi sotto il limite superiore mostrato.
+- Hai tre periodi byo-yomi di 60 secondi. Superi con probabilità umana stimata di vittoria almeno del 90% dopo altre 40 mosse complessive, oppure quando entrambi passano nei Finali. I risultati mostrano probabilità e punteggio stimato anche dopo il timeout.
+
+### Analisi e configurazione KataGo
+
+Apri Strumenti &gt; KataGo per suggerimenti, punteggio, probabilità di vittoria e controllo del territorio.
+
+- Desktop: usa la configurazione automatica, un tuo motore locale o un server WebSocket remoto. Android supporta motori locali scaricati e motori remoti. La configurazione confronta i motori CPU e GPU OpenCL compatibili. Android usa un unico modello di analisi precedente e compatto per aumentare la velocità, con una minore forza di analisi. Il modello HumanSL originale resta invariato. Per un’installazione esistente, usa Ripara o aggiorna i download per ottenere il modello attuale. KataGo locale su Android è sperimentale. Esegui il blocco Open control panel in alto, poi usa pulsanti e campi senza modificare il codice. Tutti i blocchi di codice sono compressi per impostazione predefinita. Distribuisci i server Modal dai notebook di configurazione in Colab con un runtime CPU. Seleziona il tuo spazio di lavoro Modal prima della distribuzione. Dopo puoi chiudere Colab. Modal richiede un metodo di pagamento valido per usare la GPU, anche con crediti gratuiti. Durante la configurazione, il pannello mostra il passaggio corrente, il tempo trascorso e le ultime tre righe del registro. Il registro completo resta sotto. Le connessioni WebSocket remote attendono fino a 90 secondi. I server di analisi Modal hanno un’attesa separata fino a cinque minuti per avviarsi. Se la connessione fallisce, controlla i log del server e l’indirizzo WebSocket copiato. SWHub attiva automaticamente i server di analisi Modal durante la connessione.
+- Sul desktop, la configurazione automatica controlla motore e modelli, prova GPU compatibili e ripiega sulla CPU. Annulla interrompe il processo. Un errore conserva le impostazioni precedenti. Per errori di certificato, controlla data, ora e certificati attendibili del sistema. Puoi impostare SSL\_CERT\_FILE su un file di certificati PEM attendibile prima di riavviare SWHub.
+- Su Mac, installa KataGo seguendo la finestra di installazione, poi scegli Rileva e ottimizza. Tieni il motore fuori da SWHub.app. SWHub salva copie scrivibili della configurazione nella cartella di supporto dell’app. Sugli altri desktop, Auto Setup trova un motore compatibile. TensorRT richiede la configurazione manuale.
+- Usa Benchmark per riprovare il motore desktop attuale. Su Android apri Impostazioni &gt; KataGo locale, scarica e prova entrambi i modelli, poi attiva Abilita KataGo locale. L’opzione locale resta nascosta fino all’attivazione. Disattivala lì per interrompere l’analisi locale e tornare ai motori remoti. Usa Ripara o aggiorna i download per correggere file danneggiati o cercare nuovi download del motore. Durante la configurazione lo schermo resta acceso. Bloccare il telefono o uscire da SWHub annulla il test.
+- Carica da selettore file, trascinamento o appunti. Salva o copia SGF con note e analisi facoltativa. Le cartelle vengono ricordate. Aprendo più SGF dal gestore file viene mostrata una finestra di scelta. Se un SGF contiene più partite, Salva chiede un nuovo file per la partita aperta.
+- Nuova partita permette dimensioni, regole, handicap, komi, giocatori e orologi. La modalità didattica avvisa delle perdite di punti o le annulla automaticamente.
+- Usa analisi profonda, Analizza tutte le mosse, Trova alternative o un'area d'interesse. Verde indica mosse forti, rosso possibili gravi errori. I nuovi valori predefiniti sono 500 Max visits, 200 Fast visits, 8 secondi Max time, 0,04 Wide root noise e Request ownership attivo. I valori personalizzati salvati hanno priorità. Le visite sono budget per posizione, non una velocità minima al secondo.
+- Analisi spiega la prossima mossa registrata oppure la mossa attuale alla fine di una variante. Le posizioni vuote e quelle con sole pietre di impostazione mostrano suggerimenti. Dettagli mostra i metadati della partita e i commenti SGF. I pulsanti degli errori e le righe del rapporto portano alla posizione subito prima dell’errore.
+- Trascina un bordo interno per ridimensionare entrambe le barre laterali. Impostazioni generali sceglie le tavole comparative a sinistra. Nessuna mostra l'albero. Anteprima variante principale attiva l'anteprima centrale. Trascina il divisore sotto il grafico KataGo per modificarne l’altezza. L’altezza viene salvata. Con la guida al grado attiva, le mosse di entrambi i giocatori nelle varianti suggerite seguono l’intervallo di gradi scelto. L’analisi dell’intera partita copre le posizioni della registrazione. KataGo esamina le posizioni aggiuntive mentre calcola la variante suggerita. La variante appare in Analisi quando è pronta.
+- L'analisi normale funziona senza HumanSL. Per gli strumenti di grado abilita il modello umano e riavvia o riconnetti se richiesto dallo stato. La configurazione locale Android carica sempre HumanSL.
+
+### Contributo di calcolo KataGo
+
+Apri Strumenti &gt; Contributo a KataGo per allenarlo e guardare le sue partite.
+
+- Usa KataGo locale su desktop supportato o un endpoint sicuro. Android richiede endpoint remoto. Le guide Colab e Modal aiutano a ospitarlo. Esegui il blocco Open control panel in alto, poi usa pulsanti e campi senza modificare il codice. Tutti i blocchi di codice sono compressi per impostazione predefinita. Distribuisci i server Modal dai notebook di configurazione in Colab con un runtime CPU. Seleziona il tuo spazio di lavoro Modal prima della distribuzione. Dopo puoi chiudere Colab. Modal richiede un metodo di pagamento valido per usare la GPU, anche con crediti gratuiti. Durante la configurazione, il pannello mostra il passaggio corrente, il tempo trascorso e le ultime tre righe del registro. Il registro completo resta sotto. SWHub attiva automaticamente i server di contribuzione Modal prima della connessione.
+- Termina e arresta finisce il lavoro corrente prima di fermarsi. Partite nel buffer conta quelle nel visualizzatore, non tutti gli invii. Supporta anche partite rettangolari. Apri le impostazioni del visualizzatore dal pulsante in alto a destra. Trascina il bordo interno di ciascun pannello laterale per ridimensionarlo. Trascina lo spazio sotto il grafico per modificarne l’altezza. Queste dimensioni vengono salvate. Attiva Mostra barre di valutazione per vedere barre della probabilità di vittoria e del vantaggio in punti su lati opposti del goban. Entrambi i valori usano la prospettiva del Nero: la probabilità riguarda la sua vittoria, un punteggio positivo favorisce il Nero e uno negativo il Bianco. Passa il puntatore su una barra per vedere il numero della mossa valutata. La scelta viene ricordata e può essere modificata durante la contribuzione. Nel layout largo, + o − appare sopra il punteggio e % sopra il valore della probabilità di vittoria.
+- Colab termina dopo quattro ore incluse le pause. Anche Modal ha quattro ore di limite. Disconnessioni del fornitore possono terminare prima. La contribuzione su Colab richiede un runtime a pagamento idoneo con un saldo positivo di unità di calcolo.
+- I notebook Colab di analisi e contributo possono riusare modelli e versioni da Google Drive. Download temporanei e credenziali restano fuori dalla cache.
+
+### Guida al grado e rapporto prestazioni
+
+La guida filtra suggerimenti. Il rapporto stima come le mosse corrispondono ai gradi HumanSL.
+
+- Scegli un grado da 20k a 9d per i suggerimenti e la pratica non classificata. Cambiarlo conserva l’analisi. Il grado più probabile per la mossa e le etichette sulla tavola usano l’intero intervallo.
+- Lo stile favorisce mosse semplici, locali, territoriali o altre. Cambia suggerimenti, non avversario. Semplice e Stabilizza pietre richiedono analisi del territorio. Gli stili non sono disponibili in Carriera attiva o revisioni offline.
+- Il rapporto confronta giocatori, perdite ed errori nell'intera partita e nelle fasi. Usa nomi e gradi SGF se disponibili.
+- Il radar mostra Apertura, Mediogioco, Giudizio, Costanza e Finale. Costanza è una percentuale. Gli altri assi mostrano gradi stimati. Seleziona una categoria per dettagli, stabilità del grado e mosse da rivedere. I marcatori vuoti indicano dati sul grado limitati. Le categorie mancanti restano vuote.
+- Lo stile descrive le scelte della partita come territoriali, di influenza o bilanciate. Il marcatore mostra il bilanciamento. Un trattino indica prove insufficienti. Descrive scelte, non adattabilità, e non cambia suggerimenti o avversario.
+- Costanza è la percentuale di mosse sufficientemente analizzate, esclusi i passi, sotto la soglia di perdita di punti Errore nelle impostazioni KataGo. Richiede dieci mosse valutate e non necessita di HumanSL. Percentuali maggiori indicano meno errori. È una statistica descrittiva, non un grado kyu/dan.
+- Seleziona Costanza per la copertura e la perdita media di punti. Dettagli mostra mosse costanti, errori ed errori gravi secondo le tue soglie KataGo. Gli errori gravi sono inclusi nel totale. Modificare le impostazioni aggiorna percentuale e conteggi dalle perdite salvate senza nuova analisi. Analisi mancanti o superficiali sono escluse. Game Focus combina le tue mosse valutate nelle partite analizzate salvate.
+- Le stime richiedono dieci mosse informative e tutti i profili 20k–9d. Probabilità quasi indistinguibili e dati sotto la precisione numerica sono esclusi. Mosse rare sopra tale limite possono contribuire se distinguono i gradi. La stabilità verifica ricampionamento raggruppato, rimozione di decisioni e gradi alternativi. Intervalli ampi o meno di tre blocchi restano ambigui. Misura la sensibilità del modello, non accuratezza calibrata o un grado del server. La stima completa recupera i confronti mancanti.
+- I grafici di probabilità sotto la stima complessiva descrivono la mossa mostrata. Il grado più probabile indica quale profilo la sceglierebbe più spesso. La mossa può essere rara anche a quel grado. Il confronto dei punteggi usa le valutazioni delle mosse tipiche del grado indicato.
+- Nuove revisioni Game Focus salvano prove per rapporti offline. Le vecchie possono richiedere nuova analisi. Solo partite Carriera classificate cambiano i progressi.
+
+### Game Focus
+
+Importa partite finite, rivedi errori e trasformali in esercizi sull'intera tavola.
+
+- Importa SGF locali o archivi server supportati. KGS e Pandanet richiedono credenziali salvate in Io o Gioca. Gli archivi possono coprire meno storia del richiesto. Si saltano partite già salvate. Game Focus importa solo partite 19×19. Inserisci il soprannome Tygem e salva le credenziali Tygem in Gioca.
+- L’analisi automatica esamina ogni posizione con 100 visite, poi approfondisce i probabili errori e la posizione di conteggio fino a 1.000 visite. Tempo massimo e territorio seguono le impostazioni del motore. L’analisi superficiale può non rilevare alcuni errori. Configura KataGo, HumanSL e un grado registrato o selezionato in Importazioni / Partite. I confronti HumanSL usano una visita. Rianalizza per aggiornare le revisioni salvate. Il progresso è separato per scansione, approfondimento, verifiche HumanSL e continuazioni. Pausa e nuovo tentativo conservano le posizioni completate. L’analisi locale su Android può richiedere molto tempo.
+- La soglia predefinita è 1,5 punti. Puoi cambiarla e scegliere obiettivo 20k–9d. Vale per analisi nuove o ripetute, non revisioni salvate.
+- La Dashboard combina le tue mosse di tutte le partite analizzate salvate nel profilo selezionato, indipendentemente dai filtri. Il centro del radar mostra solo il grado complessivo stimato. Seleziona un asse per dati, perdita di punti e statistiche di Costanza. La stabilità ricampiona partite intere. Gli intervalli per partita mostrano la variazione con almeno dieci decisioni informative per partita. I grafici funzionano offline e si aggiornano quando cambia l’analisi salvata.
+- La nuova analisi confronta ogni tua mossa, esclusi i passi, nell’intero intervallo 20k–9d. Rianalizza le vecchie partite per sostituire il precedente campionamento per fase. Le mosse rare possono contribuire se le probabilità differiscono significativamente per grado. Dati mancanti, quasi identici o trascurabili restano esclusi. Corrispondenze ampie o ai limiti mostrano Nessuna corrispondenza di stile chiara. Si confrontano scelte di mosse, non forza misurata.
+- Lo stile combina scelte strategiche delle partite analizzate come territoriali, di influenza o bilanciate. Il marcatore mostra il bilanciamento. Servono almeno sei scelte con prove sufficienti. Un trattino indica prove insufficienti. Descrive scelte, non adattabilità, indipendentemente dai profili di grado.
+- Debolezze raggruppa errori per fase, regione e gravità con precisione per Ultime 10 o Sempre.
+- Le revisioni salvate aprono offline senza avviare KataGo. Rapporti, suggerimenti e livelli superiori usano prove salvate. Nessuna nuova richiesta al motore.
+- Gli esercizi sulle mosse hanno mosse accettate, continuazioni, aree suggerimento facoltative e ripasso proprio fino a due settimane. Le risposte corrispondono da uno a quattro gradi sopra l'obiettivo, massimo 9d, con valutazioni ricercate migliori di oltre mezzo punto rispetto alla tua mossa. Si saltano posizioni senza risposta adatta. La rianalisi aggiunge occasioni mancate, riscontri sul miglioramento e continuazioni per grado della prima risposta. Gli esercizi di conteggio usano stime salvate, accettano errori entro 2,5 punti e condividono il calendario. Le valutazioni sconosciute restano sconosciute. Tutti gli esercizi funzionano offline.
+- Esporta un esercizio, tutti/scaduti o categorie selezionate come SGF multipartita. Le sovrapposizioni vengono deduplicate.
+- La rianalisi riuscita aggiorna esercizi, conserva cronologie corrispondenti e ritira posizioni non più valide. Pausa o errore conserva revisioni ed esercizi precedenti. Eliminare una partita rimuove analisi, esercizi, cronologia e contributo alla panoramica. Può essere reimportata.
+- Android: Impostazioni &gt; Backup e ripristino &gt; Game Focus esporta profili, profilo selezionato, account, partite, analisi, esercizi e cronologia in ZIP. Chiudi Game Focus prima del ripristino. La verifica precede la sostituzione dell'intera biblioteca locale. Statistiche, impostazioni KataGo e password restano separate.
+
+### Importare foto della tavola
+
+Usa Goban locale &gt; Scansiona goban &gt; Scansiona posizione o KataGo &gt; Immagine in SGF.
+
+- Scegli immagine, allinea quattro angoli e imposta dimensione. Per tavole parziali scegli righe, colonne e angolo di destinazione su 9x9, 13x13 o 19x19.
+- Regola sensibilità, correggi pietre, scegli il turno e controlla l'anteprima prima di sostituire.
+- Il riconoscimento avviene sul dispositivo. Per un diagramma numerato, scegli Kifu in SGF in Scansiona goban e controlla i numeri delle mosse prima di salvare. I segni arancioni indicano numeri illeggibili o ripetuti. Scegli Prossimo numero incerto per controllare l’incrocio contrassegnato con un dettaglio della foto.
+- In Strumenti, usa Da video a SGF per riprendere una partita dal vivo o aprire un video. Verifica la posizione iniziale prima di registrare le mosse. Con la fotocamera contro KataGo puoi scegliere colore, grado e stile di gioco e usare il motore locale o nel cloud. Entrambi gli strumenti mantengono acceso lo schermo su Android. Fotocamera contro KataGo pronuncia la coordinata in inglese, ad esempio D16, ogni cinque secondi finché non rileva la pietra. Per annullare le mosse, ripristina una posizione precedente sul goban oppure metti in pausa e annulla l’ultima mossa. Puoi regolare il volume della voce nelle impostazioni audio. Quando Video in SGF conferma che sono state annullate delle mosse, conserva la continuazione precedente come variante. Un anello visibile sull’ultima mossa può indicare a chi tocca. Puoi cambiare il turno prima di iniziare. Durante la registrazione, tocca l’icona del grafico per mostrare la barra del punteggio di KataGo e il suo andamento mossa per mossa. I valori positivi favoriscono il Nero. Se nell’ultimo fotogramma resta una mossa da confermare, controllala e usa Aggiungi mosse mancanti prima di salvare.
+
+### Joseki
+
+Scarica il dizionario di joseki da Strumenti &gt; Joseki e consultalo offline.
+
+- Esplora joseki d’angolo, fuseki e sequenze su tutta la scacchiera 19×19. I colori indicano la valutazione delle mosse quando è disponibile. Le sequenze e le categorie disponibili dipendono dal dizionario installato.
+- Usa controlli o rotella. Passa è disponibile solo per continuazioni documentate di passaggio/tenuki. I suoni delle mosse seguono Impostazioni &gt; Audio.
+- Filtra fonti e tag, leggi note e segui posizioni o collegamenti a fonti/video. I filtri delle fonti elencano libri, video e altre risorse. Le attribuzioni ai soli giocatori restano nei dettagli della posizione. I link OGS non inclusi aprono il browser. Le coordinate nelle note usano le stesse etichette della scacchiera, riutilizzando i numeri delle mosse o aggiungendo lettere.
+- Usa Verifica aggiornamenti dati nella barra per aggiornare il dizionario. I dizionari parziali segnalano le voci per cui mancano ancora note o continuazioni.
+
+### Ricerca schemi
+
+Crea una biblioteca SGF locale e cerca forme offline.
+
+- Crea o importa database e posiziona pietre. Area selezionata cerca forma esatta con rotazioni e riflessi. Scegli alternanza o nero/bianco manuale.
+- Importa SGF o cartelle. Solo partite 19x19 valide. Duplicati, file malformati, mosse illegali o fuori tavola vengono saltati. Lotti completati restano dopo interruzioni. Usa Gestisci database &gt; Unisci database per combinare le librerie in un nuovo database. Le origini non cambiano. I duplicati mantengono i valori del primo database, completano i campi mancanti e uniscono le etichette. Le istantanee restano nelle origini. Annullare elimina il nuovo database. Se una partita salvata non può essere indicizzata completamente, l’errore indica il database di origine e l’ID della partita. Scegli Riprova saltando le partite non valide oppure attiva Salta le partite che non possono essere indicizzate completamente prima di iniziare. Il messaggio finale elenca le partite saltate. Nessuna partita viene rimossa dai database di origine. Le prime mosse mancanti vengono ripristinate solo nel nuovo database quando i file SGF originali sono disponibili e riproducono i dati di ricerca di origine.
+- Esporta pacchetti .db per spostare o salvare database. Un .ps senza file associati è incompleto. Esporta prima di eliminazioni massive, pulizia o ricostruzioni grandi. Le esportazioni includono tutte le partite e gli indici necessari, indipendentemente dai filtri. Non trasferiscono la ricerca attiva a un altro dispositivo. Le importazioni non valide o non riuscite conservano il database esistente. Apri una volta un database interrotto prima di esportarlo per completare il recupero. Gli indici associati danneggiati vengono rifiutati durante l’importazione.
+- Gestione schemi modifica nomi/gradi e mostra anteprime. Ricostruisci indice usa SGF salvati. Reimporta se i dati originali mancano o sono danneggiati. La dimensione del goban è di sola lettura. Il limite di mosse conta mosse e passaggi della linea principale, ignorando commenti e altre varianti. Un intervallo di gradi invertito o senza gradi disponibili non trova partite. Usa Crea database dalla selezione in Gestisci partite per copiare le partite selezionate o tutte quelle filtrate se non ne selezioni singolarmente. Sono incluse anche le corrispondenze oltre la pagina caricata. Puoi scegliere di saltare le partite che non possono essere indicizzate completamente. Il messaggio finale segnala le partite saltate. Normalizza gradi conserva i gradi registrati. Compila i gradi vuoti o contrassegnati da ? nelle partite datate solo quando i gradi registrati più vicini, precedente e successivo, coincidono. Controlla l’anteprima. La pulizia automatica di nomi e gradi e l’azione ? conservano le correzioni verificate. Le modifiche manuali restano disponibili. I filtri per i gradi mancanti includono le partite con il grado indicato da ?.
+- I risultati aprono ramo, orientamento e colori corrispondenti, incluse pietre iniziali e passaggi. Un contorno segna l'area. I conteggi seguono la posizione. La lista delle partite si carica a gruppi mentre scorri. Le continuazioni sulla scacchiera, i conteggi e le percentuali di vittoria usano sempre tutte le partite corrispondenti. Durante l’aggiornamento viene indicata la ricerca in corso. Le etichette delle continuazioni nell’area selezionata seguono il giocatore di turno.
+- Esplora statistiche, grafici per data e profili o Indovina la prossima mossa. Stima approssima il vantaggio con regole e komi del record. Apri KataGo per analisi. Attiva Mostra lezioni corrispondenti nel menu a tre punti della ricerca schemi per vedere lezioni per la posizione e l’area visualizzate. Disattivalo per nasconderle. La scelta viene ricordata. L’icona dello schema apre la ricerca dedicata con quello schema. I filtri dei giocatori e delle date delle partite non influiscono sulle lezioni. Trascina il bordo di una barra laterale per cambiarne la larghezza. Le aree sono invisibili e mostrano il cursore di ridimensionamento al passaggio. Il doppio clic ripristina la larghezza. Entrambe vengono ricordate e si adattano per lasciare spazio al goban nelle finestre strette.
+- Salva istantanee per ritrovarle. La cronologia locale scade in sette giorni. Le istantanee ripristinano l’area di ricerca e i filtri salvati. Le partite eliminate non contribuiscono più alle continuazioni. Le statistiche delle istantanee usano i metadati attuali delle partite. Le istantanee danneggiate lasciano intatta la ricerca corrente.
+
+### Goban locale
+
+Tavola libera per idee, modifiche e salvataggio SGF.
+
+- Crea varianti nell'albero e naviga con controlli o rotella. L'importazione SGF conserva pietre iniziali e turno. Commenti e marcatori vengono salvati durante la modifica. Importazione ed esportazione SGF conservano annotazioni e note di ogni nodo.
+- Usa Cronologia modifiche per annullare o ripetere mosse, commenti, segni, disegni e modifiche alle varianti. La navigazione delle mosse è separata. Fai clic destro o tieni premuto un nodo per copiarne la variante o incollarne una lì. I metadati SGF importati vengono conservati al salvataggio.
+- Aggiungi marcatori, libertà, stati o disegni. Salva SGF dal dialogo desktop o condivisione mobile. Informazioni sulla partita permette di modificare nomi, gradi, regole, komi e risultato. Le modifiche vengono salvate con lo studio e usate per salvare SGF e aprire in KataGo.
+- Stima funziona localmente senza KataGo. Clicca una pietra per alternare gruppo morto/vivo, un punto vuoto per nero, bianco o neutro. La proprietà manuale sopravvive ai cambi dei gruppi morti.
+- Trascina la finestra di stima per spostarla. La posizione viene ricordata. Mantiene la posizione del tavoliere al momento dell’apertura, quindi chiudila e riaprila per stimarne un’altra.
+
+### Partite professionistiche
+
+Sfoglia le partite professionistiche di Go negli archivi pubblici.
+
+- Cerca per torneo o giocatore. Pro Records si apre con Igomely. Il risultato compare se almeno un giocatore è indicato come professionista. Aprilo per rivedere la partita, scaricare il suo SGF o analizzarla con KataGo. Le partite in diretta sono nella scheda Gioca.
+
+### Stanze didattiche
+
+Tavola condivisa con chat, voce insegnante e uno studente abilitato a parlare.
+
+- Apri Gioca &gt; Aule e inserisci la password una volta per dispositivo. Crea o entra in una stanza. Le stanze possono avere altre password.
+- L'insegnante controlla gli strumenti SGF, la voce, lo studente relatore, la stima, i colori e l'appartenenza alla stanza. I commenti SGF, i marcatori e il giocatore da spostare vengono conservati. Le correzioni territoriali sono condivise.
+- Gli insegnanti possono annullare o ripetere le modifiche dalla cronologia e copiare o incollare varianti dal menu dell’albero. Le mosse degli studenti avviano una nuova cronologia. I metadati SGF importati vengono condivisi e conservati al salvataggio.
+- Gli studenti assegnati giocano il proprio colore al turno. Gli osservatori guardano, ascoltano e chattano.
+- Le stanze si chiudono dopo cinque minuti di assenza dell’insegnante, anche se non entra mai. Tutti i partecipanti dovrebbero tenere SWHub aggiornato per garantire la compatibilità della scacchiera condivisa e della voce.
+
+### Revisione SRS e modalità Fantasma
+
+SRS ripropone errori. Fantasma allena a immaginare pietre nascoste.
+
+- Gli errori entrano in SRS automaticamente, tranne Esame personalizzato &gt; Da SRS. Frenesia usa l'impostazione di tracciamento errori.
+- Premi Gioca in Revisione SRS per scadenze senza tempo. Toccare un'anteprima avvia pratica normale.
+- Risposte corrette allungano l'intervallo in base alla velocità fino a 30 giorni. Un errore azzera la serie e torna dopo un minuto. Cinque ripassi corretti consecutivi completano il problema.
+- Fermati quando vuoi. Le risposte conservano statistiche, gli altri restano da ripassare. Uscire senza rispondere non salva cronologia. Sessioni parziali mostrano Interrotto, complete Ripassato senza voto globale. Anche il vecchio storico mostra Ripassato senza cambiare conteggi.
+- Aggiungere o togliere preferiti non cambia SRS. Completare SRS conserva il preferito.
+- La sincronizzazione conserva ripassi locali più nuovi se il cloud è invariato. Se entrambi cambiano programma, prevale il ripasso più vicino.
+- Fantasma nasconde pietre dopo il ritardo scelto nelle Impostazioni.
+
+### Controlli e timer dei problemi
+
+Su schermi larghi trascina il divisore laterale. La larghezza viene ricordata.
+
+- Gli esami mostrano quanti errori restano per passare. Frenesia inizia con tre vite. SRS e pratica non limitano errori.
+- Uscire dall'esame senza risposte non salva cronologia né conta come fallimento. Sessioni parziali mostrano Interrotto e contano solo risposte. Esami completi usano la regola normale anche uscendo dopo l'ultima risposta. Timeout conta come errore.
+- Precedente si ferma alla prima domanda. Rivedere o riprovare conserva risultati e statistiche originali. Reimposta funziona con Stato e Conteggio difficile. Mostra soluzione rivela il punteggio dopo l'inserimento.
+- Classificata salva variazioni di grado appena rispondi. Uscire o rivedere problemi le conserva.
+- I problemi a tempo pronunciano gli ultimi nove secondi secondo la voce scelta. I cronometri crescenti sono silenziosi.
+- Dopo un tentativo o in revisione, tag forma/tecnica supportati collegano a Sensei’s Library. Nascosti durante risposta, nuovo tentativo o altra soluzione.
+
+### Esami personalizzati
+
+Scegli origine, filtri e quantità, fino a 10.000 problemi.
+
+- Da SRS include problemi registrati compatibili anche futuri. Registra statistiche se abilitate ma non cambia scadenze e serie SRS.
+- Da Preferiti usa i salvati. Gruppi SRS e preferiti sono fissati all'inizio, ogni problema una volta.
+- Solo problemi unici esclude qualsiasi problema mai risolto correttamente, anche sbagliato dopo. Ogni rimanente compare al massimo una volta.
+- Se i disponibili sono meno, l'esame è più corto. Amplia filtri. I preset conservano opzioni. Ripeti riusa il gruppo originale.
+
+### Preferiti
+
+Salva problemi da ritrovare.
+
+- Scegli Salva nei preferiti nel menu del problema. Usa lo stesso per rimuovere.
+- Apri Puzzle &gt; Preferiti. Ordina per Recenti o Grado, tocca per risolvere o rimuovi dal menu.
+- Preferiti locali e sincronizzati con statistiche. Risolvere non rimuove. Gli esami personalizzati possono usarli.
+
+### Raccolte e Argomenti
+
+Le raccolte sono gruppi. Argomenti allena un tipo o tecnica.
+
+- Anteprima, poi inizia o continua. Il migliore confronta precisione, poi tempo. Uscire dopo l'ultima risposta salva il risultato completo. Continua recupera anche sessioni salvate già interamente risposte.
+- Righe raccolta/sezione mostrano grado medio e quota di problemi distinti risolti bene. Contano anche altri modi. Separato dal punteggio della sessione.
+- In Argomenti scegli tag o sottotag e intervallo di grado. Include Stato e Conteggio.
+
+### Trovare un problema per schema
+
+Apri Trova problema da Puzzle e scegli ricerca per schema.
+
+- Posa almeno tre pietre nere o bianche per attivare Trova.
+- Scegli nero o bianco, poi clicca o trascina per posare le pietre o cambiarne il colore. Vuoto cancella le pietre con un clic o trascinando.
+- Limita tipi e gradi. Le pietre richieste devono stare dentro la tavola corrispondente. Sugli schermi larghi, i controlli e Trova sono nella barra laterale sinistra accanto alla tavola. Sugli schermi stretti, i controlli sono sotto la tavola e Trova resta in basso.
+
+## Profilo e progressi
+
+Gradi, statistiche, serie e risultati.
+
+### Pagina Io
+
+I progressi a colpo d'occhio.
+
+- Tocca l'avatar per cambiarlo. Accanto trovi nome e distintivo del grado massimo risolto.
+- Controlla soluzioni uniche, attività Oggi/Settimana/Mese/Totale e record personali.
+- Condividi statistiche e grafici come immagine o sincronizza con nome e chiave.
+
+### Profili di gioco
+
+Trova grafici pubblici sotto la mappa attività in Io.
+
+- Modifica identità per nomi server o PIN EGD. Accessi profilo separati da Gioca, inserisci qui credenziali se richieste. EGD richiede solo PIN, Fox solo nome. Tygem usa il soprannome del giocatore e credenziali di accesso separate.
+- Filtra fonti per gradi e vittorie/sconfitte dell'ultimo anno. Copertura variabile: KGS solo sei mesi di risultati. Consulta note di copertura.
+- I grafici restano in cache tra schede e riavvii dell’app per un massimo di sette giorni. Dopo sei ore riaprire Io aggiorna fonti pubbliche silenziosamente. I vecchi restano fino ai nuovi dati, anche cambiando account. Ogni server aggiorna da solo. Caricamento compare solo senza grafico precedente. Aggiorna non usa KataGo.
+- KGS accede solo con Aggiorna o Salva e aggiorna, mai aprendo Io. Usa account distinto se un altro client è collegato. Accedere allo stesso account normale può scollegarlo.
+- I grafici server sono separati da statistiche e confronto HumanSL Game Focus.
+
+### Classifiche e sincronizzazione
+
+Competi in Frenesia, Classificata, Esame di grado, Esame finale e Breakthrough.
+
+- Scegli ultimi 1, 7, 30, 365 giorni o Sempre. I tentativi mantengono date originali.
+- Breakthrough usa il livello massimo, Classificata la difficoltà massima risolta. Esami usano grado superato e risposte corrette. Pari grado e punteggio condividono posizione.
+- Frenesia sceglie la sessione migliore per risposte corrette, poi difficoltà. Grado e conteggio vengono da quella sessione.
+- Aggiorna aprendo o tornando, cambiando filtri, manualmente o ricevendo aggiornamenti a pagina attiva.
+- Scegli nome unico e conserva password/chiave. Usa stessi dati su dispositivi con versioni compatibili di app e problemi. Chiavi perse non recuperabili.
+- I tentativi si salvano prima localmente. Sincronizza dopo modalità supportate, all'avvio o in Io &gt; Sincronizza statistiche. Interruzioni e quote non impediscono salvataggi locali.
+- Sincronizza statistiche supportate e identità classifica. Vedi Dati e backup per copie separate.
+- I backup nel cloud scadono dopo 365 giorni senza una sincronizzazione riuscita. Nome utente, chiave di sincronizzazione e cronologia delle classifiche vengono conservati. Le statistiche locali restano sul dispositivo e possono essere caricate di nuovo. Se perdi il dispositivo dopo la scadenza, il backup nel cloud non può essere ripristinato. Le versioni precedenti dell’app devono essere aggiornate prima di sincronizzare un account il cui backup è scaduto.
+
+### Mappa attività
+
+Vedi giorni di pratica e serie in Io.
+
+- Dettagli in Puzzle &gt; Statistiche: Recenti, Grafici, Per grado, Per tipo e SRS.
+
+## Pagina Gioca
+
+Partite online, Carriera e sfide.
+
+### OGS, KGS e Pandanet (IGS)
+
+Accedi da Gioca con account server per giocare, osservare, chattare o sfidare. OGS offre l’accesso nel browser o con nome utente e password. I token del browser durano solo per la sessione corrente dell’app.
+
+- Ogni server controlla regole, orologi e azioni. Riprendi partite se supportato. Su schermi piccoli navigazione e strumenti passano a pannelli laterali. Le sezioni OGS lunghe su descrizione, valutazioni, attività e riconoscimenti sono inizialmente chiuse. Tocca un titolo per espanderlo. La cronologia mostra 20 partite per pagina. La sezione Partite attive è inizialmente chiusa e mostra tutte le partite quando viene espansa. In corso include tutte le partite, con quelle in cui tocca a te evidenziate e mostrate per prime. Le partite per corrispondenza su OGS mostrano il tempo sul tuo orologio anche mentre aspetti la mossa dell’avversario.
+- Profili OGS e Pandanet includono cronologia grado, anche aperti da partite Pandanet. Passa il mouse o tocca per grado e data. Riprova dopo errori. I grafici restano visibili durante gli aggiornamenti e quando torni a visualizzarli scorrendo.
+- Riepiloghi KGS nascondono email, Pandanet anche nascita. L'email account KGS resta modificabile.
+- Trascina bordo destro o sotto Giocatori per ridimensionare sale larghe. Entrambe le misure sono ricordate.
+- I record offrono Rivedi in SWHub, Apri in KataGo e Scarica SGF. KGS recupera dal server se il link pubblico fallisce.
+- Torna alla posizione live prima di giocare e attendi conferma mosse. Revisione e analisi seguono limiti server. Su OGS puoi chiedere di annullare una mossa dopo averne giocata una. Non è disponibile nel Rengo.
+- In Comunità di KGS trovi la casella per leggere, rispondere ed eliminare i messaggi offline. Usa il nome utente esatto. Se il destinatario è online, il testo si apre come bozza non inviata nella chat privata. Gli errori temporanei di connessione vengono ritentati con pause crescenti. Alla ripresa dell’app viene verificata la sessione esistente. Se un altro client accede o la sessione scade, accedi di nuovo. Mosse e messaggi in sospeso non vengono mai reinviati automaticamente.
+
+### Revisioni condivise OGS
+
+Apri un link o crea revisione da partita OGS.
+
+- Segui il presentatore o esplora rami con commenti, pietre iniziali, segni, territorio e disegni.
+- Per pubblicare servono permesso di controllo e presentazione attiva. Esplorare localmente non altera il live.
+- Non disponibili revisione IA a pagamento, trasferimento proprietà e moderazione.
+
+### Tygem
+
+Gioco, osservazione e partite di Go sperimentali in Gioca &gt; Tygem.
+
+- Seleziona un server Tygem e accedi. Ricordami salva un accesso riuscito su questo dispositivo. Dopo la disconnessione, usa il menu degli account salvati per sceglierne un altro.
+- Scegli Crea stanza per una stanza standard 19×19 con titolo/password facoltativi e condizioni controllate, oppure entra in una stanza in attesa. Puoi anche invitare un giocatore. Sono supportate partite classificate e amichevoli, handicap 2–9, mosse, passi e abbandono. Riprendi apre il posto di gioco confermato. Le condizioni supportano byo-yomi e incremento Fischer. Gli account Global supportati offrono anche inviti e stanze ordinarie 9×9. L’handicap 2–9 richiede 19×19. Le variazioni di grado confermate mostrano un messaggio. Il solo caricamento di un profilo non attiva un avviso di variazione del grado.
+- Osserva mostra l’elenco ricevuto, comprese stanze in attesa, attive, terminate, di revisione e trasmissione. Cerca numero, titolo, giocatore o grado, poi filtra o ordina. Osserva apre la stanza prima dell’inizio. Inserisci la password delle stanze protette. Un trattino indica tempo rimanente sconosciuto. Nelle stanze di revisione, la scacchiera segue la navigazione e le varianti temporanee dell’ospitante, anche dopo la fine della partita. I creatori possono avviare una revisione condivisa dalla sala d’attesa dopo l’approvazione del server. Il proprietario può assegnare un presentatore o consentire varianti. Se il server autorizza il tuo account Global, Sala di revisione/commento crea una scacchiera vuota 19×19. Il conduttore può pubblicare pietre e segni oppure invitare un partecipante a giocare a turno nella revisione. Trasmetti partita è disponibile da una partita pubblica 19×19 idonea se il tuo account Global ha il permesso del server e due posti stanza liberi. Una scacchiera condivisa separata segue la partita di origine. Le varianti temporanee sospendono la trasmissione finché non ritorni. Chiudere la scheda di origine mantiene il flusso fino alla chiusura della trasmissione. Apri stanza di origine torna alla scacchiera osservata.
+- I profili si aprono in finestre con ritratti, statistiche 19×19 e risultati recenti. La presenza nelle stanze si aggiorna in tempo reale. Usa il pulsante della stanza per osservare o Entra per un posto standard 19×19 libero. Partite registrate apre sul desktop una finestra spostabile e ridimensionabile con Le mie partite, Tutte le partite e la cronologia del giocatore. Le partite di Go offrono Scarica SGF, Apri in KataGo e revisione. Omok e Score offrono riproduzione in sola lettura ed esportazione SGF, senza KataGo. Le scacchiere usano aspetto e coordinate salvati. La riproduzione inizia dalla mossa zero. Usa i comandi delle mosse o il cursore per vedere la partita. Le stesse azioni sono disponibili su mobile. La stima del punteggio richiede un komi noto. Le azioni della stanza sono disponibili solo sul server connesso. Passa il puntatore sui nomi utente CJK per vedere una romanizzazione locale. Il nome originale e l’account rimangono invariati. Le schede dei giocatori e l’elenco degli utenti della stanza mostrano gli stessi ritratti, quando disponibili. Gli avatar della stanza vengono caricati solo quando sono visibili, con al massimo una richiesta ogni due secondi. Le immagini scaricate restano nella cache del dispositivo anche dopo il riavvio dell’app. Partite registrate mostra direttamente le schede 19×19, 9×9, Omok e Score. Ogni scheda conserva pagina e filtro quando passi a un’altra. Modifica profilo apre il sito di Tygem nel browser. Le scacchiere dei minigiochi e di Omok mostrano un anello sull’ultima pietra posata. Le posizioni iniziali e i passaggi non mostrano il marcatore dell’ultima mossa.
+- Il conteggio inizia dopo che entrambi i giocatori passano. Le richieste di annullamento e patta richiedono l’accordo dell’avversario. Annulla è attivo solo quando la posizione e lo stato della partita lo consentono. Il conteggio offre la marcatura manuale e il conteggio automatico nelle partite 19×19 supportate. Entrambi i giocatori verificano il punteggio e il server conferma il risultato. Le partite normali usano il punteggio territoriale coreano. L’arbitraggio IA resta indisponibile finché non viene verificato l’accesso gratuito o il costo in punti virtuali per il tuo servizio. Le partite normali 9×9 e 19×19 idonee offrono la rivincita finché entrambi i posti restano occupati. Verifica le condizioni precedenti e i colori scambiati, poi attendi l’accordo e la conferma del server.
+- L’abbinamento offre le opzioni native 19×19: 5 minuti con tre periodi di 20 secondi, 10 minuti con tre da 30 secondi o concordare il tempo. L’abbinamento apre automaticamente la stanza. Concordare il tempo richiede di controllare una proposta nella stanza. Annulla ricerca lascia la coda, Esci lascia la stanza in attesa. Apri Cambia server dalla barra sinistra su schermi ampi, oppure da Altro su schermi compatti. L’accesso e la selezione del server mostrano il numero di utenti online quando Tygem lo fornisce. Rifiuta partite controlla gli inviti in arrivo. La ricerca automatica disattiva temporaneamente l’opzione e le partite la attivano. Dopo viene ripristinata la scelta precedente alla ricerca o all’inizio della partita, salvo modifiche manuali. Gli account Global offrono anche 9×9, Omok 15×15 e Punteggio 19×19 nello stesso pannello Automatch, con la modalità standard. Sono accettate solo stanze senza posta. I minigiochi condividono i quattro posti delle stanze. In caso di disconnessione la scacchiera resta visibile senza ripetere mosse o riavviare la ricerca. Se Tygem ripristina una stanza esistente, termina o lascia quella partita prima di iniziarne un’altra. Quando lasci un minigioco, si attende che il server confermi la resa e l’uscita dalla stanza. Se la conferma non arriva in tempo, la stanza resta aperta e la richiesta non viene inviata di nuovo automaticamente. Score mostra un conto alla rovescia per scegliere la carta e seleziona l’ultima se non scegli in tempo. La scacchiera mostra i punti candidati del server come A–D. HP, turni e risultato finale provengono dal server. Nelle partite Omok 15×15 con regole Renju, le mosse vietate del Nero vengono bloccate spiegandone il motivo. Secondo le regole di Tygem, una linea di esattamente cinque ha la precedenza.
+- Usa il menu degli account salvati accanto a Nome utente, poi Connetti. È collegato un solo account Tygem alla volta. Gli account Global supportati possono conservare fino a quattro stanze ordinarie, quelle di trasmissione occupano due posti. Sugli schermi ampi, le schede numerate delle stanze sono centrate nella barra superiore e mantengono scacchiere e chat durante la navigazione. Messaggi ed Esci sono nella barra sinistra. Le stanze osservate emettono suoni solo quando selezionate. Una partita in corso a cui partecipi può continuare a emettere suoni in sottofondo. Messaggi include chat privata, amici, utenti bloccati e posta in arrivo. I profili consentono inviti a guardare. Traduci è disponibile nelle chat pubbliche, di stanza e private. Dopo una disconnessione, SWHub tenta tre nuovi accessi e ripristina le stanze dallo stato del server. Le azioni in sospeso non vengono mai reinviate. I profili offrono inviti a Omok senza puntata. La scacchiera separata usa le regole Renju e ha una propria chat. Aprila con il pulsante Omok in Gioca. L’invio dalla Posta in arrivo è disponibile su Global solo dopo che il server approva una quota gratuita. SWHub non riprova mai a inviare un messaggio a pagamento. Punti virtuali si apre nelle partite osservate idonee. Aggiorna il saldo prima di confermare ogni puntata o rosa da 10.000 PT. Le puntate sono disponibili prima della mossa 31 e le rose richiedono la tua puntata accettata. Acquisti e ricariche non sono disponibili. Se cambi server o ti disconnetti durante una partita, ti verrà chiesta conferma.
+
+### FoxWQ
+
+Apri Gioca &gt; FoxWQ e usa il tuo account Fox. Si collega direttamente, senza Wine. I controlli seguono la lingua dell'app. I messaggi dei giocatori mantengono il testo originale.
+
+- Play cerca partite, Watch trasmissioni, Users giocatori/amici e Chat la sala. Usa barra inferiore e menu su piccoli schermi, laterale su larghi. Nelle stanze la barra inferiore è nascosta nel layout compatto. Fox stabilisce il limite giornaliero degli abbinamenti rapidi. Gioca segnala quando è esaurito. Altre dimensioni e code di cattura appaiono quando Fox le comunica. Ogni scheda mostra dimensioni e limiti di grado. Le opzioni fuori dal tuo grado restano visibili ma non disponibili. Gli annunci ricevuti nelle trasmissioni offrono Chiudi e Non ricordarmelo più oggi e possono chiudersi automaticamente dopo un conto alla rovescia.
+- Apri i profili da Utenti, dalle stanze o dai nomi in chat. Le scadenze degli abbonamenti mostrano la data di fine e il periodo di abbonamento, se disponibili. Altre informazioni mostra ulteriori dettagli. Le mie partite e le partite del profilo offrono revisione, download SGF e Apri in KataGo. Le promozioni di Go e Feidao ricevute mentre Fox è visibile mostrano una breve animazione. L’annuncio vocale segue l’impostazione audio generale e la voce scelta.
+- Passa fra quattro stanze con le schede. Tavole osservate e chat continuano ad aggiornarsi. Torna a Live dopo cronologia o varianti locali. Gli annunci delle partite in evidenza restano nella chat di sistema. Guarda apre la stanza annunciata quando disponibile. Il suono degli annunci ha una propria impostazione. Durante una sequenza attiva di Flying Knife, il marcatore dell’ultima mossa segue ciascuna delle tre pietre e resta visibile tra le mosse. Un passaggio normale lo cancella.
+- Apri o aggiorna Regular Tasks, FineArt Tasks, Season Pass o Welfare per premi. Errori possono disabilitare Claim fino a nuovi dati.
+- Si ricordano Sound di Treasure e il suono di riscossione Welfare.
+- Stanza Ring e Bet Info mostrano conto alla rovescia. Zero locale non conferma chiusura. Attendi server.
+- Quiz permette di aumentare puntata sulla stessa risposta nei limiti. Controlla importo e costo. Puntate/premi pendenti non si reinviano automaticamente. Attendi conferma o usa Reopen dopo errore sessione se offerto. Durante una partita, il ripristino della connessione tenta fino a quattro nuovi accessi, mostrando l’ultima posizione confermata con i comandi disabilitati. Se non riesce, torni a Gioca. Le azioni in sospeso non vengono reinviate.
+- Estimate aiuta a esaminare una posizione. Non invia mai un risultato.
+
+### Modalità carriera
+
+Sali da 18K a 9D contro HumanSL.
+
+- Inizia a 18K o scegli altro grado. Colori e stile casuali, SGF salvati e revisione al termine.
+- Promozioni/retrocessioni usano soglie recenti Fox, inclusi doppi cambi. Gli stili possono ripetersi. La pagina iniziale mostra finestra, massimo e risultati.
+- Mantieni KataGo normale e HumanSL configurati. HumanSL sceglie mosse e passaggi adattati a grado/stile. KataGo gestisce resa, punteggio e revisione.
+- L'avversario parte due gradi HumanSL sotto quello mostrato e si adatta entro limiti ai risultati.
+- Per pratica non classificata usa Strumenti &gt; KataGo &gt; Guida al grado.
+- v0.2.11 azzera una volta vecchia Carriera a 18K. Aggiornamenti successivi conservano nuovi progressi. Statistiche normali invariate.
+
+### Sfide Tsumego
+
+Gareggia sugli stessi problemi con amici in una lobby comune.
+
+- Crea stanza con nome e password facoltativa o entra. Il soprannome viene ricordato.
+- L'host sceglie il numero di puzzle, il tempo, l'intervallo di rango e i tipi/tag. Chatta e preparati prima di iniziare. I puzzle Stato e Conteggio hanno controlli di risposta. Se mancano dei puzzle, aggiorna i dati del puzzle prima di partecipare.
+- I nuovi giocatori non possono unirsi a una battaglia in corso. Riapri la stessa stanza su questo dispositivo per riconnetterti mentre la stanza rimane disponibile. Le risposte accettate vengono conservate. L'host può iniziare una rivincita dopo il round.
+- Le stanze scadono un minuto dopo che tutti si sono disconnessi. Tutti i partecipanti dovrebbero tenere SWHub aggiornato affinché i risultati delle sfide funzionino correttamente.
+
+### Variant Server
+
+Gioca su variant.baduk.club da Gioca &gt; Server varianti.
+
+- Imposta nome in Profilo. Identità ospite locale separata dal browser. Partite &gt; In corso riporta ai tuoi posti.
+- In Crea, seleziona più varianti per combinarle. Le opzioni incompatibili sono disabilitate. Le tavole personalizzate supportano da 2 × 2 a 52 × 52, sei modelli, strumenti Terra/Acqua/Stella, disegno trascinando e copia/incolla. Le bozze si salvano automaticamente. Sui telefoni i punti delle tavole grandi sono piccoli. Le nuove partite usano per impostazione predefinita 19 × 19 con 5 minuti più 20 secondi per mossa. L’acqua esterna inutilizzata viene nascosta e dopo Z le colonne sono AA, BB, CC.
+- Occupa un posto libero o condividi un invito. Preparazione nascosta, carte Joseki, colori multipli, Zen e Team Go/Rengo seguono le regole del server. Katachi permette di scegliere una carta privata e posarne le pietre o scartarla. La modalità carta intera offre rotazione e riflessione. Durante la posa puoi annullare una pietra o la carta. Le pietre magnetiche scorrono secondo le regole del server.
+- Dopo passaggio segna gruppi morti e punti senza punteggio, poi accetta. Cronologia per spettatori e giocatori conclusi. Gli attivi non rivelano pietre nascoste tramite cronologia.
+- Revisione apre copia locale con varianti e Stima. Per varianti speciali modifica con colore o Gomma. Non simula regole speciali e catture. Modifiche fino alla chiusura.
+- Uscire dalla schermata mantiene il posto. Alla riconnessione, le mosse attendono una posizione aggiornata. Nel menu della stanza, Controlli della tavola cambia l’indicatore dell’ultima mossa e i comandi di mouse e tastiera di Katachi. Aspetto, animazione e suoni usano le impostazioni dell’app.
+
+## Aspetto e controlli
+
+Personalizza aspetto, suono e uso.
+
+### Colori e disposizione
+
+Scegli palette scura in Impostazioni &gt; Aspetto &gt; Palette app.
+
+- Verde foresta predefinito, Blu oceano, Viola, Ambra o Rosa. Cambi immediati e ricordati.
+- La disposizione segue finestra e testo. Barre larghe di Puzzle e KataGo ridimensionabili. I tablet Android passano automaticamente alla disposizione compatta in verticale e ampia in orizzontale quando lo spazio lo consente. Le finestre strette a schermo diviso si adattano allo spazio disponibile.
+- Linux usa barra titolo nativa compatta. Impostazioni desktop e font ne influenzano altezza.
+
+### Temi tavola e pietre
+
+Cambiali ovunque in Impostazioni &gt; Aspetto.
+
+- Scegli tema incluso o Personalizzato ed espandi Tavola e pietre personalizzate per immagini tue. Conserva file sul dispositivo.
+- Pietre nere e bianche personalizzate dimensionabili separatamente 50%–200%. Ripristina riporta ciascuna al 100%.
+
+### Posizionamento irregolare e animazione
+
+Aspetto meno rigido senza cambiare punti giocati.
+
+- Il posizionamento irregolare aggiunge piccoli scarti stabili, adattati alle pietre vicine per evitare sovrapposizioni. L’animazione aggiunge una leggera oscillazione alla posa e piccoli spostamenti al contatto. Le due opzioni si possono disattivare separatamente.
+- BadukTV elimina ombre conservando cursore, posizionamento e animazione.
+
+### Coordinate della tavola
+
+Scegli interne, esterne o nascoste in Aspetto.
+
+- Etichette interne riducono spazio su piccoli schermi. Scelta ricordata per tutte le tavole.
+- Abilita scorciatoia globale coordinate per alternarle.
+
+### Preferenze problemi
+
+Regola pratica in Impostazioni &gt; Preferenze.
+
+- Colori/orientamento casuali o gioca sempre Nero.
+- Imposta Avanti automatico, tracciamento e visualizzazione errori.
+- Conteggio/Stato bloccano interazione predefinita contro risposte accidentali. Conteggio difficile richiede vantaggio in punti.
+
+### Suono
+
+Regola volumi pietre, interfaccia e voce con pulsanti di prova.
+
+- Scegli due raccolte di suoni casuali delle pietre. Le tavole di gioco e studio condividono queste impostazioni audio. Se l’audio non è disponibile, l’app continua senza suono. Riavvia l’app dopo aver ripristinato il dispositivo audio.
+- Voci in inglese, cinese, spagnolo, giapponese, coreano e russo.
+
+### Scorciatoie e gesti del mouse
+
+Imposta tasti desktop in Impostazioni &gt; Scorciatoie. Gesti mouse attivi senza abilitare tasti.
+
+- Premi F1 per cercare e modificare le scorciatoie per nome, gruppo o tasto. F2 apre le Impostazioni. Entrambe sono inizialmente attive e possono essere modificate o disattivate. Le altre scorciatoie suggerite sono inizialmente disattivate.
+- Abilita proposta o registra combinazione. Un'associazione per azione. Cancella la rimuove. Ripristina riporta predefiniti o associazione comune per eccezione di pagina.
+- Durante digitazione scorciatoie sospese, tranne ricerca e Torna alla tavola abilitata nelle stanze online. Tasti normali di testo/focus funzionano.
+- Globale include dialoghi e Apri Joseki/Ricerca. Strumenti studio include Goban locale. KataGo include importazione Game Focus e pausa/ripresa.
+- Mostra/nascondi navigazione in Globale (proposto Ctrl+Shift+N) libera spazio e ricorda scelta. Tasti e mouse funzionano. Passa/Abbandona online restano. KataGo nasconde tutta fascia inferiore, Passa e stato motore inclusi. Anche Contributo nasconde tutta la barra inferiore. Pausa resta disponibile nei controlli della sessione.
+- Indietro globale propone Alt+Left. Escape gestisce dialogo o azione corrente, anche arresto KataGo. Uscite Puzzle e Ricerca mantengono conferme. Tasti personalizzati invariati.
+- Gioco online propone P per riproduzione e Ctrl+P per Passa su OGS, KGS, Pandanet e Fox. Riproduzione scorre storia, non gioca per te. Abilita o cambia in Scorciatoie.
+- Gesti dove consentiti. Gioco live, punteggio, anteprime e permessi possono limitare navigazione/modifiche.
+
+#### Tavola e cronologia
+
+- **Alt + clic sinistro su pietra** — Vai al suo posizionamento nel ramo corrente. Pietre iniziali vanno alla preparazione. Vuoti non agiscono. Rilascia sulla stessa pietra. Esercizi lo consentono dopo risposta o rivelazione.
+- **Rotella mouse** — Scorri storia su tavola o controlli.
+- **Ctrl + rotella** — Su: inizio principale. Giù: fine principale. Nelle anteprime resta sulla linea. Ctrl precede Shift.
+- **Shift + rotella** — Indietro o avanti dieci mosse nella storia disponibile.
+- **Clic nodo albero** — Vai alla posizione. Destro per azioni ramo disponibili.
+- **Clic grafico o riga mossa** — Salta alla mossa. Errori vanno subito prima.
+
+#### KataGo e revisione salvata
+
+- **Passa su link mossa o variante** — Anteprima linea. Clic in Dettagli per fissarla.
+- **Rotella su anteprima** — Scorri mosse senza cambiare posizione selezionata.
+- **Clic centrale sulla tavola KataGo** — Salva anteprima attiva come variante dove modificabile. Revisioni salvate restano sola lettura.
+- **Clic, trascinamento o rotella su cursore** — Cambia valore. Cursori numerici KataGo supportano rotella.
+
+#### Modifica e disposizione
+
+- **Clic destro su punto** — Rimuove segni Locale/Aula. Pone Bianco in Ricerca manuale. Alterna punto senza punteggio in varianti.
+- **Trascina sulla tavola** — Usa strumento: dipingi pietre Locale/Aula, seleziona area o disegna.
+- **Clic nella stima** — Alterna gruppo vivo/morto o proprietà dei vuoti.
+- **Trascina bordo o divisore** — Ridimensiona pannello supportato. Nelle stanze trascina sotto Giocatori per altezza.
+- **Trascina finestra di stima** — Trascinala per spostarla. La posizione viene ricordata. Le dimensioni si adattano automaticamente.
+- **Clic destro anteprima problema** — Apre menu dove disponibile. Su touch premi a lungo.
+- **Rilascia file partita** — Carica SGF/GIB/NGF supportato su tavola compatibile.
+
+- Dialoghi Fox e colonne ridimensionabili, dialoghi anche spostabili. Tieni premuti controlli puntata supportati per ripetere o clicca fuori per chiudere.
+
+## Puzzle e note
+
+Backup, aggiornamenti e aiuto.
+
+### Aggiornamenti app
+
+Le versioni di produzione verificano la disponibilità di aggiornamenti a ogni avvio dell’app.
+
+- Leggi note e scegli Aggiorna, Dopo o Pagina versione per scaricare manualmente. Download annullabili. Note riappaiono dopo aggiornamento. Le versioni basate sulla data usano il formato AAAA.MM.GG.
+- Salva prima. Desktop può riavviarsi. Linux richiede AppImage scrivibile. Windows mantiene installazione/portatile. Android chiede permessi e conferma.
+- Da v0.2.12 o precedente, installa e apri prima v0.2.13 e attendi il completamento della preparazione dei dati prima di installare una versione successiva. Da v0.2.13 o v0.2.14, aggiorna normalmente. I dati esistenti vengono verificati prima dell’apertura. Le nuove installazioni non richiedono versioni intermedie.
+
+### Dati e backup
+
+Salva prima di reinstallare, cancellare dati o lavorare molto sui database.
+
+- Android: Impostazioni &gt; Backup e ripristino separa Statistiche e Game Focus. Statistiche esporta/ripristina swhub\_stats.db con storia, Preferiti, SRS, progressi Argomenti/Breakthrough e nome/chiave collegati. Tienilo privato. Ripristino sostituisce statistiche e collegamento locale.
+- Backup statistiche esclude impostazioni, Carriera, Game Focus, Ricerca e SGF. Salvali separatamente con immagini dei temi. Le password salvate usano l'archivio sicuro del dispositivo e non sono incluse in questi backup. Su Linux, sblocca il portachiavi del desktop prima di aprire SWHub.
+- Game Focus esporta swhub\_game\_focus.zip con tutti i profili, selezionato, partite, analisi, esercizi e storia. Chiudi anche analisi/importazioni prima del ripristino. Verifica il backup prima di sostituire tutta biblioteca locale. Non ripristina statistiche, motore o password.
+- Desktop usa Documents/SWHub. Salva swhub\_stats.db, cartelle intere Game-Focus e PS, SGF e altri file. Chiudi SWHub prima di copiare/ripristinare database manualmente. La pagina backup fotografa dati confermati senza copiare WAL a mano. Le cache temporanee usano la cartella cache del sistema e vengono pulite dopo sette giorni. Non sono backup delle librerie. Le installazioni Mac aggiornate possono conservare i dati in \~/Library/Containers/com.soumyak4.swhub/Data/Documents/SWHub. Mantieni quel contenitore durante l’aggiornamento.
+- Conserva una copia di swhub\_stats.db prima di reinstallare o cancellare i dati dell’app. Gli aggiornamenti normali mantengono le statistiche.
+- Game Focus usa Game-Focus/&lt;profile&gt;/game\_focus\_v2.db. Controlla profilo se mancano partite. Conserva vecchio game\_focus.db e reimporta originali. Non rinominarlo nel nuovo formato.
+- Log importazione schemi terminano \_import\_log.md accanto ai database, filtrabili in Gestione.
+
+### Puzzle importazione e segnalazioni
+
+Attendi grandi importazioni e costruzioni indici.
+
+- Controlla log per partite saltate o errori. SGF insoliti possono richiedere pulizia/reimportazione.
+- Per crash ripetibile invia passi, versione, sistema e SGF responsabile.
+
+### Configurazione e ottimizzazione OpenCL
+
+OpenCL accelera GPU compatibili ma il primo avvio può richiedere ottimizzazione lunga.
+
+- Sul desktop, usa la configurazione automatica oppure Locale &gt; Scarica KataGo nelle impostazioni di KataGo e scegli una versione OpenCL.
+- Controlla ottimizzazione e Pronto nella riga stato. Se fermo, cerca progressi/errori OpenCL nei log.
+- Ottimizzazione riuscita salvata per avvii più rapidi.
+
+### Schermo nero dopo aggiornamento
+
+Primo avvio può essere lento. Se resta nero, chiudi e riapri.
+
+- Se ricorre, segnala con log avvio se disponibili.
+- Fai backup prima di reinstallare/reimpostare. Schermo nero non implica database danneggiato. Eliminarlo o cancellare dati rimuove progressi locali.
+
+### Disponibilità funzioni
+
+Scopri cosa funziona offline e cosa richiede una connessione internet.
+
+- I problemi e i joseki scaricati, la scacchiera locale, la ricerca di forme e le revisioni salvate di Game Focus funzionano offline. KataGo locale funziona dopo la configurazione. Su Android, prima provalo e attivalo in Impostazioni &gt; KataGo locale. La configurazione confronta i motori locali scaricati compatibili. KataGo locale su Android è sperimentale.
+- Gioco online, importazioni profili, sincronizzazione e motori remoti richiedono rete. Database personali di schemi non inclusi.
+- La configurazione di problemi e Joseki mostra l’avanzamento di download, estrazione e controllo, insieme al tempo trascorso. La prima configurazione può richiedere alcuni minuti. Tieni SWHub aperto fino al termine. Su Android, lo schermo resta acceso mentre la configurazione è aperta.

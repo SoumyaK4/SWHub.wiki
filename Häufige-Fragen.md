@@ -1,0 +1,480 @@
+**SWHub v0.2.17**
+
+- [Überblick](#%C3%BCberblick)
+- [Lernen und Training](#lernen-und-training)
+- [Profil und Fortschritt](#profil-und-fortschritt)
+- [Spielen-Seite](#spielen-seite)
+- [Aussehen und Steuerung](#aussehen-und-steuerung)
+- [Probleme und Hinweise](#probleme-und-hinweise)
+
+## Überblick
+
+Ein kurzer Rundgang und Einstieg.
+
+### Warum SWHub?
+
+Rätsel lösen, Partien besprechen, offline lernen und gemeinsam Go spielen.
+
+### Wo fange ich an?
+
+Beginne mit Rätsel und entdecke danach die anderen Bereiche.
+
+- Rätsel: Training, Prüfungen, Sammlungen, Themen, Favoriten und SRS. Hier findest du auch Statistiken und Ranglisten.
+- Werkzeuge: Lokales Brett, KataGo, Game Focus, Joseki, Mustersuche, Profi-Partien und KataGo-Beitrag.
+- Spielen: Online-Server, Karrieremodus, Variantenserver, Tsumego-Duelle und Unterrichtsräume.
+- Ich: Fortschritt, öffentliche Spielerprofile, Teilen und Statistik-Synchronisierung.
+- Brauchst du Hilfe? [Kontakt aufnehmen](https://soumyak4.in/#socials-n-stuff)
+
+## Lernen und Training
+
+Partien besprechen, Rätsel lösen und Stellungen untersuchen.
+
+### BadukTube-Vorträge
+
+Öffne Vorträge und lade den Katalog einmal herunter, um Vortragstitel offline zu suchen.
+
+- Filtere nach Thema, Tag, Rang oder Kanal. Sammlungen behalten ihre festgelegte Reihenfolge. Die Download-Schaltfläche prüft Katalog-Updates. Das Mustersymbol zwischen Löschen und Download öffnet die Brettsuche nur für Lektionen. Neue Suchen beginnen im Modus Form. Die obere rechte 10×10-Ecke ist markiert und leere Punkte müssen übereinstimmen. Wähle einen anderen Bereich oder Ganzes Brett. Wähle Zugfolge, um gespielte Züge im Suchbereich zu finden. Klicke zum Ansehen auf eine Zeitmarke. Nach dem Herunterladen von Daten mit Videopositionen funktioniert die Suche offline. Beim ersten Öffnen nach dem Start von SWHub oder einer Datenaktualisierung kann eine kurze Vorbereitung erscheinen. Spätere Aufrufe verwenden die vorbereiteten Daten erneut. Nur indexierte Videos werden durchsucht. Unbekannte Punkte, beschnittene Bretter und Lücken können Treffer einschränken. Auf breiten Bildschirmen stehen Bearbeitungswerkzeuge und Suchoptionen in der linken Seitenleiste. Auf schmalen Bildschirmen stehen sie unter dem Brett. Die Optionen steuern erforderliche leere Punkte, Drehungen und Spiegelungen, Farbtausch und unsichere Punkte. Zurücksetzen steht neben Zugfolge. Bewege den Mauszeiger über ein Bedienelement, um Hilfe zu erhalten. Mit dem Mausrad über dem Lektionsbrett gehst du zurück oder vorwärts. Umschalt springt zehn Positionen, Strg zum Anfang oder Ende. Die Navigation stellt auch Schlagzüge, Zugrecht und Zugfolge wieder her. Über den Treffern scrollst du durch Videos. Zeitmarken sind zeitlich sortiert. Die Zugfolgensuche berücksichtigt auch korrigierte Varianten, wenn sie in den heruntergeladenen Daten enthalten sind.
+- Wähle einen Vortrag, um seine Videoseite auf yout-ube.com in SWHub zu öffnen. Internet ist erforderlich. Die YouTube-Schaltfläche öffnet das Originalvideo. Ist die eingebettete Wiedergabe nicht verfügbar, etwa weil sie eingeschränkt wurde, zeigt SWHub einen Hinweis mit Auf YouTube öffnen. Wenn die Seite nicht lädt, bietet die Fehleransicht Im Browser öffnen an. Die Vollbildsteuerung des Players füllt den Bildschirm ohne Symbolleiste. Mit Escape oder Zurück kehrst du zum Dialog zurück. Schließen oder ein Klick außerhalb des Dialogs beendet die Wiedergabe und gibt den Player frei.
+- Erfordert Android 7+, macOS 11+ oder Windows 10 1809+ mit Edge WebView2 Runtime. Unter Linux werden WebKitGTK 4.1 und GStreamer-Videocodecs benötigt. Ubuntu/Debian-Pakete: libwebkit2gtk-4.1-0, gstreamer1.0-plugins-bad und gstreamer1.0-libav.
+
+### Breakthrough und Themen
+
+Öffne Aufgaben &gt; Star. Fehlt ein Modus? Installiere das angebotene Aufgabendaten-Update und starte neu.
+
+- Breakthrough wechselt zwischen bestem Zug und Führung: 60 Sekunden pro Aufgabe, drei Fehler pro Durchgang. Die Rangliste zählt deine höchste Stufe. Diese Rätsel zählen nicht zu normalen Summen, Suche, Favoriten oder SRS.
+- Themen: Löse alle Rätsel eines Rangs, um den nächsten freizuschalten. Versuche und Freischaltungen werden lokal gespeichert und können synchronisiert werden. Es gibt keine Rangliste.
+- Wähle unter Rätsel &gt; Statistiken &gt; Diagramme den Typ Thema für gespeicherte Ergebnisse und aktuelle Erfolgsquoten. Unter Nach Typ zeigt Themen die Erfolgsquoten je Kategorie. Ab drei Kategorien und ausreichend Platz erscheint ein Netzdiagramm, sonst Balken mit Anzahl und Prozent. Themen erscheinen nicht unter Zuletzt. Sie zählen getrennt von normalen Rätsel und SRS.
+- Themen benötigt normales KataGo und HumanSL. Richte beides über das Zahnrad der Trainingsseite ein. Gegner verwenden ein HumanSL-Profil drei Ränge unter dem angezeigten oberen Rang.
+- Du hast drei Byo-yomi-Perioden zu 60 Sekunden. Bestehe mit mindestens 90 % geschätzter menschlicher Gewinnchance nach 40 weiteren Zügen beider Spieler oder im Endspiel nach beiderseitigem Passen. Ergebnisse zeigen Gewinnchance und geschätzten Punktestand, auch bei Zeitüberschreitung.
+
+### KataGo-Analyse und Einrichtung
+
+Öffne Werkzeuge &gt; KataGo für Zugvorschläge, Punktestand, Gewinnchance und Gebietskontrolle.
+
+- Desktop: Verwende die automatische Einrichtung, eine eigene lokale Engine oder einen entfernten WebSocket-Server. Android unterstützt heruntergeladene lokale und entfernte Engines. Die Einrichtung vergleicht kompatible CPU- und OpenCL-GPU-Downloads. Android verwendet für mehr Geschwindigkeit ein einziges kompaktes älteres Analysemodell mit geringerer Analysestärke. Das ursprüngliche HumanSL-Modell bleibt unverändert. Verwende bei einer bestehenden Installation „Downloads reparieren oder aktualisieren“, um das aktuelle Modell zu erhalten. Lokales KataGo unter Android ist experimentell. Führe den obersten Block „Open control panel“ aus. Nutze dann die Schaltflächen und Felder, ohne Code zu bearbeiten. Alle Codeblöcke sind standardmäßig eingeklappt. Stelle Modal-Server über ihre Einrichtungsnotebooks in Colab mit einer CPU-Laufzeit bereit. Wähle vor der Bereitstellung deinen Modal-Arbeitsbereich. Danach kannst du Colab schließen. Modal erfordert auch bei kostenlosem Guthaben eine gültige Zahlungsmethode für die GPU-Nutzung. Während der Einrichtung zeigt das Bedienfeld den aktuellen Schritt, die verstrichene Zeit und die letzten drei Protokollzeilen. Das vollständige Protokoll bleibt darunter. WebSocket-Fernverbindungen warten bis zu 90 Sekunden. Modal-Analyseserver erhalten zusätzlich bis zu fünf Minuten zum Starten. Prüfe bei Verbindungsfehlern die Serverprotokolle und die kopierte WebSocket-Adresse. SWHub weckt Modal-Analyseserver beim Verbinden automatisch auf.
+- Die automatische Einrichtung auf dem Desktop prüft Engine und Modelle, versucht kompatible GPUs und danach die CPU. Abbrechen beendet die Einrichtung. Bei Fehlern bleiben bisherige Einstellungen erhalten. Prüfe bei Zertifikatsfehlern Systemdatum, Uhrzeit und vertrauenswürdige Zertifikate. Du kannst SSL\_CERT\_FILE vor dem Neustart von SWHub auf eine vertrauenswürdige PEM-Zertifikatsdatei setzen.
+- Installiere auf dem Mac KataGo wie im Installationsdialog beschrieben und wähle dann Erkennen und optimieren. Bewahre die Engine außerhalb von SWHub.app auf. SWHub speichert beschreibbare Konfigurationskopien im Anwendungssupport-Ordner. Auf anderen Desktops findet Auto Setup eine kompatible Engine. TensorRT erfordert manuelle Einrichtung.
+- Mit Benchmark testest du deine aktuelle Desktop-Engine erneut. Öffne auf Android Einstellungen &gt; Lokales KataGo, lade beide Modelle herunter und teste sie. Aktiviere anschließend Lokales KataGo aktivieren. Die lokale Option bleibt bis dahin verborgen. Schalte sie dort aus, um lokale Analysen zu stoppen und entfernte Engines zu verwenden. Mit Downloads reparieren oder aktualisieren kannst du beschädigte Dateien reparieren oder nach neuen Engine-Downloads suchen. Während der Einrichtung bleibt der Bildschirm an. Das Sperren des Geräts oder Verlassen von SWHub bricht den Test ab.
+- Lade eine Partie über Dateiauswahl, Drag-and-drop oder Zwischenablage. Speichere oder kopiere SGF mit Kommentaren und optionaler Analyse. Lade- und Speicherordner werden gemerkt. Wenn du mehrere SGFs im Dateimanager öffnest, erscheint eine Auswahl. Wenn eine SGF-Datei mehrere Partien enthält, fragt „Speichern“ nach einer neuen Datei für die geöffnete Partie.
+- Neue Partie bietet Brettgröße, Regeln, Vorgabe, Komi, Spieler und Uhren. Der Unterrichtsmodus warnt vor Punktverlusten oder nimmt sie automatisch zurück.
+- Nutze Tiefenanalyse, Alle Züge analysieren, Alternativen suchen oder einen Interessenbereich. Grün markiert starke Züge, Rot mögliche grobe Fehler. Neue Standardwerte sind 500 Max visits, 200 Fast visits, 8 Sekunden Max time, 0,04 Wide root noise und aktiviertes Request ownership. Gespeicherte eigene Werte haben Vorrang. Besuche sind Suchbudgets pro Stellung, keine Mindestgeschwindigkeit pro Sekunde.
+- Analyse erläutert den nächsten aufgezeichneten Zug oder am Ende einer Variante den aktuellen Zug. Leere Positionen und reine Aufstellungen zeigen Empfehlungen. Details zeigt Spielmetadaten und SGF-Kommentare. Fehler-Schaltflächen und Berichtszeilen springen zur Position direkt vor dem Fehler.
+- Ziehe am inneren Rand einer Seitenleiste, um beide anzupassen. Allgemeine Einstellungen wählt die linken Vergleichsbretter. Keine zeigt stattdessen den Spielbaum. Hauptbrett-Variantenvorschau schaltet die Hauptvorschau um. Ziehe die Trennlinie unter dem KataGo-Diagramm, um seine Höhe zu ändern. Die Höhe wird gespeichert. Bei aktivierter Ranghilfe folgen die Züge beider Seiten in den empfohlenen Varianten dem gewählten Rangbereich. Die vollständige Partieanalyse erfasst die Stellungen im Spielbericht. Beim Erstellen der empfohlenen Variante prüft KataGo weitere Stellungen. Die Variante erscheint in der Analyse, sobald sie fertig ist.
+- Normale Analyse funktioniert ohne HumanSL. Für Rangwerkzeuge aktiviere das menschenähnliche Modell und starte neu oder verbinde erneut, falls die Statusmeldung es verlangt. Die lokale Android-Einrichtung lädt immer HumanSL.
+
+### KataGo-Rechenbeitrag
+
+Öffne Werkzeuge &gt; KataGo-Beitrag, um KataGo zu trainieren und seine Partien anzusehen.
+
+- Verwende lokales KataGo auf unterstützten Desktops oder einen sicheren Beitrags-Endpunkt. Android benötigt einen entfernten Endpunkt. Colab- und Modal-Anleitungen helfen beim Hosting. Führe den obersten Block „Open control panel“ aus. Nutze dann die Schaltflächen und Felder, ohne Code zu bearbeiten. Alle Codeblöcke sind standardmäßig eingeklappt. Stelle Modal-Server über ihre Einrichtungsnotebooks in Colab mit einer CPU-Laufzeit bereit. Wähle vor der Bereitstellung deinen Modal-Arbeitsbereich. Danach kannst du Colab schließen. Modal erfordert auch bei kostenlosem Guthaben eine gültige Zahlungsmethode für die GPU-Nutzung. Während der Einrichtung zeigt das Bedienfeld den aktuellen Schritt, die verstrichene Zeit und die letzten drei Protokollzeilen. Das vollständige Protokoll bleibt darunter. SWHub weckt Modal-Contribution-Server vor dem Verbinden automatisch auf.
+- Fertigstellen und stoppen beendet nach der laufenden Arbeit. Gepufferte Partien zählt nur im Betrachter vorgehaltene Partien, nicht alle Uploads. Auch rechteckige Partien sind sichtbar. Öffne die Viewer-Einstellungen über die Einstellungsschaltfläche oben rechts. Ziehe eine innere Seitenleistenkante, um die jeweilige Seitenleiste zu vergrößern oder zu verkleinern. Ziehe den Zwischenraum unter dem Diagramm, um seine Höhe zu ändern. Diese Größen werden gespeichert. Aktiviere „Bewertungsleisten anzeigen“ für Gewinnquoten- und Führungsleisten an gegenüberliegenden Bretträndern. Beide Zahlen gelten aus Sicht von Schwarz: Die Gewinnquote ist die Gewinnwahrscheinlichkeit von Schwarz, ein positiver Punktwert bedeutet einen Vorteil für Schwarz, ein negativer für Weiß. Fahre über eine Leiste, um die Zugnummer der bewerteten Stellung zu sehen. Die Auswahl wird gespeichert und kann während des Beitragens geändert werden. Im breiten Layout steht + oder − über dem Punktwert und % über der Gewinnquote.
+- Colab-Beiträge enden nach vier Stunden einschließlich Pausen. Modal hat ebenfalls vier Stunden Zeitlimit. Anbieterabbrüche können früher beenden. Beiträge über Colab benötigen eine geeignete kostenpflichtige Laufzeit mit positivem Recheneinheiten-Guthaben.
+- Colab-Notebooks für Analyse und Beiträge können Modelle und Versionen aus Google Drive wiederverwenden. Temporäre Downloads und Zugangsdaten landen nicht in diesem Cache.
+
+### Ranghilfe und Leistungsbericht
+
+Die Ranghilfe filtert Vorschläge. Der Leistungsbericht schätzt, zu welchen HumanSL-Rängen die gespielten Züge passen.
+
+- Wähle 20k bis 9d für Vorschläge und ungewertetes Training. Beim Wechsel bleibt die Analyse erhalten. Der wahrscheinlichste Rang für den Zug und die Ranglabels auf dem Brett beruhen auf dem gesamten Bereich.
+- Der Vorschlagsstil bevorzugt einfache, lokale, territoriale oder andere Züge. Er ändert Vorschläge, nicht den Gegner. Einfach und Steine sichern benötigen Gebietsanalyse. Stile sind in laufender Karriere und offline gespeicherten Besprechungen nicht verfügbar.
+- Der Leistungsbericht vergleicht beide Spieler, Punktverluste und Fehler für die ganze Partie und jede Phase. SGF-Namen und angegebene Ränge werden nach Möglichkeit genutzt.
+- Das Radar zeigt Eröffnung, Mittelspiel, Urteilsvermögen, Konstanz und Endspiel. Konstanz ist ein Prozentsatz. Die anderen Achsen zeigen geschätzte Ränge. Wähle eine Kategorie für Details, Rangstabilität und Züge zur Nachbesprechung. Hohle Markierungen bedeuten begrenzte Rangdaten. Fehlende Kategorien bleiben leer.
+- Stil beschreibt die Wahl in dieser Partie als gebietsorientiert, einflussorientiert oder ausgewogen. Der Marker zeigt die Balance. Ein Strich bedeutet zu wenige Daten. Das beschreibt Entscheidungen, keine Anpassungsfähigkeit, und ändert weder Vorschläge noch Gegner.
+- Konstanz ist der Anteil ausreichend analysierter Züge ohne Passen unterhalb der Fehlerschwelle für Punktverlust in den KataGo-Einstellungen. Zehn bewertete Züge sind nötig, HumanSL wird nicht benötigt. Höhere Werte bedeuten weniger Fehler. Dies ist eine beschreibende Statistik, kein Kyu-/Dan-Rang.
+- Wähle Konstanz für die Bewertungsabdeckung und den durchschnittlichen Punktverlust. Details zeigt konstante Züge, Fehler und grobe Fehler anhand deiner KataGo-Schwellen. Grobe Fehler sind in der Fehlerzahl enthalten. Änderungen der Schwellen aktualisieren Prozentwert und Zähler aus gespeicherten Verlusten ohne erneute Analyse. Fehlende oder oberflächliche Analysen werden ausgeschlossen. Game Focus fasst deine bewerteten Züge gespeicherter analysierter Partien zusammen.
+- Schätzungen benötigen mindestens zehn aussagekräftige Züge und alle 20k–9d-Profile. Fast gleiche Wahrscheinlichkeiten und Daten unterhalb der numerischen Genauigkeit gehen nicht ein. Seltene Züge oberhalb dieser Grenze können beitragen, wenn sie Ränge unterscheiden. Die Stabilität prüft gruppierte Stichproben, das Entfernen einzelner Entscheidungen und alternative Ränge. Breite Bereiche oder weniger als drei Blöcke bleiben mehrdeutig. Dies misst Modellempfindlichkeit, keine kalibrierte Ranggenauigkeit oder Serverwertung. Die vollständige Schätzung lädt fehlende Vergleiche.
+- Die Wahrscheinlichkeitsdiagramme unter der Gesamtschätzung beschreiben den angezeigten Zug. Der wahrscheinlichste Rang gibt an, welches Profil ihn am häufigsten wählen würde. Selbst auf diesem Rang kann der Zug selten sein. Der Punktvergleich verwendet die Bewertungen typischer Züge auf dem angegebenen Rang.
+- Neue Game-Focus-Besprechungen speichern Belege für Offline-Berichte. Ältere benötigen eventuell eine Neuanalyse für neue Diagramme. Nur gewertete Karrierepartien ändern den Karrierefortschritt.
+
+### Game Focus
+
+Importiere beendete Partien, untersuche Fehler und erstelle Ganzbrettübungen daraus.
+
+- Importiere lokale SGFs oder unterstützte Serverarchive. KGS und Pandanet benötigen unter Ich oder Spielen gespeicherte Zugangsdaten. Archive können weniger Verlauf liefern als angefragt. Gespeicherte Partien werden übersprungen. Game Focus importiert nur 19×19-Partien. Gib den Tygem-Spitznamen ein und speichere deine Tygem-Anmeldung unter Spielen.
+- Die automatische Analyse prüft jede Stellung mit 100 Besuchen und vertieft mögliche Fehler sowie die Zählstellung auf bis zu 1.000 Besuche. Maximalzeit und Gebietsdaten folgen den Engine-Einstellungen. Die kurze Analyse kann Fehler übersehen. Richte reguläres KataGo, HumanSL und einen aufgezeichneten oder gewählten Rang unter Importe / Partien ein. HumanSL-Vergleiche nutzen einen Besuch. Erneute Analyse aktualisiert gespeicherte Reviews. Der Fortschritt wird getrennt für Scan, Vertiefung, HumanSL-Prüfungen und Übungsvarianten angezeigt. Pause und Wiederholung behalten abgeschlossene Positionen. Lokale Android-Analysen können lange dauern.
+- Die Standard-Fehlerschwelle beträgt 1,5 Punkte. Du kannst sie und den Zielrang von 20k bis 9d ändern. Änderungen gelten für neue Analysen oder Neuanalysen, nicht für gespeicherte Besprechungen.
+- Das Dashboard kombiniert deine Züge aus allen gespeicherten analysierten Partien des gewählten Profils, unabhängig von den Partiefiltern. Die Radarmitte zeigt nur den geschätzten Gesamtrang. Wähle eine Achse für Belege, Punktverlust und Konstanzstatistiken. Stabilität wird durch erneute Stichproben ganzer Partien ermittelt. Einzelpartiebereiche zeigen Unterschiede bei mindestens zehn aussagekräftigen Entscheidungen pro Partie. Diagramme funktionieren offline und werden bei geänderter gespeicherter Analyse aktualisiert.
+- Neue Analysen vergleichen jeden Zug deiner Seite ohne Passen über den gesamten Bereich 20k–9d. Analysiere ältere Partien erneut, um die frühere Phasenstichprobe zu ersetzen. Seltene Züge können beitragen, wenn sich ihre Wahrscheinlichkeiten nach Rang deutlich unterscheiden. Fehlende, fast gleiche oder vernachlässigbare Daten bleiben unberücksichtigt. Breite oder randständige Treffer zeigen Keine klare Stilübereinstimmung. Dies vergleicht Zugentscheidungen, nicht gemessene Spielstärke.
+- Der Stil fasst strategische Entscheidungen über analysierte Partien als gebietsorientiert, einflussorientiert oder ausgewogen zusammen. Der Marker zeigt die Balance. Mindestens sechs ausreichend belegte Entscheidungen sind nötig. Ein Strich bedeutet zu wenige Daten. Das beschreibt Entscheidungen, keine Anpassungsfähigkeit, unabhängig von Rangprofilen.
+- Schwächen gruppiert Fehler nach Phase, Bereich und Schwere mit Genauigkeit für Letzte 10 oder Gesamte Zeit.
+- Gespeicherte Besprechungen öffnen offline ohne KataGo. Berichte, Vorschläge und stärkere Rangüberlagerungen nutzen gespeicherte Belege. Neue Engine-Abfragen sind nicht verfügbar.
+- Zugübungen enthalten akzeptierte Züge, Fortsetzungen, optionale Hinweisbereiche und einen eigenen Wiederholungsplan bis zwei Wochen. Antworten liegen ein bis vier Ränge über deinem Ziel, höchstens 9d, und benötigen gesuchte Bewertungen über einen halben Punkt besser als dein Zug. Stellungen ohne geeignete Antwort entfallen. Erneute Analyse ergänzt verpasste Chancen, gespeicherte Verbesserungswerte und rangbasierte Fortsetzungen der ersten Antwort. Zählübungen nutzen gespeicherte Schätzungen, erlauben 2,5 Punkte Abweichung und teilen den Übungsplan. Unbekannte Antwortbewertungen bleiben unbekannt. Alle Übungen bleiben offline.
+- Exportiere eine Übung, alle/fällige Übungen oder gewählte Kategorien als Mehrpartien-SGF. Überschneidungen werden bereinigt.
+- Erfolgreiche Neuanalyse aktualisiert Übungen, erhält passende Verläufe und entfernt ungeeignete Stellungen. Pausen oder Fehler erhalten die vorherige Besprechung und Übungen. Löschen einer Partie entfernt Analyse, Übungen, Übungsverlauf und Beitrag zum Übersichtsvergleich. Danach ist ein erneuter Import möglich.
+- Android: Einstellungen &gt; Sichern und wiederherstellen &gt; Game Focus exportiert alle Profile, das ausgewählte Profil, Konten, Partien, gespeicherte Analysen, Übungen und Verlauf als ZIP. Schließe Game Focus vor dem Wiederherstellen. Nach Prüfung wird die gesamte lokale Bibliothek ersetzt. Trainingsstatistiken, KataGo-Einstellungen und Serverpasswörter sind getrennt.
+
+### Brettfoto importieren
+
+Nutze Lokales Brett &gt; Brett scannen &gt; Stellung scannen oder KataGo &gt; Bild zu SGF.
+
+- Wähle ein Bild, richte vier Gitterecken aus und wähle die Brettgröße. Für Teilbretter wähle Zeilen, Spalten und Zielecke auf 9x9, 13x13 oder 19x19.
+- Passe die Empfindlichkeit an, korrigiere Steine, wähle den nächsten Spieler und prüfe die Vorschau vor dem Ersetzen.
+- Die Erkennung läuft auf deinem Gerät. Wähle für ein nummeriertes Diagramm unter Brett scannen den Eintrag Kifu zu SGF und prüfe die Zugnummern vor dem Speichern. Orange Markierungen weisen auf unlesbare oder doppelte Zugnummern hin. Wähle Nächste unklare Zugnummer, um den markierten Schnittpunkt mit einer Nahaufnahme zu prüfen.
+- Unter Werkzeuge kannst du mit Video zu SGF ein Brett live aufnehmen oder ein Video öffnen. Prüfe vor der Aufzeichnung die Ausgangsstellung. Beim Spiel mit Kamera gegen KataGo kannst du Farbe, Rang und Spielstil wählen und deine lokale oder Cloud-Engine nutzen. Beide Werkzeuge halten den Android-Bildschirm wach. Kamera gegen KataGo sagt die Koordinate, etwa D16, alle fünf Sekunden auf Englisch an, bis der Stein erkannt wird. Stelle für eine Zugrücknahme eine frühere Stellung wieder her oder pausiere und nimm den letzten Zug zurück. Die Lautstärke lässt sich in den Toneinstellungen unter Stimme ändern. Bei einer bestätigten Zugrücknahme behält Video zu SGF die frühere Fortsetzung als Variante. Ein sichtbarer Ring um den letzten Zug kann anzeigen, wer am Zug ist. Vor dem Start kannst du das Zugrecht ändern. Tippe während der Aufnahme auf das Diagrammsymbol, um den KataGo-Punktebalken und den Verlauf zu sehen. Positive Werte bedeuten einen Vorteil für Schwarz. Wenn im letzten Videobild ein Zug unbestätigt ist, prüfe ihn und wähle vor dem Speichern „Fehlende Züge ergänzen“.
+
+### Joseki
+
+Lade das Joseki-Wörterbuch unter Werkzeuge &gt; Joseki herunter und nutze es offline.
+
+- Erkunde Eckjoseki, Fuseki und Ganzbrettfolgen auf einem 19×19-Brett. Farben zeigen vorhandene Zugbewertungen. Verfügbare Folgen und Zugkategorien hängen vom installierten Wörterbuch ab.
+- Nutze Zugsteuerung oder Mausrad. Passen ist nur bei dokumentierter Pass-/Tenuki-Fortsetzung verfügbar. Zuggeräusche folgen den Einstellungen unter Einstellungen &gt; Ton.
+- Filtere Quellen und Tags, lies Stellungsnotizen und folge verwandten Stellungen oder Quellen-/Videolinks. Quellenfilter listen Bücher, Videos und andere Materialien auf. Reine Spielernamen bleiben in den Stellungsdetails erhalten. Nicht enthaltene OGS-Links öffnen im Browser. Koordinaten in Notizen verwenden passende Brettmarkierungen, entweder vorhandene Zugnummern oder zusätzliche Buchstaben.
+- Nutze Datenupdates prüfen in der Werkzeugleiste, um das Wörterbuch zu aktualisieren. Teilweise erfasste Wörterbücher kennzeichnen Einträge, bei denen noch Anmerkungen oder Fortsetzungen fehlen.
+
+### Mustersuche
+
+Erstelle eine lokale SGF-Bibliothek und suche offline nach Formen.
+
+- Erstelle oder importiere eine Datenbank und setze Suchsteine. Ausgewählter Bereich sucht die genaue Form samt Drehung und Spiegelung. Wähle abwechselndes oder manuelles Schwarz/Weiß.
+- Importiere SGFs oder Ordner. Unterstützt werden gültige 19x19-Partien. Duplikate sowie beschädigte, illegale oder außerhalb liegende Partien entfallen. Fertige Importpakete bleiben bei Abbruch erhalten. Unter Datenbanken verwalten &gt; Datenbanken zusammenführen werden Bibliotheken in einer neuen Datenbank kombiniert. Quellen bleiben unverändert. Duplikate behalten die Werte der ersten Datenbank, ergänzen fehlende Felder und kombinieren Markierungen. Schnappschüsse bleiben in den Quellen. Abbrechen verwirft die neue Datenbank. Kann ein gespeichertes Spiel nicht vollständig indiziert werden, nennt die Fehlermeldung die Quelle und Spiel-ID. Wähle Erneut versuchen und ungültige Spiele überspringen oder aktiviere vor dem Start Spiele überspringen, die nicht vollständig indiziert werden können. Die Abschlussmeldung nennt übersprungene Spiele. Aus den Quellen werden keine Spiele entfernt. Fehlende erste Züge werden nur in der neuen Datenbank wiederhergestellt, wenn die ursprünglichen SGF-Dateien verfügbar sind und die Suchdaten der Quelle reproduzieren.
+- Exportierte .db-Pakete verschieben oder sichern Datenbanken. Eine .ps-Datei ist ohne Begleitdateien unvollständig. Exportiere vor Massenlöschungen, Bereinigung oder großen Neuaufbauten. Exporte enthalten alle Partien und nötigen Suchindizes, unabhängig von aktuellen Filtern. Die aktive Suche wird nicht auf ein anderes Gerät übertragen. Ungültige oder fehlgeschlagene Importe erhalten die vorhandene Datenbank. Öffne eine unterbrochene Datenbank vor dem Export einmal, damit die Wiederherstellung abgeschlossen wird. Beschädigte Begleitindizes werden beim Import abgelehnt.
+- Die Musterverwaltung bearbeitet Namen/Ränge und zeigt Vorschauen. Suchindex neu aufbauen nutzt gespeicherte SGFs. Importiere Partien erneut, wenn Quelldaten fehlen oder beschädigt sind. Die Brettgröße ist schreibgeschützt. Max. Züge zählt Züge und Pässe der Hauptvariante, ohne Kommentare und andere Varianten. Ein umgekehrter Rangbereich oder ein Bereich ohne verfügbare Ränge findet keine Partien. Mit Datenbank aus Auswahl erstellen in Partien verwalten kopierst du markierte Partien oder alle gefilterten Partien, wenn keine einzeln markiert sind. Das umfasst auch Treffer außerhalb der geladenen Seite. Spiele, die nicht vollständig indiziert werden können, lassen sich ausdrücklich überspringen. Die Abschlussmeldung nennt übersprungene Spiele. „Ränge vereinheitlichen“ belässt eingetragene Ränge. Leere Ränge und ? werden bei datierten Partien nur ergänzt, wenn die nächstliegenden früheren und späteren Rangeinträge übereinstimmen. Prüfe die Vorschau. Die automatische Namens- und Rangbereinigung sowie die Aktion ? bewahren verifizierte Korrekturen. Manuelle Änderungen bleiben möglich. Filter für fehlende Ränge zeigen auch Partien mit einem als ? markierten Rang.
+- Ergebnisse öffnen den passenden Ast samt Ausrichtung, Farben, Vorgabesteinen und Passzügen. Ein Rahmen markiert den Trefferbereich. Zählungen folgen der aktuellen Stellung. Die Partieliste wird beim Scrollen in Gruppen geladen. Fortsetzungen auf dem Brett, Zählungen und Gewinnquoten berücksichtigen immer alle passenden Partien. Während der Aktualisierung wird die Suche angezeigt. Fortsetzungsmarkierungen für ausgewählte Bereiche folgen dem aktuellen Spieler am Zug.
+- Erkunde Stellungsstatistiken, Datumsdiagramme und Spielerprofile oder rate den nächsten Zug. Schätzen liefert eine ungefähre Führung nach aufgezeichneten Regeln und Komi. KataGo bietet Engine-Analyse. Aktiviere Passende Lektionen anzeigen im Drei-Punkte-Menü der Mustersuche, um Lektionen zur angezeigten Stellung und zum gewählten Bereich zu sehen. Deaktiviere es zum Ausblenden. Die Auswahl wird gespeichert. Das Mustersymbol öffnet die eigene Lektionssuche mit diesem Muster. Spieler- und Datumsfilter der Partien gelten nicht für Lektionen. Ziehe die Kante einer Seitenleiste, um ihre Breite zu ändern. Die unsichtbaren Bereiche zeigen beim Darüberfahren einen Größenänderungszeiger. Doppelklick setzt die Breite zurück. Beide Breiten werden gespeichert und lassen in schmalen Fenstern Platz für das Brett.
+- Speichere Musterschnappschüsse für später. Der lokale Suchverlauf verfällt nach sieben Tagen. Schnappschüsse stellen den Suchbereich und gespeicherte Filter wieder her. Gelöschte Partien tragen keine Fortsetzungen mehr bei. Schnappschussstatistiken berücksichtigen die aktuellen Partiedaten. Beschädigte Schnappschüsse lassen die aktuelle Suche unverändert.
+
+### Lokales Brett
+
+Ein freies Brett zum Ausprobieren, Bearbeiten und Speichern von SGFs.
+
+- Erstelle Varianten im Spielbaum und navigiere mit Steuerung oder Mausrad. SGF-Importe erhalten Vorgabesteine und Zugrecht. Kommentare und Markierungen werden beim Bearbeiten gespeichert. SGF-Import und -Export behalten Anmerkungen und Notizen jedes Knotens.
+- Über Bearbeitungsverlauf kannst du Züge, Kommentare, Markierungen, Zeichnungen und Variantenänderungen rückgängig machen oder wiederholen. Die Zugnavigation bleibt getrennt. Rechtsklick oder langes Drücken auf einen Baumknoten öffnet Kopieren und Einfügen. Importierte SGF-Metadaten bleiben beim Speichern erhalten.
+- Ergänze Markierungen, Freiheiten, Gruppenstatus oder Freihandzeichnungen. Speichere SGF über Desktop-Dateidialog oder mobiles Teilen. Unter Spielinfo ändern Sie Spielernamen, Ränge, Regeln, Komi und Ergebnis. Änderungen werden mit der Studie gespeichert und für SGF speichern und In KataGo öffnen verwendet.
+- Schätzen läuft lokal ohne KataGo. Klicke einen Stein, um die ganze Gruppe tot/lebend umzuschalten, oder einen leeren Punkt für Schwarz, Weiß und neutral. Manuelle Zuordnung bleibt bei Gruppenänderungen erhalten.
+- Ziehe das Schätzfenster, um es zu verschieben. Die Position wird gespeichert. Es behält die beim Öffnen angezeigte Stellung. Schließe und öffne es erneut, um eine andere Stellung zu schätzen.
+
+### Profi-Partien
+
+Stöbere in professionellen Go-Partien aus öffentlichen Archiven.
+
+- Suche nach Turnier- oder Spielernamen. Pro Records öffnet mit Igomely. Eine Partie erscheint, wenn mindestens ein Spieler als Profi ausgewiesen ist. Öffne sie zum Nachspielen, zum SGF-Download oder zur Analyse mit KataGo. Live-Partien findest du im Bereich Spielen.
+
+### Unterrichtsräume
+
+Gemeinsames Brett mit Chat, Lehrerstimme und einem Schülersprecher.
+
+- Öffne Spielen &gt; Unterrichtsräume und gib einmal pro Gerät das Zugangspasswort ein. Erstelle einen Raum oder tritt bei. Räume können eigene Passwörter haben.
+- Der Lehrer steuert die SGF-Tools, die Stimme, den Sprecher des Schülers, die Einschätzung, die Farben und die Raumzugehörigkeit. SGF-Kommentare, Markierungen und der zu bewegende Spieler bleiben erhalten. Gebietskorrekturen werden geteilt.
+- Lehrer können ihre Brettbearbeitungen über den Bearbeitungsverlauf rückgängig machen oder wiederholen und Varianten über das Baummenü kopieren oder einfügen. Schülerzüge beginnen einen neuen Bearbeitungsverlauf. Importierte SGF-Metadaten werden geteilt und beim Speichern erhalten.
+- Zugewiesene Schüler spielen ihre Farbe am Zug. Zuschauer können sehen, hören und chatten.
+- Räume schließen, wenn die Lehrperson fünf Minuten abwesend war, auch wenn sie nie beitritt. Alle Teilnehmenden sollten SWHub aktuell halten, damit Brettfreigabe und Sprache kompatibel bleiben.
+
+### SRS-Wiederholung und Geistermodus
+
+SRS bringt verfehlte Rätsel zurück. Der Geistermodus trainiert das Vorstellen versteckter Steine.
+
+- Verfehlte Rätsel gelangen automatisch ins SRS, außer Eigene Prüfung &gt; Aus SRS. Zeitrausch beachtet die Einstellung zur Fehlerverfolgung.
+- Drücke Start in SRS-Wiederholung für fällige Rätsel ohne Zeitlimit. Ein Vorschaubild startet gewöhnliches Training.
+- Richtige Antworten verlängern das Intervall nach Geschwindigkeit bis 30 Tage. Fehler setzen die Serie zurück und erscheinen nach einer Minute erneut. Fünf richtige Wiederholungen in Folge schließen die Aufgabe ab.
+- Höre jederzeit auf. Beantwortete Rätsel behalten Statistiken, unbeantwortete bleiben fällig. Vor der ersten Antwort entsteht kein Verlauf. Teilweise Sitzungen zeigen Gestoppt, vollständige Wiederholt ohne Gesamtnote. Älterer SRS-Verlauf zeigt ebenfalls Wiederholt bei unveränderten Zählungen.
+- Favoriten hinzufügen oder entfernen ändert SRS nicht. SRS-Abschluss erhält den Favoriten.
+- Sync erhält neuere lokale Wiederholungen bei unverändertem Cloud-Plan. Haben beide Geräte den Plan geändert, gewinnt der frühere Wiederholungstermin.
+- Der Geistermodus versteckt Steine nach einer in Einstellungen gewählten Verzögerung.
+
+### Rätselsteuerung und Uhren
+
+Auf breiten Bildschirmen lässt sich die Seitenleiste am Trenner skalieren. Die Breite wird gemerkt.
+
+- Prüfungen zeigen verbleibende erlaubte Fehler. Zeitrausch startet mit drei Leben. SRS und Training haben kein Fehlerlimit.
+- Eine Prüfung ohne Antwort zu verlassen speichert keinen Verlauf und zählt nicht als Fehlschlag. Teilsitzungen zeigen Gestoppt und zählen nur Antworten. Vollständige Prüfungen nutzen ihre normale Bestehensregel, auch beim Verlassen nach der letzten Antwort. Zeitüberschreitung zählt als Fehler.
+- Zurück stoppt bei der ersten Prüfungsaufgabe. Besprechen oder Wiederholen behält ursprüngliche Ergebnisse und Statistiken. Zurücksetzen funktioniert auch für Status und schweres Zählen. Lösung zeigen enthüllt die Zählantwort nach Punkteingabe.
+- Der Gewerteter Modus speichert Rangänderungen sofort nach der Antwort. Verlassen oder frühere Rätsel ansehen erhält sie.
+- Zeitaufgaben sprechen die letzten neun Sekunden mit deinen Spracheinstellungen. Aufwärtszähler bleiben still.
+- Nach Versuchen und beim Besprechen verlinken unterstützte Form-/Technik-Tags zu Sensei’s Library. Beim Antworten, Wiederholen oder Suchen weiterer Lösungen bleiben Links verborgen.
+
+### Eigene Prüfungen
+
+Wähle Quelle, Filter und Anzahl bis 10.000 Rätsel.
+
+- Aus SRS enthält passende registrierte Rätsel, auch zukünftig fällige. Prüfungsstatistiken werden bei Aktivierung gespeichert, SRS-Pläne und Serien bleiben unverändert.
+- Aus Favoriten nutzt gespeicherte Rätsel. SRS- und Favoritenmengen stehen beim Start fest. Jede gewählte Aufgabe erscheint einmal.
+- Nur einzigartige Rätsel schließt alle jemals richtig gelösten aus, auch bei späteren Fehlern. Jede übrige erscheint höchstens einmal.
+- Ist der Vorrat kleiner als angefragt, wird die Prüfung kürzer. Breitere Filter liefern mehr Rätsel. Vorlagen behalten Optionen. Wiederholen nutzt den ursprünglichen Vorrat.
+
+### Favoriten
+
+Speichere Rätsel für später.
+
+- Wähle Zu Favoriten im Rätselmenü. Dort kannst du sie auch entfernen.
+- Öffne Rätsel &gt; Favoriten. Sortiere nach Zuletzt oder Rang, tippe zum Lösen oder entferne Rätsel im Menü.
+- Favoriten werden lokal gespeichert und mit Trainingsstatistiken synchronisiert. Lösen entfernt sie nicht. Eigene Prüfungen können sie als Quelle nutzen.
+
+### Sammlungen und Themen
+
+Sammlungen sind Rätselsätze. Themen trainieren Typen oder Techniken.
+
+- Sieh eine Sammlung an und starte oder setze fort. Beste Ergebnisse vergleichen erst Genauigkeit, dann Zeit. Verlassen nach letzter Antwort speichert den Abschluss. Fortsetzen rettet auch zuvor vollständig beantwortete gespeicherte Durchgänge.
+- Sammlungs- und Abschnittszeilen zeigen mittleren Rang und Anteil verschiedener richtig gelöster Rätsel. Lösungen aus anderen Modi zählen mit. Dies ist vom Durchgangsergebnis getrennt.
+- Wähle in Themen einen Tag oder Untertag und Rangbereich. Status und Zählen sind enthalten.
+
+### Aufgabe nach Muster finden
+
+Öffne Aufgabe finden unter Rätsel und wähle Mustersuche.
+
+- Setze mindestens drei schwarze oder weiße Steine, um Suchen zu aktivieren.
+- Wähle Schwarz oder Weiß und klicke oder ziehe zum Setzen oder Ersetzen von Steinen. Leer entfernt Steine durch Klicken oder Ziehen.
+- Grenze mit Typen und Rängen ein. Geforderte Steine müssen innerhalb des passenden Bretts liegen. Auf breiten Bildschirmen befinden sich die Steuerelemente und Suchen in der linken Seitenleiste neben dem Brett. Auf schmalen Bildschirmen stehen die Steuerelemente unter dem Brett und Suchen bleibt am unteren Rand.
+
+## Profil und Fortschritt
+
+Ränge, Statistiken, Serien und Ergebnisse.
+
+### Ich-Seite
+
+Dein Fortschritt im Überblick.
+
+- Tippe auf den Avatar zum Ändern. Daneben stehen Name und höchster gelöster Rang.
+- Prüfe einzigartige Lösungen, Heute/Woche/Monat/Gesamt und persönliche Bestleistungen.
+- Teile Statistiken samt Spielerdiagrammen als Bild oder nutze Statistik-Sync mit Name und Schlüssel.
+
+### Spielerprofile
+
+Öffentliche Serverdiagramme stehen unter der Aktivitätskarte auf Ich.
+
+- Bearbeite Profilidentitäten für Servernamen oder EGD-PIN. Profilanmeldungen sind von Spielen getrennt. Gib nötige Zugangsdaten hier ein. EGD braucht nur PIN, Fox nur Namen. Tygem verwendet den Spitznamen sowie einen separaten Benutzernamen und ein Passwort zur Anmeldung.
+- Filtere Quellen für Rangverlauf und Siege/Niederlagen im letzten Jahr. Abdeckung variiert: KGS-Partieergebnisse umfassen nur sechs Monate. Beachte Quellenhinweise.
+- Diagramme bleiben bei Tabwechseln und App-Neustarts bis zu sieben Tage zwischengespeichert. Nach sechs Stunden aktualisiert Ich öffentliche Quellen still im Hintergrund. Alte Diagramme bleiben bis zu neuen Daten sichtbar, auch bei Kontowechseln. Server aktualisieren unabhängig. Laden erscheint nur ohne vorhandenes Diagramm. Aktualisieren braucht kein KataGo.
+- KGS meldet sich nur über Aktualisieren oder Speichern und aktualisieren an, nie beim Öffnen von Ich. Nutze ein separates KGS-Konto bei anderem verbundenem Client. Die Anmeldung am gleichen normalen Konto kann diesen trennen.
+- Serverdiagramme sind von Trainingsstatistiken und Game-Focus-HumanSL-Stilvergleich getrennt.
+
+### Ranglisten und Synchronisierung
+
+Wetteifere in Zeitrausch, Gewerteter Modus, Einstufungsprüfung, Endspielprüfung und Breakthrough.
+
+- Wähle letzte 1, 7, 30, 365 Tage oder Gesamt. Versuche behalten ihr ursprüngliches Datum.
+- Breakthrough wertet die höchste Stufe, Gewerteter Modus die höchste gelöste Schwierigkeit. Prüfungen werten höchsten bestandenen Rang, dann richtige Antworten. Gleiche Ränge und Punktzahlen teilen Plätze.
+- Zeitrausch wählt den besten Durchgang nach richtigen Antworten, dann Schwierigkeit. Rang und Anzahl stammen aus diesem Durchgang.
+- Ergebnisse aktualisieren beim Öffnen/Rückkehren, Filterwechsel, manuell oder bei Updates auf aktiver Seite.
+- Wähle einen eindeutigen Namen und bewahre Passwort/Sync-Schlüssel. Nutze dieselben Daten auf allen Geräten mit kompatibler App und Rätseldaten. Verlorene Schlüssel sind nicht wiederherstellbar.
+- Versuche werden zuerst lokal gespeichert. Sync läuft nach unterstütztem Training, beim Start oder über Ich &gt; Statistik-Sync. Ausfälle und Quoten verhindern lokales Speichern nicht.
+- Sync umfasst unterstützte Trainingsstatistiken und Ranglistenidentität. Daten und Sicherung erklärt getrennte Sicherungen.
+- Cloud-Sicherungen verfallen nach 365 Tagen ohne erfolgreiche Synchronisierung. Benutzername, Sync-Schlüssel und Ranglistenverlauf bleiben erhalten. Lokale Statistiken bleiben auf deinem Gerät und können erneut hochgeladen werden. Geht das Gerät nach Ablauf verloren, lässt sich die Cloud-Sicherung nicht wiederherstellen. Ältere App-Versionen müssen aktualisiert werden, bevor ein Konto mit abgelaufener Sicherung synchronisiert werden kann.
+
+### Aktivitätskarte
+
+Sieh Trainingstage und Serien auf Ich.
+
+- Mehr Details unter Rätsel &gt; Statistiken: Zuletzt, Diagramme, Nach Rang, Nach Typ und SRS.
+
+## Spielen-Seite
+
+Online-Partien, Karrieremodus und Rätselduelle.
+
+### OGS, KGS und Pandanet (IGS)
+
+Melde dich unter Spielen mit dem Serverkonto zum Spielen, Zuschauen, Chatten oder Herausfordern an. OGS bietet die Anmeldung im Browser oder mit Benutzername und Passwort. Browser-Tokens gelten nur für die aktuelle App-Sitzung.
+
+- Jeder Server bestimmt Regeln, Uhren und Aktionen. Laufende Partien können bei Unterstützung fortgesetzt werden. Auf kleinen Bildschirmen wandern Navigation und Werkzeuge in ausklappbare Menüs. Lange OGS-Abschnitte zu Beschreibung, Bewertungen, Aktivitäten und Ehrungen sind zunächst eingeklappt. Tippe zum Öffnen auf die Überschrift. Der Partieverlauf zeigt 20 Einträge pro Seite. Aktive Partien sind zunächst eingeklappt und zeigen nach dem Öffnen alle Partien. Laufende Partien zeigt alle Partien und hebt deine Züge hervor und listet sie zuerst auf. Bei OGS-Fernpartien siehst du die Restzeit auf deiner eigenen Uhr, auch wenn du auf deinen Gegner wartest.
+- OGS- und Pandanet-Profile zeigen Rangverläufe, auch aus Partien geöffnete Pandanet-Profile. Zeigen oder tippen für Rang und Datum. Ladefehler lassen sich erneut versuchen. Diagramme bleiben bei Aktualisierungen und beim Zurückscrollen sichtbar.
+- KGS-Zusammenfassungen verbergen E-Mail, Pandanet auch Geburtstage. KGS-Konto-E-Mail bleibt bearbeitbar.
+- Ziehe den rechten Seitenleistenrand oder unter Spieler, um breite Spielräume zu skalieren. Beide Größen werden gemerkt.
+- Aufzeichnungen bieten In SWHub besprechen, In KataGo öffnen und SGF herunterladen. KGS kann bei defektem öffentlichem Link vom Server laden.
+- Kehre vor dem Spielen zur Live-Stellung zurück und warte auf Zugbestätigung. Besprechung und Analyse folgen Serverbeschränkungen. Bei OGS kannst du erst nach einem eigenen Zug um Rücknahme bitten. In Rengo ist dies nicht verfügbar.
+- Unter KGS &gt; Community findest du das Postfach zum Lesen, Beantworten und Löschen von Offline-Nachrichten. Gib den genauen Benutzernamen ein. Ist der Empfänger online, öffnet sich dein Text als ungesendeter Entwurf im Direktchat. Bei vorübergehenden Verbindungsfehlern werden Versuche mit zunehmenden Abständen wiederholt. Beim Fortsetzen der App wird die bestehende Sitzung geprüft. Meldet sich ein anderer Client an oder läuft die Sitzung ab, melde dich erneut an. Ausstehende Züge und Nachrichten werden nie automatisch erneut gesendet.
+
+### Gemeinsame OGS-Besprechungen
+
+Öffne einen Besprechungslink oder erstelle eine Besprechung aus einer OGS-Partie.
+
+- Folge dem Vortragenden oder erkunde Varianten mit Kommentaren, Vorgabesteinen, Markierungen, Gebiet und Zeichnungen.
+- Zum Veröffentlichen brauchst du Steuerungsrechte und aktivierte Präsentation. Lokales Erkunden verändert die Live-Partie nicht.
+- Bezahlte KI-Besprechung, Eigentumsübertragung und Moderation sind hier nicht verfügbar.
+
+### Tygem
+
+Experimentelles Spielen, Zuschauen und Go-Partien unter Spielen &gt; Tygem.
+
+- Wähle einen Tygem-Server und melde dich an. Angemeldet bleiben speichert eine erfolgreiche Anmeldung auf diesem Gerät. Nach dem Abmelden kannst du über das Kontomenü ein anderes gespeichertes Konto wählen.
+- Wähle Raum erstellen für einen Standardraum auf 19×19 mit optionalem Titel/Passwort und geprüften Bedingungen oder betrete einen wartenden Raum. Du kannst auch Spieler einladen. Gewertete und freie Partien, Vorgaben 2–9, Züge, Passen und Aufgeben werden unterstützt. Fortsetzen öffnet deinen bestätigten Spielplatz. Die Spielbedingungen unterstützen Byoyomi und Fischer-Inkremente. Unterstützte Global-Konten bieten auch 9×9-Einladungen und gewöhnliche Räume. Vorgabe 2–9 benötigt 19×19. Bestätigte Rangänderungen werden als Nachricht angezeigt. Das Laden eines Profils allein löst keine Rangmeldung aus.
+- Zuschauen zeigt die empfangene Raumliste mit wartenden, laufenden, beendeten, Analyse- und Übertragungsräumen. Suche nach Raumnummer, Titel, Spieler oder Rang und filtere oder sortiere. Beobachten öffnet Räume auch vor Spielbeginn. Geschützte Räume benötigen ein Passwort. Ein Gedankenstrich bedeutet unbekannte Restzeit. In Analyseräumen folgt das Brett der Navigation und den temporären Varianten des Gastgebers, auch nach Spielende. Raumersteller können nach Serverbestätigung im Warteraum eine gemeinsame Analyse starten. Der Eigentümer kann einen Vortragenden bestimmen oder Varianten erlauben. Mit Serverfreigabe für dein Global-Konto erstellt Besprechungsraum ein leeres 19×19-Brett. Der Gastgeber kann Steine und Markierungen veröffentlichen oder einen Gast zum abwechselnden Ziehen einladen. Partie übertragen ist bei geeigneten öffentlichen 19×19-Zuschauerräumen verfügbar, wenn dein Global-Konto freigeschaltet ist und zwei Raumplätze frei sind. Ein separates gemeinsames Brett folgt der Quelle. Temporäre Varianten pausieren die Weitergabe bis zur Rückkehr. Das Schließen des Quelltabs beendet den Datenstrom erst, wenn die Übertragung schließt. Quellraum öffnen zeigt das ursprüngliche Brett.
+- Spielerprofile öffnen sich als Dialoge mit Porträts, 19×19-Statistiken und aktuellen Ergebnissen. Der Raumstatus wird live aktualisiert. Über die Raumtaste kannst du zuschauen oder mit Beitreten einen freien Standardplatz auf 19×19 belegen. Partieaufzeichnungen öffnet am Desktop ein verschiebbares Fenster mit veränderbarer Größe, Meine Partien, Alle Partien und Spielerhistorie. Go-Partien bieten SGF herunterladen, In KataGo öffnen und Nachspielen. Omok und Score bieten schreibgeschütztes Nachspielen und SGF-Export ohne KataGo. Die Bretter verwenden deine gespeicherte Darstellung und Koordinaten. Die Wiedergabe beginnt bei Zug null. Nutze Zugsteuerung oder Schieberegler, um die Partie anzuzeigen. Auf Mobilgeräten stehen dieselben Aktionen bereit. Die Punktschätzung benötigt bekanntes Komi. Raumaktionen sind nur auf dem verbundenen Server verfügbar. Fahre über CJK-Benutzernamen, um eine lokal erzeugte Umschrift zu sehen. Der ursprüngliche Name und das Konto bleiben unverändert. Die Spielerkarten im Raum und die Raumnutzerliste zeigen dieselben Porträts, sofern sie verfügbar sind. Raumavatare werden nur bei Sichtbarkeit geladen, mit höchstens einer Abfrage alle zwei Sekunden. Heruntergeladene Profilbilder bleiben über App-Neustarts hinweg auf diesem Gerät zwischengespeichert. Partieaufzeichnungen zeigt direkt die Tabs 19×19, 9×9, Omok und Score. Jeder Tab behält beim Wechsel seine Seite und Filter. Profil bearbeiten öffnet die Tygem-Website im Browser. Minispiel- und Omok-Bretter markieren den zuletzt gesetzten Stein mit einem Ring. Anfangsstellungen und Pässe haben keine Markierung des letzten Zugs.
+- Die Auszählung beginnt, nachdem beide Spieler gepasst haben. Rücknahme- und Remisanfragen benötigen die Zustimmung des Gegners. Rücknahme ist nur verfügbar, wenn Stellung und Spielstatus sie erlauben. Beim Zählen kannst du tote Steine manuell markieren oder in unterstützten 19×19-Partien automatisch zählen lassen. Beide Spieler prüfen den Stand, der Server bestätigt das Ergebnis. Normale Partien verwenden koreanische Gebietswertung. KI-Entscheidungen bleiben gesperrt, bis kostenloser Zugang oder die Kosten in virtuellen Punkten für deinen Dienst bestätigt sind. Geeignete normale 9×9- und 19×19-Partien bieten eine Revanche, solange beide Plätze besetzt bleiben. Prüfe die bisherigen Bedingungen und getauschten Farben und warte auf Zustimmung und Serverbestätigung.
+- Die automatische Spielsuche bietet die nativen 19×19-Optionen: 5 Minuten mit drei 20-Sekunden-Perioden, 10 Minuten mit drei 30-Sekunden-Perioden oder Zeit vereinbaren. Eine Paarung öffnet ihren Raum automatisch. Zeit vereinbaren erfordert eine geprüfte Vereinbarung im Raum. Suche abbrechen verlässt die Warteschlange, Verlassen einen wartenden Raum. Öffne Server wechseln auf breiten Bildschirmen links und auf schmalen unter Mehr. Onlinezahlen stehen bei der Anmeldung und beim Serverwechsel, sofern Tygem sie meldet. Partien ablehnen steuert eingehende Einladungen. Die automatische Suche schaltet dies vorübergehend aus, Partien schalten es ein. Danach wird die Auswahl von vor der Suche oder dem Spielbeginn wiederhergestellt, sofern du sie nicht selbst änderst. Global-Konten bieten im selben Automatch-Bereich auch 9×9, 15×15 Omok und 19×19 Score mit der Standardvorgabe. Nur Räume ohne Einsatz werden angenommen. Minispiele teilen sich die vier Raumplätze. Bei Verbindungsabbruch bleibt das Brett sichtbar, ohne Züge oder Suche automatisch zu wiederholen. Wenn Tygem einen bestehenden Spielraum wiederherstellt, beende oder verlasse diese Partie, bevor du eine neue startest. Beim Verlassen eines Minispiels wird auf die Serverbestätigung für Aufgabe und Raumaustritt gewartet. Bei einer Zeitüberschreitung bleibt der Raum geöffnet und die Anfrage wird nicht automatisch erneut gesendet. Score zeigt einen Karten-Countdown und wählt die letzte Karte, wenn du nicht rechtzeitig wählst. Das Brett zeigt die Kandidatenpunkte des Servers als A–D. HP, Zugrecht und Endergebnis kommen vom Server. In 15×15-Omok-Partien mit Renju-Regeln werden verbotene schwarze Züge verhindert und erklärt. Genau fünf Steine haben nach Tygems Regeln Vorrang.
+- Wähle neben Benutzername ein gespeichertes Konto und dann Verbinden. Es ist immer nur ein Tygem-Konto verbunden. Unterstützte Global-Konten können bis zu vier gewöhnliche Räume offen halten, Übertragungsräume belegen zwei Plätze. Auf breiten Bildschirmen stehen nummerierte Raumtabs mittig in der oberen Leiste. Bretter und Chat bleiben beim Wechsel erhalten. Nachrichten und Abmelden sind in der linken Leiste. Zuschauerräume geben nur im ausgewählten Raum Ton aus. Eine laufende eigene Partie darf auch im Hintergrund Ton ausgeben. Nachrichten enthält Privatchat, Freunde, blockierte Spieler und Posteingang. Profile bieten Zuschauereinladungen. Übersetzen ist in Lobby-, Raum- und Privatchat verfügbar. Nach Verbindungsverlust versucht SWHub drei neue Anmeldungen und stellt Räume aus dem Serverstand wieder her. Ausstehende Aktionen werden nie erneut gesendet. Spielerprofile bieten Omok-Einladungen ohne Einsatz. Das separate Brett verwendet Renju-Regeln und hat einen eigenen Chat. Öffne es über die Omok-Schaltfläche unter Spielen. Nachrichten im Posteingang können auf Global erst gesendet werden, wenn der Server ein kostenloses Kontingent bestätigt. SWHub versucht nie erneut, sie kostenpflichtig zu senden. Virtuelle Punkte ist in geeigneten Zuschauerräumen verfügbar. Aktualisiere das Guthaben vor jeder bestätigten Wette oder Rose für 10.000 PT. Wetten sind nur vor Zug 31 möglich, Rosen erfordern eine bestätigte Wette. Käufe und Aufladen sind nicht verfügbar. Beim Serverwechsel oder Abmelden während einer Partie wirst du um Bestätigung gebeten.
+
+### FoxWQ
+
+Öffnen Sie Play &gt; FoxWQ und verwenden Sie Ihr Fox-Konto. Es verbindet sich direkt, ohne Wine. Die Steuerung folgt der App-Sprache. Spielernachrichten behalten ihren Originaltext.
+
+- Play sucht Partien, Watch zeigt Übertragungen, Users Spieler/Freunde, Chat die Halle. Nutze unten und im Überlaufmenü auf kleinen, die Seitenleiste auf breiten Bildschirmen. In Räumen ist die untere Leiste im kompakten Layout ausgeblendet. Fox legt das tägliche Kontingent für die schnelle Spielersuche fest. Spielen zeigt an, wenn es aufgebraucht ist. Weitere Brettgrößen und Fangspiel-Suchen erscheinen, wenn Fox sie meldet. Jede Karte zeigt Brettgröße und Ranggrenzen. Optionen außerhalb deines Rangs bleiben sichtbar, sind aber gesperrt. Empfangene Übertragungsmitteilungen bieten Schließen und Heute nicht mehr erinnern und können nach einem Countdown automatisch schließen.
+- Öffne Profile über Benutzer, Räume oder Chatnamen. Die Mitgliedschaftszeiträume zeigen das Ablaufdatum und den Abonnementzeitraum, sofern verfügbar. Mehr Infos zeigt weitere Details. Meine Partien und Profilpartien bieten Analyse, SGF-Download und Öffnen in KataGo. Go- und Feidao-Aufstiege zeigen eine kurze Animation, wenn Fox sichtbar ist. Die Sprachausgabe richtet sich nach der allgemeinen Toneinstellung und der gewählten Stimme.
+- Wechsle mit Raumreitern zwischen bis zu vier Räumen. Beobachtete Bretter und Chat aktualisieren im Hintergrund. Nach Verlauf oder Varianten zu Live zurückkehren. Spielankündigungen bleiben im Systemchat erhalten. Zuschauen öffnet den angekündigten Raum, wenn er verfügbar ist. Der Ankündigungston hat eine eigene Einstellung. Während einer aktiven Flying-Knife-Serie folgt die Markierung des letzten Zugs jedem der drei Steine und bleibt zwischen den Platzierungen sichtbar. Ein gewöhnlicher Pass entfernt sie.
+- Öffne oder aktualisiere Regular Tasks, FineArt Tasks, Season Pass oder Welfare für Belohnungen. Fehler können Claim bis zu frischen Daten deaktivieren.
+- Treasures Sound-Schalter und Welfares Ton für erfolgreiche Abholung werden gemerkt.
+- Rings Raum und Bet Info zeigen den Unterstützungs-Countdown. Null lokal bestätigt keinen Abschluss. Warte auf den Server.
+- Quiz erlaubt höhere Einsätze für dieselbe Antwort innerhalb der Grenzen. Prüfe Betrag und Kosten. Offene Wetten und Belohnungen werden nicht automatisch erneut gesendet. Warte auf Bestätigung oder nutze Reopen nach Sitzungsfehlern, falls angeboten. Während einer Partie versucht die Verbindungswiederherstellung bis zu vier neue Anmeldungen. Das zuletzt bestätigte Brett bleibt sichtbar, die Steuerung ist deaktiviert. Schlägt die Wiederherstellung fehl, kehrst du zu Spielen zurück. Ausstehende Aktionen werden nicht erneut gesendet.
+- Estimate hilft beim Prüfen einer Stellung und übermittelt nie ein Ergebnis.
+
+### Karrieremodus
+
+Steige gegen HumanSL-Gegner von 18K bis 9D auf.
+
+- Beginne bei 18K oder wähle einen anderen Startrang. Partien wählen Farben und Gegnerstil zufällig, speichern SGFs und öffnen danach eine Besprechung.
+- Auf-/Abstieg nutzt Fox-Schwellen der letzten Partien, auch doppelte Rangwechsel. Stile können sich wiederholen. Die Startseite zeigt Fenster, Höchststand und Ergebnisse.
+- Halte normales KataGo und HumanSL eingerichtet. HumanSL wählt Züge und Passen mit Rang-/Stilanpassungen. Normales KataGo übernimmt Aufgabe, Wertung und Besprechung.
+- Der Gegner beginnt zwei HumanSL-Ränge schwächer als angezeigt und passt sich begrenzt an Ergebnisse an.
+- Für ungewertetes Training nutze Werkzeuge &gt; KataGo &gt; Ranghilfe.
+- v0.2.11 setzt alten Karrierefortschritt einmal auf 18K zurück. Spätere Updates behalten neuen Fortschritt. Normale Trainingsstatistiken bleiben unberührt.
+
+### Tsumego-Duelle
+
+Löst dieselben Rätsel mit Freunden in einer gemeinsamen Lobby um die Wette.
+
+- Erstelle einen benannten Raum mit optionalem Passwort oder tritt bei. Dein Spitzname wird gemerkt.
+- Der Gastgeber wählt die Anzahl der Rätsel, die Zeit, den Rangbereich und die Art/Tags aus. Chatten Sie und bereiten Sie sich vor, bevor Sie beginnen. Status- und Zählrätsel verfügen über Antwortkontrollen. Wenn Rätsel fehlen, aktualisieren Sie die Rätseldaten, bevor Sie beitreten.
+- Neue Spieler können nicht mitten im Kampf beitreten. Öffnen Sie denselben Raum auf diesem Gerät erneut, um die Verbindung wiederherzustellen, solange der Raum verfügbar bleibt. Akzeptierte Antworten bleiben erhalten. Der Gastgeber kann nach der Runde einen Rückkampf starten.
+- Räume verfallen eine Minute, nachdem alle die Verbindung getrennt haben. Alle Teilnehmenden sollten SWHub aktuell halten, damit Kampfergebnisse korrekt funktionieren.
+
+### Variant Server
+
+Spiele auf variant.baduk.club über Spielen &gt; Variantenserver.
+
+- Wähle im Profil einen Anzeigenamen. Die Gastidentität bleibt auf diesem Gerät, getrennt vom Browser. Partien &gt; Laufend bringt dich zu deinen Plätzen.
+- Wähle beim Erstellen mehrere Varianten zum Kombinieren aus. Unvereinbare Optionen sind deaktiviert. Eigene Bretter unterstützen 2 × 2 bis 52 × 52, sechs Vorlagen, Land/Wasser/Stern-Werkzeuge, Ziehen zum Malen und Kopieren/Einfügen. Entwürfe speichern automatisch. Große Bretter haben auf Handys kleine Punkte. Neue Partien starten standardmäßig auf 19 × 19 mit 5 Minuten plus 20 Sekunden pro Zug. Ungenutztes Wasser am Brettrand wird ausgeblendet. Nach Z heißen die Spalten AA, BB, CC.
+- Besetze einen freien Platz oder teile eine Einladung. Verdeckte Aufstellung, Joseki-Karten, mehrere Farben, Zen und Team Go/Rengo folgen den Serverregeln. Bei Katachi wählst du eine private Formkarte und setzt ihre Steine oder wirfst sie ab. Der Ganzkartenmodus bietet Drehen und Spiegeln. Beim Setzen sind Stein zurücknehmen und Karte abbrechen verfügbar. Magnetische Steine gleiten nach den Serverregeln.
+- Markiere nach dem Passen tote Gruppen und ungewertete Punkte, dann bestätige. Zuschauer und fertige Spieler sehen Verlauf. Aktive Spieler können damit keine versteckten Steine enthüllen.
+- Besprechen öffnet eine lokale Kopie mit Varianten und Schätzen. Sondervarianten mit Farbe oder Radierer bearbeiten. Sonderregeln und Schlagen werden nicht simuliert. Änderungen gelten nur bis zum Schließen.
+- Beim Verlassen des Bildschirms bleibt dein Platz erhalten. Nach dem Wiederverbinden sind Züge bis zum aktuellen Stand gesperrt. Im Raummenü ändert Brettsteuerung die letzte Zugmarkierung und die Maus- und Tastensteuerung für Katachi. Brettdarstellung, Steinanimation und Ton nutzen die App-Einstellungen.
+
+## Aussehen und Steuerung
+
+Passe Aussehen, Klang und Bedienung an.
+
+### App-Farben und Layout
+
+Wähle eine dunkle Palette unter Einstellungen &gt; Aussehen &gt; App-Farbpalette.
+
+- Waldgrün (Standard), Ozeanblau, Violett, Bernstein oder Rosa. Änderungen wirken sofort und werden gemerkt.
+- Layouts passen sich Fenster und Schriftgröße an. Breite Rätsel- und KataGo-Seitenleisten sind skalierbar. Android-Tablets wechseln automatisch im Hochformat zum kompakten Layout und im Querformat zum breiten Layout, sofern genügend Platz vorhanden ist. Schmale Fenster im geteilten Bildschirm passen sich dem verfügbaren Platz an.
+- Linux verwendet eine kompakte native Titelleiste. Desktop-Einstellungen und Schriftgröße können ihre Höhe beeinflussen.
+
+### Brett- und Steindesigns
+
+Ändere sie appweit unter Einstellungen &gt; Aussehen.
+
+- Wähle ein enthaltenes Design oder Benutzerdefiniert und erweitere Eigenes Brett und Steine für eigene Bilder. Bewahre die Bilddateien auf dem Gerät.
+- Eigene schwarze und weiße Steine sind getrennt von 50 % bis 200 % skalierbar. Zurücksetzen stellt jeweils 100 % her.
+
+### Versetzte Platzierung und Animation
+
+Lass Steine weniger starr aussehen, ohne ihre Spielpunkte zu ändern.
+
+- Versetzte Platzierung nutzt kleine, stabile Abweichungen, die an Nachbarsteine angepasst werden, damit sich Steine nicht überlappen. Die Steinanimation ergänzt ein leichtes Wackeln beim Landen und kleine Kontaktverschiebungen. Beides ist separat abschaltbar.
+- BadukTV schaltet Steinschatten aus, behält aber Cursor, Versatz und Animation.
+
+### Brettkoordinaten
+
+Wähle in Aussehen Koordinaten innen, außen oder verborgen.
+
+- Innere Labels lassen auf kleinen Bildschirmen weniger Brettplatz. Die Auswahl gilt und speichert appweit.
+- Aktiviere das appweite Koordinatenkürzel zum Durchschalten.
+
+### Rätselverhalten
+
+Passe Training unter Einstellungen &gt; Verhalten an.
+
+- Zufällige Farben und Ausrichtung oder immer Schwarz.
+- Stelle Automatisch weiter, Fehlerverfolgung und Fehleranzeige ein.
+- Zählen-/Status-Bretter sperren standardmäßig Interaktion gegen versehentliche Antworten. Schweres Zählen fragt nach dem Punktevorsprung.
+
+### Ton
+
+Stelle Stein-, Bedienungs- und Sprachlautstärke ein und teste sie per Schaltfläche.
+
+- Wähle zwei Sätze zufälliger Steingeräusche. Spiel- und Studienbretter verwenden diese Toneinstellungen. Wenn Audio nicht verfügbar ist, läuft die App ohne Ton weiter. Starte die App neu, nachdem dein Audiogerät wieder verfügbar ist.
+- Sprachansagen unterstützen Englisch, Chinesisch, Spanisch, Japanisch, Koreanisch und Russisch.
+
+### Tastenkürzel und Mausgesten
+
+Stelle Desktop-Tasten unter Einstellungen &gt; Tastenkürzel ein. Mausgesten funktionieren ohne aktivierte Tastenbelegung.
+
+- Mit F1 findest und bearbeitest du Tastenkürzel nach Name, Gruppe oder Taste. F2 öffnet die Einstellungen. Beide sind anfangs aktiv und lassen sich ändern oder deaktivieren. Andere vorgeschlagene Kürzel sind anfangs deaktiviert.
+- Aktiviere einen Vorschlag oder zeichne eine Kombination auf. Jede Aktion hat eine Belegung. Löschen entfernt sie. Zurücksetzen stellt Standards oder bei Seitenüberschreibung die gemeinsame Belegung her.
+- Beim Tippen pausieren Kürzel außer Suche und aktivierter Fokus zurück aufs Brett in Online-Räumen. Normale Text- und Fokustasten bleiben aktiv.
+- Global enthält Dialogaktionen und Joseki/Mustersuche öffnen. Lernwerkzeuge enthält lokale Brettwerkzeuge. KataGo umfasst Game-Focus-Import und Analyse pausieren/fortsetzen.
+- Zugnavigation ein-/ausblenden unter Global (Vorschlag Ctrl+Shift+N) schafft Brettplatz und merkt die Wahl. Tasten und Maus bleiben nutzbar. Online-Passen/Aufgeben bleibt verfügbar. KataGo verbirgt den ganzen unteren Streifen samt Passen und Engine-Status. Auch Contribution blendet den gesamten unteren Streifen aus. Pause bleibt in den Sitzungssteuerungen verfügbar.
+- Global Zurück schlägt Alt+Left vor. Escape bedient den aktuellen Dialog oder die Seitenaktion, auch KataGo stoppen. Rätsel- und Mustersuchausgänge behalten ihre Bestätigungen. Eigene Tasten bleiben gespeichert.
+- Online-Spiel schlägt P für automatische Wiedergabe und Ctrl+P für Passen auf OGS, KGS, Pandanet und Fox vor. Wiedergabe durchläuft den Verlauf und spielt nie für dich. Aktiviere oder ändere die Tasten unter Tastenkürzel.
+- Folgende Gesten gelten, wo die Seite sie erlaubt. Live-Spiel, Wertung, Vorschau und Bearbeitungsrechte können Navigation und Änderungen einschränken.
+
+#### Brett und Verlauf
+
+- **Alt + Linksklick auf einen Stein** — Springe zu dessen Setzen im aktuellen Ast. Vorgabesteine führen zum Aufbau. Leere Punkte tun nichts. Auf demselben Stein loslassen. Übungen erlauben dies nach Antwort oder Aufdeckung.
+- **Mausrad** — Navigiere über Brett oder Zugsteuerung durch den Verlauf.
+- **Ctrl + Mausrad** — Hoch: Hauptlinienanfang. Runter: Hauptlinienende. Vorschauen bleiben in ihrer Linie. Ctrl hat Vorrang vor Shift.
+- **Shift + Mausrad** — Gehe zehn Züge zurück oder vor innerhalb des Verlaufs.
+- **Baumknoten anklicken** — Gehe zur Stellung. Rechtsklick öffnet verfügbare Astaktionen.
+- **Diagramm oder Zugzeile anklicken** — Springe zum Zug. Fehlerzeilen führen unmittelbar davor.
+
+#### KataGo und gespeicherte Besprechung
+
+- **Über Zug- oder Variantenlink zeigen** — Zeigt die Folge als Vorschau. Klick auf Details fixiert sie.
+- **Mausrad über einer Vorschau** — Gehe durch Vorschauzüge ohne Änderung der gewählten Stellung.
+- **Mittelklick auf das KataGo-Brett** — Speichere die aktive Vorschau als Variante bei Bearbeitungsrecht. Gespeicherte Besprechungen bleiben schreibgeschützt.
+- **Schieberegler anklicken, ziehen oder rollen** — Ändert den Wert. Numerische KataGo-Regler unterstützen Mausradschritte.
+
+#### Bearbeitung und Layout
+
+- **Rechtsklick auf einen Brettpunkt** — Entfernt Markierungen auf Lokal-/Unterrichtsbrett. Setzt Weiß in manueller Mustersuche. Schaltet ungewertete Punkte bei Variantenwertung um.
+- **Auf dem Brett ziehen** — Nutze das gewählte Werkzeug: Steine auf Lokal-/Unterrichtsbrett malen, Bereich wählen oder Stift zeichnen.
+- **In eine Schätzung klicken** — Schaltet ganze Gruppen tot/lebend oder die Zuordnung leerer Punkte um.
+- **Panelrand oder Trenner ziehen** — Skaliert unterstützte Panels. In Online-Räumen unter Spieler ziehen für Höhenänderung.
+- **Schätzfenster ziehen** — Ziehe das Fenster, um es zu verschieben. Die Position wird gespeichert. Die Größe passt sich automatisch an.
+- **Rechtsklick auf Rätselvorschau** — Öffnet ihr Menü, falls vorhanden. Auf Touchscreens lange drücken.
+- **Partiedatei ablegen** — Lädt unterstütztes SGF/GIB/NGF auf einem Brett mit Dateiannahme.
+
+- Fox-Dialoge und Tabellenspalten sind verschieb-/skalierbar. Unterstützte Einsatzregler gedrückt halten zum Wiederholen oder außerhalb klicken zum Schließen.
+
+## Probleme und Hinweise
+
+Sicherungen, Updates und Hilfe bei Problemen.
+
+### App-Updates
+
+Produktionsversionen suchen bei jedem App-Start nach Updates.
+
+- Lies Versionshinweise und wähle Aktualisieren, Später oder Versionsseite zum manuellen Download. Downloads sind abbrechbar. Hinweise erscheinen nach dem Update erneut. Datumsbasierte Versionsnummern verwenden JJJJ.MM.TT.
+- Speichere zuerst. Desktop-Updates können neu starten. Linux benötigt eine beschreibbare AppImage. Windows behält Installer-/Portable-Format. Android fragt nach Berechtigung und Installationsbestätigung.
+- Installiere und öffne von v0.2.12 oder älter aus zuerst v0.2.13 und warte, bis die Datenvorbereitung abgeschlossen ist. Von v0.2.13 oder v0.2.14 aus kannst du normal aktualisieren. Vorhandene Daten werden vor dem Öffnen geprüft. Neuinstallationen brauchen keine Zwischenversion.
+
+### Daten und Sicherung
+
+Sichere vor Neuinstallation, Datenlöschen oder großen Datenbankarbeiten.
+
+- Android: Einstellungen &gt; Sichern und wiederherstellen hat getrennte Statistik- und Game-Focus-Bereiche. Statistik sichert swhub\_stats.db mit Trainingsverlauf, Favoriten, SRS, Themen-/Breakthroughfortschritt und verknüpftem Name/Schlüssel. Vertraulich halten. Wiederherstellen ersetzt lokale Statistik und Kontoverknüpfung.
+- Statistiksicherungen enthalten keine Einstellungen, Karriere, Game Focus, Mustersuche oder SGFs. Sichere diese und eigene Designbilder separat. Gespeicherte Passwörter liegen im sicheren Speicher deines Geräts und sind nicht in diesen Sicherungen enthalten. Entsperre unter Linux vor dem Öffnen von SWHub den Schlüsselbund deines Desktops.
+- Game Focus exportiert swhub\_game\_focus.zip mit allen Profilen, gewähltem Profil, Partien, Analysen, Übungen und Verlauf. Schließe Game Focus samt Analyse und Import vor Wiederherstellung. Die geprüfte Sicherung ersetzt die gesamte lokale Bibliothek. Trainingsstatistik, Engine-Einstellungen und Serverpasswörter bleiben getrennt.
+- Desktop-Daten liegen unter Documents/SWHub. Sichere swhub\_stats.db, ganze Game-Focus- und PS-Ordner, SGFs und benötigte Dateien. Schließe SWHub vor manuellem Datenbankkopieren oder Wiederherstellen. Die Sicherungsseite erfasst bestätigte Daten ohne manuelles Kopieren von WAL-Dateien. Temporäre Caches liegen im App-Cache des Betriebssystems und werden nach sieben Tagen bereinigt. Sie sind keine Bibliotheksicherungen. Aktualisierte Mac-Installationen können ihre Daten unter \~/Library/Containers/com.soumyak4.swhub/Data/Documents/SWHub behalten. Behalte diesen Container beim Aktualisieren.
+- Sichere swhub\_stats.db vor einer Neuinstallation oder dem Löschen der App-Daten. Normale Updates behalten deine Statistiken.
+- Game Focus verwendet Game-Focus/&lt;profile&gt;/game\_focus\_v2.db. Prüfe bei fehlenden Partien das Profil. Bewahre altes game\_focus.db als Sicherung und importiere Quelldateien neu. Nicht ins neue Format umbenennen.
+- Mustersuch-Importprotokolle enden mit \_import\_log.md neben den Datenbanken und sind in Verwaltung filterbar.
+
+### Importprobleme und Fehlerberichte
+
+Lass großen Importen und Indexaufbauten Zeit.
+
+- Prüfe Importprotokolle auf übersprungene Partien und Fehler. Ungewöhnliche SGFs benötigen eventuell Bereinigung oder Neuimport.
+- Sende bei wiederholbarem Absturz Schritte, App-Version, Betriebssystem und auslösendes SGF.
+
+### OpenCL-Einrichtung und Abstimmung
+
+OpenCL beschleunigt kompatible GPUs, der erste Start kann aber länger abstimmen.
+
+- Nutze auf dem Desktop Automatische Einrichtung oder Lokal &gt; KataGo herunterladen in den KataGo-Einstellungen und wähle eine OpenCL-Version.
+- Beobachte Abstimmung und Bereit in der Statuszeile. Bei Stillstand prüfe Protokolle auf Fortschritt oder OpenCL-Fehler.
+- Erfolgreiche Abstimmung wird gespeichert und beschleunigt spätere Starts.
+
+### Schwarzer Bildschirm nach Update
+
+Der erste Start dauert eventuell länger. Bleibt es schwarz, schließe und öffne die App erneut.
+
+- Bei Wiederholung melde es möglichst mit Startprotokollen.
+- Sichere vor Neuinstallation oder Zurücksetzen. Ein schwarzer Bildschirm beweist keinen Datenbankschaden. Löschen der Statistikdatei oder App-Daten entfernt lokalen Fortschritt.
+
+### Verfügbare Funktionen
+
+Erfahre, was offline funktioniert und was eine Internetverbindung braucht.
+
+- Heruntergeladene Aufgaben und Joseki, das lokale Brett, die Mustersuche und gespeicherte Game-Focus-Analysen funktionieren offline. Lokales KataGo funktioniert nach der Einrichtung. Unter Android zuerst unter Einstellungen &gt; Lokales KataGo testen und aktivieren. Die Einrichtung vergleicht kompatible heruntergeladene lokale Engines. Lokales KataGo unter Android ist experimentell.
+- Online-Spiel, Profilimporte, Sync und entfernte Engines brauchen Internet. Eigene Mustersuchdatenbanken werden nicht mitgeliefert.
+- Die Einrichtung von Aufgaben und Joseki zeigt den Fortschritt beim Herunterladen, Entpacken und Prüfen sowie die verstrichene Zeit. Die erste Einrichtung kann einige Minuten dauern. SWHub bis zum Abschluss geöffnet lassen. Unter Android bleibt der Bildschirm während der geöffneten Einrichtung eingeschaltet.

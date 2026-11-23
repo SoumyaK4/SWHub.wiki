@@ -1,1 +1,20 @@
 Welcome to the SWHub wiki!
+
+Find answers from the SWHub v0.2.17 in-app FAQ. SWHub is an app for playing and studying Go (Baduk, Weiqi).
+
+## Frequently asked questions
+
+- [English](https://github.com/SoumyaK4/SWHub/wiki/Frequently-Asked-Questions)
+- [Deutsch](https://github.com/SoumyaK4/SWHub/wiki/H%C3%A4ufige-Fragen)
+- [Español](https://github.com/SoumyaK4/SWHub/wiki/Preguntas-frecuentes)
+- [Italiano](https://github.com/SoumyaK4/SWHub/wiki/Domande-frequenti)
+- [Română](https://github.com/SoumyaK4/SWHub/wiki/%C3%8Entreb%C4%83ri-frecvente)
+- [Русский](https://github.com/SoumyaK4/SWHub/wiki/%D0%A7%D0%B0%D1%81%D1%82%D1%8B%D0%B5-%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81%D1%8B)
+- [Українська](https://github.com/SoumyaK4/SWHub/wiki/%D0%A7%D0%B0%D1%81%D1%82%D1%96-%D0%B7%D0%B0%D0%BF%D0%B8%D1%82%D0%B0%D0%BD%D0%BD%D1%8F)
+- [简体中文](https://github.com/SoumyaK4/SWHub/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
+
+## SWHub downloads and support
+
+- [Download SWHub for Windows, Linux, macOS or Android](https://github.com/SoumyaK4/SWHub/releases/latest)
+- [Report an issue or request a feature](https://github.com/SoumyaK4/SWHub/issues)
+- Find this help in SWHub under **Settings → FAQ**.

@@ -1,0 +1,480 @@
+**SWHub v0.2.17**
+
+- [Highlights](#highlights)
+- [Study and Training](#study-and-training)
+- [Profile and Progress](#profile-and-progress)
+- [Play Page](#play-page)
+- [Visuals &amp; Controls](#visuals--controls)
+- [Troubleshooting and Notes](#troubleshooting-and-notes)
+
+## Highlights
+
+A quick tour and a place to start.
+
+### Why SWHub?
+
+One place to solve puzzles, review games, study offline and play Go with others.
+
+### Where do I start?
+
+Start with Puzzles, then explore the other tabs when you feel like it.
+
+- Puzzles: practice, exams, collections, Topics, Favourites and SRS. Find full Statistics and Leaderboards here too.
+- Tools: Local Board, KataGo, Game Focus, Joseki, Pattern Search, Pro Records and KataGo Contribution.
+- Play: online servers, Career Mode, Variant Server, Tsumego Battles and Teaching Rooms.
+- Me: your progress, public playing profiles, sharing and stats sync.
+- Need a hand? [Get in touch](https://soumyak4.in/#socials-n-stuff)
+
+## Study and Training
+
+Review games, solve puzzles and study positions.
+
+### BadukTube lectures
+
+Open Lectures and download the catalogue once to search lecture titles offline.
+
+- Filter by topic, tag, rank or channel. Collections follow their curated order. Use the download button to check for catalogue updates. Use the pattern icon between Clear and Download to open lecture-only board search. New searches start in Shape with the top-right 10×10 corner highlighted and empty points required. Select a different area or choose Full board. Choose Move sequence to match played moves inside the search area. Click a matching timestamp to watch. Pattern search works offline after downloading data that includes video positions. The first opening after starting SWHub or updating the data may show a short preparation step. Later openings reuse the prepared data. Only indexed videos are searched. Unknown points, cropped boards and gaps can limit matches. On wide screens, editing controls and search options are in the left sidebar. On narrow screens, they sit below the board. The options control required empty points, rotations and reflections, colour swaps and uncertain points. Reset is beside Move sequence. Hover over controls for help. Use the wheel over the lecture board to step backward or forward. Hold Shift for ten positions or Ctrl for the start or end. Navigation buttons also restore captures, the player to move and the drawn sequence. Scroll over the matches to browse videos. Timestamps are shown in time order. Move sequence also searches corrected variations when they are included in the downloaded data.
+- Select a lecture to open its yout-ube.com video page inside SWHub. Playback needs internet. The YouTube button opens the original video. If embedded playback is unavailable, including videos with embedding restrictions, SWHub shows a message with Open on YouTube. If the page cannot load, the error view offers Open in browser. Use the player’s fullscreen control to fill the display without the toolbar. Press Escape or Back to return to the dialog. Closing the dialog with Close or by clicking outside stops playback and releases the player.
+- Requires Android 7+, macOS 11+ or Windows 10 1809+ with the Edge WebView2 Runtime. On Linux, install WebKitGTK 4.1 and GStreamer video codecs. Ubuntu/Debian packages: libwebkit2gtk-4.1-0, gstreamer1.0-plugins-bad and gstreamer1.0-libav.
+
+### Breakthrough and Subjects
+
+Open Puzzles &gt; Star. Missing a mode? Install the offered puzzle-data update and restart.
+
+- Breakthrough alternates Best move and Who is ahead: 60 seconds per puzzle, three failures per run. The leaderboard tracks your highest level. These puzzles stay outside regular totals, search, Favourites and SRS.
+- Subjects: finish every puzzle in a rank to unlock the next. Attempts and unlocks save locally and can sync. There is no leaderboard.
+- In Puzzles &gt; Statistics &gt; Charts, select Subject from Type for saved results and recent pass rates. On By type, switch to Subjects for category success rates. A radar chart appears with at least three categories and enough space, otherwise progress bars show counts and percentages. Subjects is not included in Recent. These stay separate from ordinary puzzle totals and SRS.
+- Subjects needs regular KataGo and HumanSL. Use the practice-page cog to set them up. Opponents use a HumanSL profile three ranks below the displayed upper rank.
+- You get three 60-second byo-yomi periods. Pass with at least 90% estimated human win rate after 40 more moves counting both players, or after both pass in Endgame. Results show win rate and estimated score, even after a timeout.
+
+### KataGo analysis and setup
+
+Open Tools &gt; KataGo to review games with suggestions, score, win rate and ownership.
+
+- Desktop: use Auto Setup, your own local engine or a remote WebSocket server. Android supports downloaded local engines and remote engines. Setup compares compatible CPU and OpenCL GPU downloads. Android uses one compact older analysis model for speed, with lower analysis strength. The original HumanSL model is unchanged. For an existing installation, use Repair or update downloads to get the current model. Android local KataGo is experimental. Run the top Open control panel block, then use its buttons and fields without editing code. All code blocks are collapsed by default. Deploy Modal servers from their setup notebooks in Colab with a CPU runtime. Select your Modal workspace before deploying. You can close Colab afterward. Modal requires a valid payment method for GPU use, even with free credits. During setup, the panel shows the current step, elapsed time and three recent log lines. Full logs remain below. Remote WebSocket connections wait up to 90 seconds. Modal analysis servers get a separate wait of up to five minutes to start. If connecting fails, check the server logs and the copied WebSocket address. SWHub wakes Modal analysis servers automatically when connecting.
+- Desktop Auto Setup checks the engine and models, tries compatible GPUs, then falls back to CPU. Cancel stops setup. Failed setup keeps your old settings. For certificate errors, check your system date, time and trusted certificates. You can set SSL\_CERT\_FILE to a trusted PEM certificate bundle before restarting SWHub.
+- On Mac, install KataGo as instructed in the installation dialog, then choose Detect and tune. Keep the engine outside SWHub.app. SWHub saves writable configuration copies in its application support folder. On other desktops, Auto Setup finds a compatible engine. TensorRT needs manual setup.
+- Use Benchmark to retest your current desktop engine. On Android, open Settings &gt; Local KataGo, download and test both models, then turn on Enable local KataGo. Local stays hidden until enabled. Turn it off there to stop local analysis and return to remote engines. Use Repair or update downloads to fix damaged files or check for new engine downloads. Setup keeps the screen awake. Locking the phone or leaving SWHub cancels the test.
+- Load a record by file picker, drag-and-drop or clipboard. Save or copy SGF with notes and optional analysis. Load/save folders are remembered. Opening several SGFs from your file manager shows a chooser. When an SGF contains several games, Save asks for a new file for the game you opened.
+- New Game lets you choose size, rules, handicap, komi, players and timers. Teaching Mode can warn about point losses or undo them automatically.
+- Use deep analysis, Analyze all moves, Find alternatives or an area of interest for a closer look. Green suggestions are strong moves. Red marks possible blunders. New defaults are 500 Max visits, 200 Fast visits, 8 seconds Max time, 0.04 Wide root noise and Request ownership enabled. Saved custom values take precedence. Visits are per-position search budgets, not a minimum visits-per-second speed.
+- Analysis explains the next recorded move, or the current move at the end of a line. Empty and setup-only positions show recommendations. Details shows game metadata and SGF comments. Mistake buttons and report rows jump to just before the mistake.
+- Drag an inner sidebar edge to resize both sidebars. General Settings chooses the left comparison boards. Set them to None to show the game tree. Preview main board variation toggles the main preview. Drag the divider below the KataGo graph to change its height. The height is remembered. With Rank guide on, both players’ moves in Suggested previews follow the selected rank range. Full-game analysis covers positions in the record. KataGo checks any extra positions as it builds the suggested line. Analysis shows the line when it’s ready.
+- Ordinary analysis works without HumanSL. For rank tools, enable the Human-like Model and restart or reconnect if the status message asks you to. Android local setup always loads HumanSL.
+
+### KataGo Contribution
+
+Open Tools &gt; KataGo Contribution to help train KataGo and watch its games.
+
+- Use local KataGo on a supported desktop or connect to a secure contributor endpoint. Android uses a remote endpoint. Colab and Modal guides help you host one. Run the top Open control panel block, then use its buttons and fields without editing code. All code blocks are collapsed by default. Deploy Modal servers from their setup notebooks in Colab with a CPU runtime. Select your Modal workspace before deploying. You can close Colab afterward. Modal requires a valid payment method for GPU use, even with free credits. During setup, the panel shows the current step, elapsed time and three recent log lines. Full logs remain below. SWHub wakes Modal contribution servers automatically before connecting.
+- Finish &amp; stop shuts down after current work finishes. Buffered games is the number kept in the viewer, not your total uploads. Rectangular games can be viewed too. Open viewer settings from the top-right settings button. Drag either inner sidebar edge to resize that sidebar. Drag the gap below the graph to change its height. These sizes are remembered. Enable Show evaluation bars for win-rate and score-lead bars on opposite edges of the board. Both numbers use Black’s perspective: win rate is Black’s winning probability, a positive score favours Black and a negative score favours White. Hover a bar for the evaluated move number. This choice is remembered and can be changed while contributing. In wide layouts, + or − appears above the score number, and % above the win-rate number.
+- Colab contribution stops after four hours, including paused time. Modal contribution also has a four-hour timeout. Provider disconnects can end either session sooner. Colab contribution requires an eligible paid runtime with a positive compute-unit balance.
+- Colab analysis and contribution notebooks can reuse models and releases from Google Drive. Temporary downloads and credentials stay out of that cache.
+
+### Rank guide and Performance Report
+
+Rank guide filters suggestions. Performance Report estimates how the moves in a game fit HumanSL ranks.
+
+- Choose a guide from 20k to 9d for suggestions and unranked practice. Changing it keeps existing analysis. The move likelihood peak and board rank labels compare the full range.
+- Suggestion style can favour simple, local, territorial and other moves. It changes suggestions, not the opponent. Simple and Settle Stones need ownership analysis. Styles are unavailable in live Career and offline saved reviews.
+- Performance Report compares both players, point losses and mistakes across the whole game and each phase. It uses SGF names and declared ranks when available.
+- The radar shows Opening, Middle game, Judgment, Consistency and Endgame. Consistency is a percentage. The other axes show estimated ranks. Select a category for details, rank stability and moves to review. Hollow markers indicate limited rank evidence. Missing categories stay blank.
+- Style describes choices in this game as Territorial, Influential or Balanced. The marker shows the balance. A dash means insufficient evidence. This describes choices, not adaptability, and does not change suggestions or the opponent.
+- Consistency is the percentage of adequately analyzed non-pass moves below the Mistake point-loss threshold in KataGo settings. It needs ten scored moves and does not require HumanSL. Higher percentages mean fewer mistakes. This is a descriptive statistic, not a kyu/dan rank.
+- Select Consistency for scored-move coverage and average point loss. Details shows consistent moves, mistakes and blunders using your KataGo Mistake and Blunder thresholds. Blunders are included in the mistake count. Changing these settings updates the percentage and counts from saved losses without reanalysis. Missing or shallow analysis is excluded. Game Focus combines your scored moves across saved analyzed games.
+- Fits need at least ten informative moves and every 20k–9d profile. Nearly indistinguishable probabilities and evidence below numerical precision do not enter the fit. Rare moves above that limit can contribute when they distinguish ranks. Stability checks grouped resampling, removal of individual decisions and alternative ranks. Broad ranges or fewer than three blocks remain ambiguous. This measures model sensitivity, not calibrated rank accuracy or a server rating. Full estimation fetches missing comparisons.
+- The likelihood charts below the whole-game estimate describe the displayed move. Move likelihood peak shows which rank profile would choose it most often. Even at that rank, the move can be rare. A score comparison uses the scores of typical moves at the stated rank.
+- New Game Focus reviews save evidence for offline reports. Older reviews may need reanalysis for newer charts. Only ranked Career games change Career progress.
+
+### Game Focus
+
+Import finished games, review your mistakes and turn them into full-board drills.
+
+- Import local SGFs or supported server archives. KGS and Pandanet need credentials saved through Me or Play. Archives may cover less history than requested. Stored games are skipped. Game Focus imports only 19×19 games. Enter the Tygem nickname and save your Tygem login in Play.
+- Automatic analysis scans every position at 100 visits, then deepens likely mistakes and the counting position up to 1,000 visits. Max time and ownership follow Engine settings. Shallow results can miss mistakes. Set regular KataGo, HumanSL and a recorded or selected rank in Imports / Games. HumanSL comparisons use one visit. Reanalyze to update saved reviews. Analysis shows progress separately for scanning, deepening, HumanSL checks and practice continuations. Pause and retry keep completed positions. Local Android analysis can take a long time.
+- The default mistake threshold is 1.5 points. You can set another threshold and a 20k–9d target. Changes apply to new analysis or reanalysis, not saved reviews.
+- Dashboard combines your side from every saved analyzed game in the selected profile, independently of game-list filters. The radar center shows only the overall rank estimate. Select an axis for evidence, point loss and Consistency statistics. Stability resamples whole games. Individual game ranges show variation where each game has ten informative decisions. Charts work offline and refresh when saved analysis changes.
+- New analysis compares every non-pass move on your side across the full 20k–9d range. Reanalyze older games to replace the former phase sampling. Rare moves can contribute when their probabilities meaningfully differ by rank. Missing, nearly identical or negligible evidence remains unavailable. Broad or boundary matches show No clear style match. This compares move choices, not measured playing strength.
+- The style label combines strategic choices across analyzed games as Territorial, Influential or Balanced. The marker shows their balance. At least six choices with enough combined evidence are required. A dash means insufficient evidence. This describes choices rather than adaptability and is independent of rank fits.
+- Weaknesses groups mistakes by phase, region and severity, with accuracy for Last 10 games or All time.
+- Saved reviews open offline without starting KataGo. Reports, suggestions and stronger-rank overlays use stored evidence. Fresh engine queries are unavailable.
+- Move drills have accepted moves, continuation lines, optional hint areas and their own review schedule, capped at two weeks. Answers fit one to four ranks above your target, capped at 9d, and need searched scores improving on your recorded move by more than half a point. Positions without a suitable answer are skipped. Reanalysis adds missed-chance drills, saved improvement feedback and rank-based continuations of the primary answer. Counting drills use saved score estimates, accept errors within 2.5 points and share the drill schedule. Unknown answer evaluations remain unknown. All drill review stays offline.
+- Export one drill, all/due drills or selected categories as multi-game SGF. Overlapping selections are deduplicated.
+- Successful reanalysis refreshes that game’s drills, preserves matching drill history and retires positions that no longer qualify. Pausing or failing keeps the previous review and drills. Deleting a game removes its analysis, drills, drill history and contribution to the Dashboard comparison. It can then be imported again.
+- Android: Settings &gt; Backup and restore &gt; Game Focus exports every profile, the selected profile, accounts, games, saved analysis, drills and review history as one ZIP. Close Game Focus before restoring. Restore replaces its whole local library after validation. Training statistics, KataGo settings and server passwords are separate.
+
+### Import a board photo
+
+Use Local Board &gt; Scan board &gt; Scan position or KataGo &gt; Image to SGF.
+
+- Choose an image, align the four grid corners and set the board size. For a partial board, set its rows, columns and destination corner on a 9x9, 13x13 or 19x19 board.
+- Adjust sensitivity, fix any stones, choose who plays next and check the preview before replacing the board.
+- Detection runs on your device. For a numbered game diagram, choose Kifu to SGF under Scan board, then review the move numbers before saving. Orange marks identify unread or duplicate numbers. Choose Next unclear number to review the marked intersection with a close-up of the photo.
+- In Tools, use Video to SGF to record a live board or open a video. Review the starting position before recording moves. Camera vs KataGo lets you choose your color, rank and playing style and use your local or cloud engine. Both tools keep the Android screen awake while open. Camera vs KataGo says the coordinate in English, such as D16, every five seconds until it sees the stone. To take moves back, restore an earlier position on the board, or pause and choose Undo last move. Adjust Voice in Sound settings to change its volume. A confirmed takeback in Video to SGF keeps the earlier continuation as a variation. A visible last-move ring can identify who plays next. You can change the turn before starting. During recording, tap the graph icon to show the KataGo score bar and move history. Positive values on the bar favour Black. If the final video frame contains an unconfirmed move, check it and use Add missing moves before saving.
+
+### Joseki
+
+Download the Joseki dictionary from Tools &gt; Joseki, then browse offline.
+
+- Explore corner joseki, fuseki and full-board lines on a 19×19 board. Colours show move assessments where available. Available lines and categories depend on the installed dictionary.
+- Use the move controls or mouse wheel. Pass is available only for a documented pass/tenuki continuation. Move sounds follow Settings &gt; Sound.
+- Filter sources and tags, read position notes and follow related positions or source/video links. Source filters list books, videos and other resources. Player-only credits remain in position details. Unbundled OGS links open in your browser. Coordinates in notes use matching board labels, reusing move numbers or adding letters.
+- Use Check for data updates in the toolbar to refresh the dictionary. Partial dictionaries mark entries whose notes or continuations are still missing.
+
+### Pattern Search
+
+Build a local SGF library and look up shapes offline.
+
+- Create or import a database, then place stones to search. Selected Area matches the exact shape, including rotations and reflections. Choose alternating or manual black/white placement.
+- Import SGFs or folders. Only valid 19x19 games are supported. Duplicates and malformed, illegal or out-of-board games are skipped. Completed import batches are kept if interrupted. Use Manage Databases &gt; Merge databases to combine libraries into a new database. Sources stay unchanged. Duplicate games keep the first database’s values, fill missing fields and combine tags. Snapshots stay in the source libraries. Cancelling discards the new database. If a stored game cannot be fully indexed, the error identifies its source and game ID. Choose Retry and skip invalid games, or enable Skip games that cannot be fully indexed before starting. The completion message reports skipped games. This never removes games from the sources. Missing first moves are restored only in the new database when the original SGF files are available and reproduce the source search data.
+- Use an exported .db bundle to move or back up a database. A raw .ps file is incomplete without its companion files. Export before bulk deletes, cleanup or large rebuilds. Exports include every game and the required search indexes, regardless of current filters. They do not carry your active search to another device. Invalid or failed imports keep your existing database. Open an interrupted database once before exporting it so recovery can finish. Damaged companion indexes are rejected during import.
+- Pattern Management lets you edit names/ranks and preview changes. Rebuild Search Index uses stored SGFs. Reimport games if that source data is missing or damaged. Board size is read-only. Max moves counts moves and passes on the main line, ignoring comments and other variations. A reversed rank range or a range with no available ranks matches no games. Use Create database from selection in Manage Games to copy checked games, or all filtered games when none are checked. This includes matching games beyond the loaded page. You can explicitly skip games that cannot be fully indexed. The completion message reports any skipped games. Rank Normalise keeps recorded ranks. It fills blank or ? ranks on dated games only when the closest earlier and later rank records agree. Review the preview. Automatic name/rank cleanup and the ? action preserve verified repairs. Manual edits remain available. The missing-rank filters include games whose rank is marked with ?.
+- Results reopen the matching branch, orientation and colours, including setup stones and passes. An outline marks the matched area. Counts follow the current position. The game list loads in batches as you scroll. Board continuations, counts and win rates always use all matching games. Searching is shown while results refresh. Selected-area continuation labels follow the current player to move.
+- Explore position stats, date charts and player profiles, or try Guess the Next Move. Estimate gives an approximate lead using the record’s rules and komi. Open KataGo for engine analysis. Enable Show lecture matches in Pattern Search’s three-dot menu to see lectures for the displayed board and selected area. Turn it off to hide them. Your choice is remembered. The pattern icon opens the dedicated lecture search with that pattern. Lecture results are independent of game-player and date filters. Drag either sidebar edge to resize it. The resize areas are invisible and show a resize cursor on hover. Double-click an edge to reset its width. Both widths are remembered and adjust to keep space for the board in narrower windows.
+- Save pattern snapshots to revisit later. Search History is local and expires after seven days. Snapshots restore the search area and saved filters. Deleted games no longer contribute continuation moves. Snapshot statistics follow current game metadata. Damaged snapshots leave the current search intact.
+
+### Local Board
+
+A free board for trying ideas, editing positions and saving SGFs.
+
+- Build variations in the game tree and step through them with the controls or mouse wheel. SGF imports keep setup stones and who plays next. Comments and markers are saved as you edit. SGF imports and exports retain each node’s annotations and notes.
+- Use Edit history to undo or redo moves, comments, markers, drawings and branch edits. Move navigation remains separate. Right-click or long-press a tree node to copy its branch or paste a copied branch there. Imported SGF metadata is retained when saving.
+- Add markers, liberty labels, status marks or pen drawings. Save SGF through the desktop file dialog or mobile share sheet. Game info edits player names, ranks, rules, komi and result. Changes are saved with the study and used by Save SGF and Open in KataGo.
+- Estimate runs locally without KataGo. Click a stone to toggle its whole group dead/alive, or an empty point to cycle Black, White and neutral ownership. Manual ownership survives dead-group changes.
+- Drag the estimate window to move it. Its position is remembered. It keeps the position you opened it on, so close and reopen it to estimate a different one.
+
+### Pro Records
+
+Browse professional Go games from public archives.
+
+- Search by tournament or player name. Pro Records opens with Igomely. A result appears when at least one player is identified as professional. Open it to review the moves, download its SGF or analyze it in KataGo. Find live games on the Play tab.
+
+### Teaching Rooms
+
+A shared board with chat, teacher voice and one student speaker.
+
+- Open Play &gt; Teaching Rooms and enter the access password once per device. Create or join a room. Rooms may have their own passwords too.
+- The teacher controls SGF tools, voice, the student speaker, estimation, colours and room membership. SGF comments, markers and the player to move are preserved. Territory corrections are shared.
+- Teachers can use Edit history to undo or redo their board edits and use the tree menu to copy or paste branches. Student moves start a new edit history. Imported SGF metadata is shared and retained when saving.
+- Assigned students play their colour on turn. Observers can watch, listen and chat.
+- Rooms close after the teacher has been absent for five minutes, including when the teacher never joins. Keep SWHub up to date on every participant’s device for compatible board sharing and voice.
+
+### SRS Review and Ghost Mode
+
+SRS brings back missed puzzles. Ghost Mode trains you to picture hidden stones.
+
+- Missed puzzles enter SRS automatically, except Custom Exam &gt; From SRS. Time Frenzy uses your mistake-tracking setting.
+- Press Play in SRS Review for untimed due reviews. Tapping a preview starts ordinary practice instead.
+- Correct answers increase the interval based on speed, up to 30 days. A wrong answer resets the streak and returns after one minute. Five correct reviews in a row graduate the puzzle.
+- Stop whenever you need to. Answered puzzles keep their stats. Unanswered ones stay due. Leaving before any answer saves no history. Partial sessions show Stopped. Completed sessions show Reviewed with no overall pass/fail grade. Older SRS history also shows Reviewed without changing its counts.
+- Saving or removing a favourite leaves SRS alone. Graduating from SRS keeps the favourite.
+- Sync keeps newer local reviews when the cloud schedule is unchanged. If both devices changed a schedule, the earlier review wins.
+- Ghost Mode hides stones after a delay you choose in Settings.
+
+### Puzzle controls and timers
+
+On wide screens, drag the sidebar divider to resize it. The width is remembered.
+
+- Exams show how many more mistakes a passing result allows. Time Frenzy starts with three lives. SRS and practice have no mistake limit.
+- Leaving an exam before any answer saves no history and does not count as a failed exam. Partial sessions show Stopped with only answered puzzles counted. Completed exams use their normal pass/fail rule, even if you leave after the final answer. A timeout counts as a wrong answer.
+- Previous stops at the first exam question. Reviewing or retrying an answered puzzle keeps its original result and statistics. Reset also works for Status and hard-mode Count. Show Solution reveals the counting answer after score entry.
+- Ranked Mode saves rank changes as soon as you answer. Leaving or reviewing earlier puzzles keeps those changes.
+- Timed puzzles speak the last nine seconds using your voice settings. Count-up timers stay silent.
+- After an attempt or while reviewing, supported shape/technique tags link to Sensei’s Library. Links stay hidden while answering, retrying or finding another solution.
+
+### Custom exams
+
+Pick your puzzle source, filters and count, up to 10,000 puzzles.
+
+- From SRS includes matching registered puzzles, even future reviews. It records exam stats when enabled but leaves SRS schedules and streaks alone.
+- From Favourites uses your saved puzzles. SRS and favourite pools are fixed when the exam starts, with each selected puzzle used once.
+- Unique puzzles only excludes anything you have ever solved correctly, even if you later got it wrong. Each remaining puzzle appears at most once.
+- If the pool is smaller than your request, the exam is shorter. Widen your filters for more puzzles. Presets keep your options. Redo reuses the original pool.
+
+### Favourites
+
+Save puzzles you want to come back to.
+
+- Choose Save to favourites in a puzzle’s menu. Use the same menu to remove it.
+- Open Puzzles &gt; Favourites. Sort by Recent or Rank, tap to solve, or remove puzzles from their menus.
+- Favourites save locally and sync with training stats. Solving a puzzle does not remove it. Custom Exam can use them as a source.
+
+### Collections and Topics
+
+Collections are puzzle sets. Topics lets you practise a type or technique.
+
+- Preview a collection, then start or continue a run. Best results compare accuracy first, then time. Leaving after the final answer saves the completed result. Continue also recovers a previously saved fully answered run.
+- Collection and section rows show average rank and the share of distinct puzzles solved correctly. Solves from other modes count too. This is separate from a run’s score.
+- In Topics, choose a tag or subtag and a rank range. Status and Count puzzles are included.
+
+### Find a puzzle by pattern
+
+Open Find Puzzle from Puzzles and choose pattern search.
+
+- Place at least three black or white stones to enable Find.
+- Choose black or white, then click or drag to place stones or replace their colour. Empty erases stones by clicking or dragging.
+- Choose puzzle types and ranks to narrow the results. Required stones must fit inside the matching board. On wide screens, controls and Find are in the left sidebar beside the board. On narrow screens, controls sit below the board and Find stays at the bottom.
+
+## Profile and Progress
+
+Your ranks, stats, streaks and results.
+
+### Me page
+
+Your progress at a glance.
+
+- Tap your avatar to change it. Your name and best solved-rank badge sit beside it.
+- Check unique solves, Today/Week/Month/All-Time activity and Personal Bests.
+- Share your stats as an image, including playing-profile charts, or use Sync Stats with your username and key.
+
+### Playing profiles
+
+Find your public server charts below the heatmap on Me.
+
+- Edit profile identities to add server usernames or an EGD PIN. Profile logins are stored separately from Play, so enter credentials here when needed. EGD only needs a PIN and Fox only needs a username. Tygem uses the player’s nickname and a separate sign-in username and password.
+- Filter sources to compare rank history and wins/losses over the past year. Coverage varies: KGS game results cover only the latest six months. Check each source’s coverage notes.
+- Graphs stay cached across tab switches and app restarts for up to seven days. After six hours, reopening Me refreshes public sources silently in the background. Existing charts stay visible until new data arrives, including while a changed account loads. Each server updates independently. A loading indicator appears only when no previous chart exists. Refresh fetches new data without KataGo.
+- KGS signs in only through Refresh or Save and refresh, never just by opening Me. Use a separate KGS account if another client is connected: signing in to the same ordinary account can disconnect that client.
+- Server charts are separate from training stats and Game Focus’s HumanSL style comparison.
+
+### Leaderboards and sync
+
+Compete in Time Frenzy, Ranked Mode, Grading Exam, Endgame Exam and Breakthrough.
+
+- Choose the last 1, 7, 30 or 365 days, or all time. Attempts use their original dates.
+- Breakthrough ranks your highest level. Ranked Mode uses highest solved difficulty. Exams use highest passed level, then correct answers. Equal rank-and-score results share a place.
+- Time Frenzy picks one best run by correct answers, then difficulty. Its rank and count come from that run.
+- Results refresh when you open or return, change filters, refresh manually or receive an update while the page is active.
+- Set a unique name and keep your password/sync key. Use the same pair on every device, with compatible app and puzzle-data versions. A lost key cannot be recovered.
+- Attempts save locally first. Sync runs after supported training modes, at launch or through Me &gt; Sync Stats. Outages and quota limits do not stop local saving.
+- Sync covers supported training stats and leaderboard identity. See Data and backup for what to save separately.
+- Cloud backups expire after 365 days without a successful sync. Your username, sync key and leaderboard history remain. Local stats stay on your device and can be uploaded again. If you lose the device after expiry, the cloud backup cannot be restored. Older app versions must be updated before syncing an account whose backup has expired.
+
+### Activity heatmap
+
+See your practice days and streaks on Me.
+
+- For more detail, open Puzzles &gt; Statistics: Recent, Charts, By Rank, By Type and SRS.
+
+## Play Page
+
+Online games, Career Mode and puzzle battles.
+
+### OGS, KGS and Pandanet (IGS)
+
+Sign in from Play with your server account to play, watch, chat or send challenges. OGS offers browser sign-in or username/password login. Browser tokens last only for the current app session.
+
+- Each server controls its rules, clocks and available actions. Resume ongoing games where supported. On small screens, navigation and game tools move into drawers. Long OGS About, Ratings, Activity and Honors sections start collapsed. Tap a heading to expand it. Game history shows 20 entries per page. Active games starts collapsed and lists every game when expanded. Ongoing includes every game, with your turns highlighted and listed first. OGS correspondence games show the time on your own clock, including while you wait for your opponent.
+- OGS and Pandanet profiles include rank-history graphs, including Pandanet profiles opened from games. Hover or tap for rank and date. Retry if loading fails. Graphs stay visible while refreshing and when you scroll back to them.
+- KGS summaries hide email. Pandanet summaries hide email and birth dates. KGS account email editing is still available.
+- Drag the right sidebar edge or below Players to resize wide game rooms. Both sizes are remembered.
+- Records offer Review in SWHub, Open in KataGo and Download SGF. KGS can fetch records from the server if a public link fails.
+- Return to the live position before playing and wait for pending moves to be confirmed. Review and analysis follow the server’s restrictions. OGS undo is available after you have played a move and is unavailable in Rengo.
+- KGS Community includes Mailbox for reading, replying to and deleting offline messages. Write to an exact username. If the recipient is online, your text opens as an unsent direct-chat draft. Temporary connection failures retry with increasing delays. Resuming the app checks the existing session. If another client signs in or the session expires, sign in again. Pending moves and messages are never resent automatically.
+
+### OGS shared reviews
+
+Open a review link or create a review from an OGS game.
+
+- Follow the presenter or explore branches yourself, with comments, setup stones, marks, territory and pen drawings.
+- To publish edits, you need controller permission and presentation enabled. Local exploration leaves the live game alone.
+- Paid AI review, ownership transfer and moderation controls are unavailable here.
+
+### Tygem
+
+Experimental Tygem play, watching and Go records from Play &gt; Tygem.
+
+- Select a Tygem server and sign in. Remember me saves a successful login on this device. Use the saved-account menu after signing out to choose another account.
+- Choose Create Room for a standard 19×19 room, optional title/password and reviewed game terms, or join a waiting room. You can also invite a player. Rated and friendly play, handicap 2–9, moves, passes and resignation are supported. Resume opens your confirmed playing seat. Terms support byo-yomi and Fischer increments. Supported Global accounts also have 9×9 invitations and ordinary rooms. Handicap 2–9 requires 19×19. Confirmed rank changes show a message. Loading a profile alone does not trigger a rank-change notice.
+- Watch shows the received room list, including waiting, active, ended, review and broadcast rooms. Search room number, title, player or rank, then filter or sort. Watch opens a room before its game starts. Enter a password for protected rooms. A dash means the remaining clock time is unknown. Review rooms follow the host’s record navigation and temporary variations, including after the game ends. Room creators can start shared review from their waiting room after server approval. The owner can assign a presenter or allow variations. When your Global account has server permission, Review/comment room creates an empty 19×19 board. The host can publish stones and marks or invite a guest to alternate moves in paired review. Relay game is available from an eligible public 19×19 watched game when your Global account has server permission and two free room places. It follows the source on a separate shared board. Temporary variations pause forwarding until you return. Closing the source tab keeps its feed active until the relay closes. Open source room returns to that watched board.
+- Player profiles open as dialogs with portraits, 19×19 statistics and recent results. Room presence updates live. Use the room button to watch, or Join for an available standard 19×19 seat. Game records opens a movable, resizable popup on desktop, with My games, All games and player history. Go records offer Download SGF, Open in KataGo and review. Omok and Score offer read-only replay and SGF export, without KataGo. Their replay boards use your saved appearance and coordinates. Replays start at move zero. Use the move controls or slider to show the game. Mobile entries show the same actions. Score estimation requires known komi. Room actions are available only on the connected server. Hover over CJK usernames to see a local romanized reading. The original name and account stay unchanged. Room player cards and the room user list show the same portraits when available. Room avatars load only when visible, with at most one lookup every two seconds. Downloaded portraits are cached on this device across launches. Game records has 19×19, 9×9, Omok and Score tabs. Each tab retains its page and filter when switching. Edit profile opens Tygem’s website in your browser. Mini-game and Omok boards show a ring on the last placed stone. Initial positions and passes have no last-move marker.
+- Counting starts after both players pass. Undo and draw requests need your opponent’s agreement. Undo is enabled only when the current position and game state allow it. Counting offers manual marking and automatic counting in supported 19×19 games. Both players review the score and the server confirms the result. Standard games use Korean territory scoring. AI judgement remains unavailable until free access or its virtual-point cost is verified for your service. Eligible ordinary 9×9 and 19×19 games offer Rematch while both seats remain occupied. Review the previous terms and swapped colours, then wait for agreement and server confirmation.
+- Automatch offers the native 19×19 choices: 5 minutes with three 20-second periods, 10 minutes with three 30-second periods, or negotiate time. A pairing opens its room automatically. Negotiate time requires reviewing a proposal in the room. Use Cancel Search to leave the queue, or Leave in a waiting room. Open Switch server from the left rail on wide screens, or from More on compact screens. The sign-in form and switcher show online counts when Tygem reports them. Decline matches controls incoming invitations. Automatch temporarily turns it off and games turn it on. The choice from before search or game entry returns afterward, unless you change it yourself. Global accounts also offer 9×9, 19×19 Score and 15×15 Omok in the same Automatch panel, using their standard preset. Only zero-stake rooms are accepted. Mini-game boards share the four-place room limit. A disconnected mini-game stays visible without automatically replaying moves or restarting its queue. If Tygem restores an existing game room, finish or leave that game before starting another. Leaving a mini-game waits for the server to confirm resignation and room exit. If confirmation times out, the room stays open and the request is not sent again automatically. Score shows a card countdown and chooses the last card if you do not choose in time. The board displays the server’s candidate points as A–D. HP, turns and the final result come from the server. In 15×15 Omok games using Renju rules, forbidden Black moves are blocked with an explanation. An exact five takes priority under Tygem’s rules.
+- Use the remembered-account menu beside Username to fill a saved login, then Connect. Only one Tygem account is connected at a time. Supported Global accounts can retain up to four ordinary rooms, with relay rooms using two places. Numbered room tabs are centered in the top bar on wide screens and retain boards and chat while you browse. Messages and Logout are in the left rail on wide screens. Watched-room sounds play only for the selected room. An unfinished game you are playing can still sound in the background. Messages contains private chat, friends, blocked players and Inbox. Profiles offer watch invitations. Translate is available in lobby, room and private chat. After a lost connection, SWHub tries three fresh logins and restores retained rooms from server state. Pending actions are never resent. Player profiles offer zero-stake Omok invitations. Its separate board uses Renju rules and has its own chat. Open it with the Omok button in Play. Inbox sending is available on Global only after the server approves a free allowance. SWHub never retries it as a paid memo. Virtual points opens in eligible watched games. Refresh the balance before each confirmed 10,000 PT bet or rose. Bets are available only before move 31, and a rose requires your accepted bet. Purchases and recharge are unavailable. Switching servers or signing out during a game asks for confirmation.
+
+### FoxWQ
+
+Open Play &gt; FoxWQ and use your Fox account. It connects directly, without Wine. Controls follow the app language. Player messages keep their original text.
+
+- Play finds matches, Watch lists broadcasts, Users has players/friends and Chat opens the Hall. Look in the bottom bar and overflow on small screens, or the side rail on wide screens. The bottom bar is hidden while a room is open in compact layout. Fox controls daily fast-match allowances. Play explains when that allowance is used up. Other board sizes and capture queues appear when Fox advertises them. Each card shows its board size and rank limits. Options outside your rank remain visible but unavailable. Received broadcast announcements offer Close and Don’t remind me again today, and can close automatically after a countdown.
+- Open profiles from Users, rooms or chat names. Membership dates show the expiry and subscription period when available. More info shows extra details. My Games and profile records offer review, SGF download and Open in KataGo. Go and Feidao promotions received while Fox is visible show a short animation. Its voice follows the main sound setting and your selected voice.
+- Switch between up to four rooms with the room tabs. Watched boards and chat keep updating in the background. Return to Live after browsing history or local variations. Focus-game announcements are retained in System chat. Watch opens the announced room when available. Announcement sound has its own setting. During an active Flying Knife burst, the last-move marker follows each of the three stones and stays visible between placements. Ordinary passes clear it.
+- Open or refresh Regular Tasks, FineArt Tasks, Season Pass or Welfare for current rewards. Failed refreshes can disable Claim until fresh data arrives.
+- Treasure’s Sound button and Welfare’s successful-claim sound setting are remembered.
+- Ring’s room and Bet Info show the support countdown. Zero on your device does not confirm closure. Wait for the server.
+- Quiz lets you increase the same answer’s stake within its limits. Check the amount and cost. Pending wagers or rewards are not automatically resent. Wait for confirmation, or use Reopen if offered after a session fails. During a game, connection recovery tries up to four fresh logins while showing the last confirmed board with controls disabled. If recovery fails, you return to Play. Pending actions are never resent.
+- Estimate helps review a position. It never submits a result.
+
+### Career Mode
+
+Climb an 18K–9D ladder against HumanSL opponents.
+
+- Start at 18K or choose another starting rank. Games randomize colours and opponent style, save SGFs and open a review when finished.
+- Promotion and demotion use Fox’s recent-game thresholds, including double-rank changes. Styles can repeat. The homepage tracks your window, peak and results.
+- Keep regular KataGo and HumanSL configured. HumanSL chooses moves and passes with rank/style adjustments. Regular KataGo handles resignation, scoring and review.
+- The opponent starts two HumanSL ranks weaker than the displayed rank, then adjusts within limits based on results.
+- For unranked practice, use Tools &gt; KataGo &gt; Rank guide.
+- v0.2.11 resets old Career progress to 18K once. Later updates keep the new progress. Ordinary training stats are unaffected.
+
+### Tsumego Battles
+
+Race through the same puzzles with friends in a shared lobby.
+
+- Create a named room, optionally with a password, or pick one to join. Your nickname is remembered.
+- The host chooses puzzle count, time, rank range and types/tags. Chat and ready up before starting. Status and Count puzzles have answer controls. If puzzles are missing, update puzzle data before joining.
+- New players cannot join mid-battle. Reopen the same room on this device to reconnect while the room remains available. Accepted answers are retained. The host can start a rematch after the round.
+- Rooms expire one minute after everyone disconnects. Keep SWHub up to date on every participant’s device so battle results work correctly.
+
+### Variant Server
+
+Play on variant.baduk.club from Play &gt; Variant Server.
+
+- Set a display name in Profile. Your guest identity stays on this device and is separate from your browser. Games &gt; Ongoing brings you back to your seats.
+- In Create, select several variants to mix them. Incompatible choices are disabled. Custom boards support 2 × 2 through 52 × 52, six presets, Land/Water/Star tools, drag painting and copy/paste. Drafts save automatically. Large boards have small intersections on phones. New games default to 19 × 19 with 5 minutes plus 20 seconds per move. Boards hide unused outer water and label columns AA, BB, CC after Z.
+- Join an open seat or share an invitation. Hidden setup, Joseki cards, multiple colours, Zen and Team Go/Rengo follow the server’s rules. Katachi lets you select a private shape card, place its stones or discard it. Whole-card mode adds rotate and mirror controls. Undo stone and Cancel card apply while placing a card. Magnetic stones slide according to the server’s rules.
+- After passing, mark dead groups and no-score points, then accept. History is available to spectators and finished players. Active players cannot reveal hidden stones through history.
+- Review opens a local copy with variations and Estimate. For special variants, edit with a colour or Erase. Special rules and captures are not simulated. Edits last only until review closes.
+- Leaving the screen keeps your seat. Reconnecting pauses moves until a fresh position arrives. In the room menu, Board controls changes the last-move marker and Katachi mouse and keyboard controls. Board appearance, stone animation and sound use the app settings.
+
+## Visuals &amp; Controls
+
+Make the app look, sound and work your way.
+
+### App colours and layout
+
+Choose a dark palette in Settings &gt; Appearance &gt; App color palette.
+
+- Pick Forest Green (default), Ocean Blue, Violet, Amber or Rose. Changes apply right away and are remembered.
+- Layouts adapt to your window and text size. Wide puzzle and KataGo sidebars can be resized. Android tablets switch automatically to a compact layout in portrait and a wide layout in landscape when space permits. Narrow split-screen windows use layouts that fit the available space.
+- Linux uses a compact native title bar. Your desktop settings and font size can affect its height.
+
+### Board and stone themes
+
+Change them across the app in Settings &gt; Appearance.
+
+- Pick a bundled theme, or choose Custom and expand Custom board and stones to use your own images. Keep those image files on the device.
+- Custom black and white stones can be sized separately from 50% to 200%. Reset returns each to 100%.
+
+### Fuzzy placement and animation
+
+Give stones a less rigid look without changing where they play.
+
+- Fuzzy placement adds small, stable offsets that adjust around neighboring stones to prevent overlap. Stone animation adds a landing wiggle and small contact nudges. Turn either off separately.
+- BadukTV turns off stone shadows but keeps your cursor, fuzzy placement and animation choices.
+
+### Board coordinates
+
+Choose inside, outside or hidden coordinates in Appearance.
+
+- Inside labels can leave less board space on small screens. Your choice applies across boards and is remembered.
+- Enable the App-wide coordinate shortcut to cycle the options.
+
+### Puzzle behaviour
+
+Adjust practice in Settings &gt; Behaviour.
+
+- Randomize colours and orientation, or always play Black.
+- Set Auto-Next, mistake tracking and error display.
+- Count/Status boards block interaction by default to prevent accidental answers. Count Hard Mode asks for the score lead.
+
+### Sound
+
+Set stone, UI and voice volumes, with buttons to try them out.
+
+- Choose from two sets of randomized stone sounds. Game and study boards share these sound settings. If audio is unavailable, the app continues silently. Restart the app after restoring your audio device.
+- Voice prompts support English, Chinese, Spanish, Japanese, Korean and Russian.
+
+### Keyboard shortcuts and mouse gestures
+
+Set desktop keys in Settings &gt; Keyboard shortcuts. Mouse gestures work without enabling keyboard bindings.
+
+- Press F1 to find and edit shortcuts by name, group or key. F2 opens Settings. Both start enabled and can be remapped or disabled. Other suggested bindings start disabled.
+- Enable a suggestion or record a key combination. Each action has one binding. Clear removes it. Reset restores defaults, or the shared binding for a page override.
+- Shortcuts pause while typing, except shortcut search and an enabled Return focus to board action in online rooms. Normal text editing and focus keys still work.
+- Global includes dialog actions and Open Joseki/Open Pattern Search. Study tools has Local Board tools. KataGo includes Game Focus import and pause/resume actions.
+- Show/hide move navigation bars under Global (suggested Ctrl+Shift+N) frees board space and remembers your choice. Keys and mouse navigation still work. Online Pass/Resign stay available. KataGo hides its whole bottom strip, including Pass and engine status. Contribution also hides its whole bottom strip. Pause remains available in the session controls.
+- Global Go back suggests Alt+Left. Escape handles the current dialog or page action, including stopping KataGo work. Puzzle and Pattern Search exits keep their confirmation rules. Saved custom keys stay as you set them.
+- Online play suggests P for autoplay and Ctrl+P for Pass across OGS, KGS, Pandanet and Fox. Autoplay steps through recorded history. It never plays moves for you. Enable or change these keys in Keyboard shortcuts.
+- Gestures below work where the page allows them. Live play, scoring, previews and editing permissions can limit navigation or changes.
+
+#### Board and history
+
+- **Alt + left-click a stone** — Jump to where that visible stone was placed on the current branch. Setup stones go to setup. Empty points do nothing. Release on the same stone. Drills allow this after answering or revealing.
+- **Mouse wheel** — Step through history over a board or its move controls.
+- **Ctrl + mouse wheel** — Up: mainline start. Down: mainline end. In previews, jump within that line. Ctrl takes priority over Shift.
+- **Shift + mouse wheel** — Step ten moves back or forward, within available history.
+- **Click a tree node** — Go to its position. Right-click for branch actions where available.
+- **Click a graph or move row** — Jump to that move. Mistake rows go to just before it.
+
+#### KataGo and saved review
+
+- **Hover a move or variation link** — Preview its line. Click a Details link to pin it.
+- **Wheel over a preview** — Step through its moves without changing the selected position.
+- **Middle-click the KataGo board** — Save the active preview as a variation where editing is allowed. Saved reviews stay read-only.
+- **Click, drag or wheel a slider** — Change its value. KataGo numeric sliders accept wheel steps.
+
+#### Editing and layout
+
+- **Right-click a board point** — Remove Local/Teaching Board marks. Place White in Pattern Search manual mode. Toggle a no-score point in Variant scoring.
+- **Drag on the board** — Use the selected tool: paint black/white stones on Local/Teaching Board, select an area or draw with the pen.
+- **Click in a score estimate** — Toggle a whole group dead/alive, or cycle empty-point ownership.
+- **Drag a panel edge or divider** — Resize a supported panel. In online rooms, drag below Players to change its height.
+- **Drag an estimator window** — Drag to move it. Its position is remembered. The window sizes automatically.
+- **Right-click a puzzle preview** — Open its menu where available. On touch screens, long-press.
+- **Drop a game file** — Load a supported SGF/GIB/NGF on a board that accepts files.
+
+- Fox dialogs can be dragged and resized. Table columns can be resized too. Hold supported bet-amount controls to repeat, or click outside a dialog to close it.
+
+## Troubleshooting and Notes
+
+Backups, updates and help when something goes wrong.
+
+### App updates
+
+Production builds check for updates on every app launch.
+
+- Read the release notes, then choose Update, Later or Release page for a manual download. Downloads can be cancelled. Notes appear again after updating. Date-based versions use YYYY.MM.DD.
+- Save your work first. Desktop updates may restart the app. Linux needs a writable AppImage. Windows keeps your installer/portable format. Android asks for permission and installation confirmation.
+- From v0.2.12 or earlier, install and open v0.2.13 and let saved-data preparation finish before installing a later version. From v0.2.13 or v0.2.14, update normally. Existing data is checked before opening. Fresh installations do not need an intermediate version.
+
+### Data and backup
+
+Back up before reinstalling, clearing app data or doing large database work.
+
+- Android: Settings &gt; Backup and restore has separate Statistics and Game Focus sections. Statistics exports or restores swhub\_stats.db, including training history, Favourites, SRS, Subjects/Breakthrough progress and your linked username/key. Keep it private: restoring replaces local stats and account linkage.
+- Stats backups exclude app settings, Career progress, Game Focus, Pattern Search and SGFs. Keep separate copies of these and any custom theme images you want. Saved passwords use your device's secure storage and are not included in these backups. On Linux, unlock your desktop keyring before opening SWHub.
+- Game Focus exports swhub\_game\_focus.zip with all profiles, the selected profile, imported games, saved analysis, drills and review history. Close Game Focus, including analysis and imports, before restoring. The selected backup is checked before it replaces the entire local Game Focus library. It does not restore training stats, engine settings or server passwords.
+- Desktop data is under Documents/SWHub. Back up swhub\_stats.db, the full Game-Focus and PS folders, SGFs and other files you need. Close SWHub before manually copying or restoring databases. The backup page snapshots committed database data without manually copying WAL files. Disposable caches use the operating system’s app cache folder and are cleaned after seven days. They are not library backups. Upgraded Mac installations may keep their data under \~/Library/Containers/com.soumyak4.swhub/Data/Documents/SWHub. Keep the existing container when updating.
+- Keep a copy of swhub\_stats.db before reinstalling or clearing app data. Normal updates keep your statistics.
+- Game Focus uses Game-Focus/&lt;profile&gt;/game\_focus\_v2.db. Check the selected profile if games look missing. Keep legacy game\_focus.db as a backup and reimport source games. Do not rename it to the new format.
+- Pattern Search import logs end in \_import\_log.md beside the databases and can be filtered in Management.
+
+### Import trouble and bug reports
+
+Give large database imports and index builds time to finish.
+
+- Check the import log for skipped games or errors. Unusual SGFs may need cleanup or reimport.
+- For a repeatable crash, send the steps, app version, operating system and the SGF that triggers it.
+
+### OpenCL setup and tuning
+
+OpenCL can speed up compatible GPUs, but the first start may take a while to tune.
+
+- On desktop, use Auto Setup, or choose Local &gt; Download KataGo in KataGo Settings and select an OpenCL build.
+- Watch the status line for tuning and Ready. If it seems stuck, check logs for progress or OpenCL errors.
+- A successful tune is cached, so later starts should be faster.
+
+### Black screen after an update
+
+The first launch can take longer. If it stays black, close and reopen the app.
+
+- If it repeats, report it with startup logs if available.
+- Back up your data before reinstalling or resetting. A black screen does not mean the stats database is damaged. Deleting it or clearing app data removes local progress.
+
+### Feature availability
+
+See what works offline and what needs an internet connection.
+
+- Downloaded puzzles and Joseki, Local Board, Pattern Search and saved Game Focus reviews work offline. Local KataGo works after setup. On Android, test and enable it in Settings &gt; Local KataGo first. Setup compares compatible downloaded local engines. Android local KataGo is experimental.
+- Online play, profile imports, sync and remote engines need a connection. Personal Pattern Search databases are not bundled.
+- Puzzle and Joseki setup shows download, unpacking and checking progress with elapsed time. First setup may take a few minutes. Keep SWHub open until it finishes. On Android, the screen stays awake while setup is open.
