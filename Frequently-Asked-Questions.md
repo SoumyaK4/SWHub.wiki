@@ -480,4 +480,4 @@ See what works offline and what needs an internet connection.
 
 - Downloaded puzzles and Joseki, Local Board, Pattern Search and saved Game Focus reviews work offline. Local KataGo works after setup. On Android, test and enable it in Settings &gt; Local KataGo first. Setup compares compatible downloaded local engines. Android local KataGo is experimental.
 - Online play, profile imports, sync and remote engines need a connection. Personal Pattern Search databases are not bundled.
-- Puzzle and Joseki setup shows download, unpacking and checking progress with elapsed time. First setup may take a few minutes. Keep SWHub open until it finishes. On Android, the screen stays awake while setup is open. If an update asks you to download the puzzle database again, connect to the internet and download it from Puzzles. Your progress for supported puzzles stays saved.
+- Puzzle and Joseki setup shows download, unpacking and checking progress with elapsed time. First setup may take a few minutes. Keep SWHub open until it finishes. On Android, the screen stays awake while setup is open.
