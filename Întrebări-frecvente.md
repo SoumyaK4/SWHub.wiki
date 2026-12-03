@@ -1,4 +1,4 @@
-**SWHub v0.2.18**
+**SWHub v0.2.19**
 
 - [Repere](#repere)
 - [Studiu și antrenament](#studiu-%C8%99i-antrenament)
@@ -446,7 +446,7 @@ Salvează înainte de reinstalare, ștergere date sau lucrări mari pe baze.
 
 - Pe Windows, Linux, macOS și Android, deschide Setări &gt; Copie de rezervă și restaurare. Creează un ZIP cu toate secțiunile sau alege ce incluzi. Fiecare secțiune are și butoane proprii de copiere și restaurare.
 - Setări include aspectul, imaginile tablei și pietrelor, limba, sunetul, scurtăturile și preferințele KataGo transferabile. Studiu și Carieră include tabla locală, Cariera, examenele personalizate și duelurile de probleme. Statistici include antrenamentul, favoritele, SRS, Stelele și numele și cheia asociate. Păstrează copiile în siguranță.
-- Restaurează din fișier afișează secțiunile din copie. Alege ce vrei să restaurezi. Setările, progresul și Game Focus înlocuiesc datele locale selectate. Bazele de tipare și partidele se adaugă fișierelor existente. Poți deschide și copiile vechi de statistici și arhivele ZIP Game Focus.
+- Restaurează din fișier afișează secțiunile din copie. Alege ce vrei să restaurezi. Setările, progresul și Game Focus înlocuiesc datele locale selectate. Bazele de tipare și partidele se adaugă fișierelor existente. Pentru a restaura o bază de statistici separată sau o arhivă ZIP Game Focus veche, import-o în SWHub 0.2.18 și salvează secțiunea într-un nou ZIP SWHub înainte de actualizare.
 - Fișiere de partidă include partidele și capturile salvate în dosarele SWHub. Păstrează separat fișierele din alte locuri. Parolele salvate, configurarea motorului pentru dispozitiv și datele descărcabile rămân pe dispozitivul inițial. Pe Linux deblochează inelul de chei înainte de a deschide SWHub.
 - Salvează o copie înainte de reinstalare, de schimbarea dispozitivului sau de ștergerea datelor aplicației. Actualizările normale păstrează datele locale. Redeschide ecranele de studiu și de partidă și repornește aplicația pentru setările de pornire.
 - Game Focus folosește Game-Focus/&lt;profile&gt;/game\_focus\_v2.db. Verifică profilul dacă lipsesc partide. Păstrează vechiul game\_focus.db și reimportă surse. Nu-l redenumi în format nou.
@@ -480,4 +480,4 @@ Află ce funcționează offline și ce necesită o conexiune la internet.
 
 - Problemele și joseki descărcate, tabla locală, căutarea de modele și analizele Game Focus salvate funcționează offline. KataGo local funcționează după configurare. Pe Android, testează-l și activează-l mai întâi din Setări &gt; KataGo local. Configurarea compară motoarele locale descărcate compatibile. KataGo local pe Android este experimental.
 - Joc online, importuri de profiluri, sincronizare și motoare la distanță cer rețea. Bazele personale de tipare nu sunt incluse.
-- Configurarea problemelor și Joseki afișează progresul descărcării, dezarhivării și verificării, precum și timpul scurs. Configurarea inițială poate dura câteva minute. Lasă SWHub deschis până la finalizare. Pe Android, ecranul rămâne aprins cât timp configurarea este deschisă.
+- Configurarea problemelor și Joseki afișează progresul descărcării, dezarhivării și verificării, precum și timpul scurs. Configurarea inițială poate dura câteva minute. Lasă SWHub deschis până la finalizare. Pe Android, ecranul rămâne aprins cât timp configurarea este deschisă. Dacă după o actualizare ți se cere să descarci din nou baza de probleme, conectează-te la internet și descarc-o din Puzzle. Progresul la problemele încă disponibile se păstrează.

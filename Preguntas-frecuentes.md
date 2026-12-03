@@ -1,4 +1,4 @@
-**SWHub v0.2.18**
+**SWHub v0.2.19**
 
 - [Lo más destacado](#lo-m%C3%A1s-destacado)
 - [Estudio y entrenamiento](#estudio-y-entrenamiento)
@@ -446,7 +446,7 @@ Haz copia antes de reinstalar, borrar datos o trabajar mucho con bases.
 
 - En Windows, Linux, macOS y Android, abre Ajustes &gt; Copia de seguridad y restauración. Crea un ZIP con todas las secciones o elige cuáles incluir. Cada sección también tiene sus propios botones de copia y restauración.
 - Ajustes incluye apariencia, imágenes de tablero y piedras, idioma, sonido, atajos y preferencias portátiles de KataGo. Estudio y Carrera incluye el tablero local, Carrera, exámenes personalizados y batalla de problemas. Estadísticas incluye el historial, favoritos, SRS, Estrellas y el nombre y la clave vinculados. Mantén las copias en privado.
-- Restaurar desde archivo muestra las secciones de la copia. Elige las que quieres recuperar. Los ajustes, el progreso y Game Focus reemplazan los datos locales seleccionados. Las bases de patrones y las partidas se añaden a las existentes. También puedes abrir copias antiguas de estadísticas y archivos ZIP de Game Focus.
+- Restaurar desde archivo muestra las secciones de la copia. Elige las que quieres recuperar. Los ajustes, el progreso y Game Focus reemplazan los datos locales seleccionados. Las bases de patrones y las partidas se añaden a las existentes. Para restaurar una base de estadísticas independiente o un ZIP antiguo de Game Focus, impórtalo en SWHub 0.2.18 y guarda esa sección como un nuevo ZIP de SWHub antes de actualizar.
 - Archivos de partidas incluye las partidas y capturas guardadas en las carpetas de SWHub. Guarda por separado los archivos de otras ubicaciones. Las contraseñas guardadas, la configuración del motor del dispositivo y los datos descargables se quedan en el original. En Linux, desbloquea el llavero antes de abrir SWHub.
 - Haz una copia antes de reinstalar, cambiar de dispositivo o borrar los datos de la aplicación. Las actualizaciones normales conservan los datos locales. Vuelve a abrir las pantallas de estudio y partidas y reinicia la aplicación para aplicar los ajustes de inicio.
 - Game Focus usa Game-Focus/&lt;profile&gt;/game\_focus\_v2.db. Comprueba el perfil si faltan partidas. Conserva game\_focus.db antiguo y reimporta originales. No lo renombres al nuevo formato.
@@ -480,4 +480,4 @@ Consulta qué funciona sin conexión y qué necesita internet.
 
 - Los problemas y joseki descargados, el tablero local, la búsqueda de patrones y las revisiones guardadas de Game Focus funcionan sin conexión. KataGo local funciona tras configurarlo. En Android, primero pruébalo y actívalo en Ajustes &gt; KataGo local. La configuración compara motores locales descargados compatibles. KataGo local en Android es experimental.
 - Juego en línea, importaciones de perfiles, sincronización y motores remotos necesitan conexión. No se incluyen bases personales de patrones.
-- La configuración de problemas y Joseki muestra el progreso de descarga, descompresión y comprobación, junto con el tiempo transcurrido. La primera configuración puede tardar unos minutos. Mantén SWHub abierto hasta que termine. En Android, la pantalla permanece encendida mientras la configuración está abierta.
+- La configuración de problemas y Joseki muestra el progreso de descarga, descompresión y comprobación, junto con el tiempo transcurrido. La primera configuración puede tardar unos minutos. Mantén SWHub abierto hasta que termine. En Android, la pantalla permanece encendida mientras la configuración está abierta. Si tras actualizar se te pide descargar de nuevo la base de problemas, conéctate a Internet y descárgala desde Puzles. Se conserva tu progreso en los problemas que siguen disponibles.

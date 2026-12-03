@@ -1,4 +1,4 @@
-**SWHub v0.2.18**
+**SWHub v0.2.19**
 
 - [In evidenza](#in-evidenza)
 - [Studio e allenamento](#studio-e-allenamento)
@@ -446,7 +446,7 @@ Salva prima di reinstallare, cancellare dati o lavorare molto sui database.
 
 - Su Windows, Linux, macOS e Android, apri Impostazioni &gt; Backup e ripristino. Crea un file ZIP con tutte le sezioni o scegli quali includere. Ogni sezione ha anche i propri pulsanti di backup e ripristino.
 - Impostazioni include aspetto, immagini di tavola e pietre, lingua, audio, scorciatoie e preferenze KataGo trasferibili. Studio e Carriera include la tavola locale, la Carriera, gli esami personalizzati e la battaglia di problemi. Statistiche include allenamento, preferiti, SRS, Stelle e nome e chiave associati. Tieni i backup in privato.
-- Ripristina da file mostra le sezioni del backup. Scegli quelle da ripristinare. Impostazioni, progressi e Game Focus sostituiscono i dati locali selezionati. Database di schemi e partite si aggiungono ai file esistenti. Puoi aprire anche i vecchi database di statistiche e gli ZIP di Game Focus.
+- Ripristina da file mostra le sezioni del backup. Scegli quelle da ripristinare. Impostazioni, progressi e Game Focus sostituiscono i dati locali selezionati. Database di schemi e partite si aggiungono ai file esistenti. Per ripristinare un vecchio database di statistiche o uno ZIP separato di Game Focus, importalo in SWHub 0.2.18 e salva quella sezione in un nuovo ZIP di SWHub prima di aggiornare.
 - File di partita include le partite nelle cartelle di SWHub e le schermate salvate. Conserva a parte i file salvati altrove. Password salvate, configurazione del motore del dispositivo e dati scaricabili rimangono sul dispositivo originale. Su Linux sblocca il portachiavi prima di aprire SWHub.
 - Salva un backup prima di reinstallare, cambiare dispositivo o cancellare i dati dell’app. Gli aggiornamenti normali conservano i dati locali. Riapri le schermate di studio e partita e riavvia l’app per applicare le impostazioni di avvio.
 - Game Focus usa Game-Focus/&lt;profile&gt;/game\_focus\_v2.db. Controlla profilo se mancano partite. Conserva vecchio game\_focus.db e reimporta originali. Non rinominarlo nel nuovo formato.
@@ -480,4 +480,4 @@ Scopri cosa funziona offline e cosa richiede una connessione internet.
 
 - I problemi e i joseki scaricati, la scacchiera locale, la ricerca di forme e le revisioni salvate di Game Focus funzionano offline. KataGo locale funziona dopo la configurazione. Su Android, prima provalo e attivalo in Impostazioni &gt; KataGo locale. La configurazione confronta i motori locali scaricati compatibili. KataGo locale su Android è sperimentale.
 - Gioco online, importazioni profili, sincronizzazione e motori remoti richiedono rete. Database personali di schemi non inclusi.
-- La configurazione di problemi e Joseki mostra l’avanzamento di download, estrazione e controllo, insieme al tempo trascorso. La prima configurazione può richiedere alcuni minuti. Tieni SWHub aperto fino al termine. Su Android, lo schermo resta acceso mentre la configurazione è aperta.
+- La configurazione di problemi e Joseki mostra l’avanzamento di download, estrazione e controllo, insieme al tempo trascorso. La prima configurazione può richiedere alcuni minuti. Tieni SWHub aperto fino al termine. Su Android, lo schermo resta acceso mentre la configurazione è aperta. Se dopo un aggiornamento ti viene chiesto di riscaricare il database dei problemi, connettiti a Internet e scaricalo da Puzzle. I progressi nei problemi ancora disponibili vengono conservati.

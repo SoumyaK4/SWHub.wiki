@@ -1,4 +1,4 @@
-**SWHub v0.2.18**
+**SWHub v0.2.19**
 
 - [Überblick](#%C3%BCberblick)
 - [Lernen und Training](#lernen-und-training)
@@ -446,7 +446,7 @@ Sichere vor Neuinstallation, Datenlöschen oder großen Datenbankarbeiten.
 
 - Öffne unter Windows, Linux, macOS und Android Einstellungen &gt; Sichern und wiederherstellen. Erstelle eine ZIP-Datei mit allen oder mit ausgewählten Bereichen. Jeder Bereich hat auch eigene Schaltflächen zum Sichern und Wiederherstellen.
 - Einstellungen umfasst Aussehen, eigene Brett- und Steinbilder, Sprache, Ton, Tastenkürzel und übertragbare KataGo-Einstellungen. Studium und Karriere umfasst das lokale Brett, Karriere, eigene Prüfungsvorlagen und Puzzle Battle. Statistik umfasst Training, Favoriten, SRS, Star-Fortschritt sowie den verknüpften Namen und Schlüssel. Bewahre Sicherungen vertraulich auf.
-- „Aus Datei wiederherstellen“ zeigt die enthaltenen Bereiche an. Wähle die gewünschten Bereiche aus. Einstellungen, Fortschritte und Game Focus ersetzen die ausgewählten lokalen Daten. Musterdatenbanken und Partiedateien werden hinzugefügt. Ältere Statistik-DBs und Game-Focus-ZIPs lassen sich weiterhin öffnen.
+- „Aus Datei wiederherstellen“ zeigt die enthaltenen Bereiche an. Wähle die gewünschten Bereiche aus. Einstellungen, Fortschritte und Game Focus ersetzen die ausgewählten lokalen Daten. Musterdatenbanken und Partiedateien werden hinzugefügt. Importiere eine ältere separate Statistikdatenbank oder Game-Focus-ZIP in SWHub 0.2.18 und sichere den Bereich vor dem Update als neue SWHub-ZIP.
 - Partiedateien umfasst Aufzeichnungen in SWHub-Ordnern und gespeicherte Screenshots. Sichere Dateien an anderen Orten separat. Gespeicherte Passwörter, gerätespezifische Engine-Einstellungen und herunterladbare Daten bleiben auf dem ursprünglichen Gerät. Entsperre unter Linux zuerst deinen Schlüsselbund.
 - Erstelle eine Sicherung, bevor du die App neu installierst, das Gerät wechselst oder App-Daten löschst. Normale Updates behalten lokale Daten bei. Öffne Studien- und Partieansichten nach dem Wiederherstellen erneut. Starte die App für Starteinstellungen neu.
 - Game Focus verwendet Game-Focus/&lt;profile&gt;/game\_focus\_v2.db. Prüfe bei fehlenden Partien das Profil. Bewahre altes game\_focus.db als Sicherung und importiere Quelldateien neu. Nicht ins neue Format umbenennen.
@@ -480,4 +480,4 @@ Erfahre, was offline funktioniert und was eine Internetverbindung braucht.
 
 - Heruntergeladene Aufgaben und Joseki, das lokale Brett, die Mustersuche und gespeicherte Game-Focus-Analysen funktionieren offline. Lokales KataGo funktioniert nach der Einrichtung. Unter Android zuerst unter Einstellungen &gt; Lokales KataGo testen und aktivieren. Die Einrichtung vergleicht kompatible heruntergeladene lokale Engines. Lokales KataGo unter Android ist experimentell.
 - Online-Spiel, Profilimporte, Sync und entfernte Engines brauchen Internet. Eigene Mustersuchdatenbanken werden nicht mitgeliefert.
-- Die Einrichtung von Aufgaben und Joseki zeigt den Fortschritt beim Herunterladen, Entpacken und Prüfen sowie die verstrichene Zeit. Die erste Einrichtung kann einige Minuten dauern. SWHub bis zum Abschluss geöffnet lassen. Unter Android bleibt der Bildschirm während der geöffneten Einrichtung eingeschaltet.
+- Die Einrichtung von Aufgaben und Joseki zeigt den Fortschritt beim Herunterladen, Entpacken und Prüfen sowie die verstrichene Zeit. Die erste Einrichtung kann einige Minuten dauern. SWHub bis zum Abschluss geöffnet lassen. Unter Android bleibt der Bildschirm während der geöffneten Einrichtung eingeschaltet. Falls nach einem Update ein erneuter Download der Aufgabendatenbank nötig ist, stelle eine Internetverbindung her und lade sie unter „Rätsel“ herunter. Dein Fortschritt bei weiterhin verfügbaren Aufgaben bleibt erhalten.

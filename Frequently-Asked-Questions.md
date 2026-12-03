@@ -1,4 +1,4 @@
-**SWHub v0.2.18**
+**SWHub v0.2.19**
 
 - [Highlights](#highlights)
 - [Study and Training](#study-and-training)
@@ -446,7 +446,7 @@ Back up before reinstalling, clearing app data or doing large database work.
 
 - On Windows, Linux, macOS and Android, open Settings &gt; Backup and restore. Create a single ZIP with all sections or choose which sections to include. Each section also has its own backup and restore buttons.
 - Settings includes appearance, custom board and stone images, language, sound, shortcuts and portable KataGo preferences. Study and Career includes the Local Board, Career progress, custom exam presets and Puzzle Battle progress. Statistics includes training history, Favourites, SRS, Star progress and your linked username and sync key. Keep backups private.
-- Restore from file shows the sections in the backup. Pick the sections you want to restore. Settings, progress and Game Focus replace the selected local data. Pattern databases and game files are added alongside existing files. Older statistics DB and Game Focus ZIP files still open here.
+- Restore from file shows the sections in the backup. Pick the sections you want to restore. Settings, progress and Game Focus replace the selected local data. Pattern databases and game files are added alongside existing files. To restore an older standalone Statistics database or Game Focus ZIP, import it in SWHub 0.2.18 and back up that section as a new SWHub ZIP before updating.
 - Game files includes records saved in SWHub’s folders and saved screenshots. Keep separate copies of files saved elsewhere. Saved passwords, device-specific engine setup and downloadable data stay on the original device. On Linux, unlock your desktop keyring before opening SWHub.
 - Keep a backup before reinstalling, switching devices or clearing app data. Normal updates keep your local data. Reopen study and game screens after restoring, and restart the app to apply startup settings.
 - Game Focus uses Game-Focus/&lt;profile&gt;/game\_focus\_v2.db. Check the selected profile if games look missing. Keep legacy game\_focus.db as a backup and reimport source games. Do not rename it to the new format.
@@ -480,4 +480,4 @@ See what works offline and what needs an internet connection.
 
 - Downloaded puzzles and Joseki, Local Board, Pattern Search and saved Game Focus reviews work offline. Local KataGo works after setup. On Android, test and enable it in Settings &gt; Local KataGo first. Setup compares compatible downloaded local engines. Android local KataGo is experimental.
 - Online play, profile imports, sync and remote engines need a connection. Personal Pattern Search databases are not bundled.
-- Puzzle and Joseki setup shows download, unpacking and checking progress with elapsed time. First setup may take a few minutes. Keep SWHub open until it finishes. On Android, the screen stays awake while setup is open.
+- Puzzle and Joseki setup shows download, unpacking and checking progress with elapsed time. First setup may take a few minutes. Keep SWHub open until it finishes. On Android, the screen stays awake while setup is open. If an update asks you to download the puzzle database again, connect to the internet and download it from Puzzles. Your progress for supported puzzles stays saved.
