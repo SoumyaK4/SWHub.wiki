@@ -1,6 +1,6 @@
 Welcome to the SWHub wiki!
 
-Find answers from the SWHub v0.2.17 in-app FAQ. SWHub is an app for playing and studying Go (Baduk, Weiqi).
+Find answers from the SWHub v0.2.18 in-app FAQ. SWHub is an app for playing and studying Go (Baduk, Weiqi).
 
 ## Frequently asked questions
 
