@@ -1,6 +1,6 @@
 Welcome to the SWHub wiki!
 
-Find answers from the SWHub v0.2.20 in-app FAQ. SWHub is an app for playing and studying Go (Baduk, Weiqi).
+Find answers from the SWHub v2026.12.22 in-app FAQ. SWHub is an app for playing and studying Go (Baduk, Weiqi).
 
 ## Frequently asked questions
 
@@ -16,9 +16,13 @@ Find answers from the SWHub v0.2.20 in-app FAQ. SWHub is an app for playing and 
 - [Tiếng Việt](https://github.com/SoumyaK4/SWHub/wiki/C%C3%A2u-h%E1%BB%8Fi-th%C6%B0%E1%BB%9Dng-g%E1%BA%B7p)
 - [简体中文](https://github.com/SoumyaK4/SWHub/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
 
-## Updating from v0.2.12 or earlier
+## Before upgrading to 2027
 
-Install and open the bridge release first. Wait for SWHub to finish preparing your saved data, then install the latest version. Fresh installs and installations that have already completed preparation can use the latest version directly. [Download v0.2.13](https://github.com/SoumyaK4/SWHub/releases/tag/SWHub-v0.2.13)
+If you already use SWHub, back up each device and open [v2026.12.22](https://github.com/SoumyaK4/SWHub/releases/tag/SWHub-v2026.12.22) on it before upgrading further. Check your exam history, update puzzle data, restart and export a fresh backup. Keep your original files. A fresh installation can start with the latest release.
+
+- **Older sandboxed Mac app** — Open [v0.2.20](https://github.com/SoumyaK4/SWHub/releases/tag/SWHub-v0.2.20) once to carry over your library before opening v2026.12.22.
+- **Android** — Check that your local KataGo installation appears in the Default profile and starts successfully.
+- **Backups** — Restoring progress replaces the progress on that device. Make a backup first. For standalone Statistics or Game Focus backups, use [v0.2.18](https://github.com/SoumyaK4/SWHub/releases/tag/SWHub-v0.2.18) to export a unified ZIP first.
 
 ## SWHub downloads and support
 
